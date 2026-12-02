@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: anthropic.com/news/research now 308-redirects
   to claude.com/blog/research (fetched): Research on Max/Team/Enterprise. Research is a general
   Claude feature, not part of Life Sciences; that suite is now superseded by ''Claude Science''

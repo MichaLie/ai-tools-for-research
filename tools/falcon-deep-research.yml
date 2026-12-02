@@ -2,9 +2,9 @@ name: Edison Literature (formerly Falcon)
 category: deep-research-agents
 provider: Edison Scientific
 url: https://platform.edisonscientific.com/
-description: Search scientific literature and synthesize findings with citations on the Edison
-  Scientific platform. The platform displayed a temporary service-outage notice during this
-  check; availability needs re-verification.
+description: Ask a scientific question and get a cited synthesis drawn from papers, clinical
+  trials, and patents, on the Edison Scientific platform. Free tier for academics; paid plans
+  raise rate limits.
 access: freemium
 domain: general
 status: needs-review
@@ -24,4 +24,12 @@ notes: '[sweep 2026-08-18] description flagged: Falcon branding absent from futu
 
   [sweep 2026-10-15] HTTP 200 contained a service-outage notice rather than the application.
   This is not a shutdown finding. Preserved the prior verification date and removed unconfirmed
-  corpus and daily-free-call counts. Sources: https://platform.edisonscientific.com/'
+  corpus and daily-free-call counts. Sources: https://platform.edisonscientific.com/
+
+
+  [sweep 2026-12-02] Description updated from the official docs (cited answers drawn from
+  papers, trials and patents; free tier for academics, paid plans for higher rate limits);
+  the October outage sentence is removed because the outage notice is gone. Status left needs-review
+  and last_verified not updated: the listed URL returns an empty JavaScript app to a fetcher,
+  so one look at the app in a browser is still needed before the entry goes back to active.
+  Sources: https://docs.edisonscientific.com/; https://docs.edisonscientific.com/llms-full.txt'

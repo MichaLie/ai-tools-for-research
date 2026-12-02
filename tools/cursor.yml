@@ -1,16 +1,16 @@
-name: Cursor
+name: Grok Build (formerly Cursor)
 category: code-assistants
-provider: Anysphere (SpaceX)
-url: https://cursor.com/
-description: Write and revise code with an AI editor and agents that can work across files,
-  run checks, and prepare changes for review. A free tier and paid plans offer different completion
-  and agent limits.
+provider: SpaceXSI (formerly Anysphere)
+url: https://grok.com/product/build
+description: Write and revise code with an AI editor, terminal app, and cloud agents that
+  work across files, run checks, and prepare changes for review. Renamed from Cursor on 30
+  November 2026; included in Grok's free and paid subscriptions.
 access: freemium
 domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: Fetched cursor.com and /pricing: free Hobby
   tier, Pro $20/mo. SpaceX''s $60B acquisition of Anysphere closed 2026-08-14 (CNBC, site
   itself) — the ''$9.9B valuation'' claim is now wrong.
@@ -22,4 +22,13 @@ notes: '[sweep 2026-08-18] description flagged: Fetched cursor.com and /pricing:
 
 
   [sweep 2026-10-15] Removed the unverified monthly price and absolute extension-compatibility
-  claim; current page emphasizes autonomous and parallel agents. Sources: https://cursor.com/'
+  claim; current page emphasizes autonomous and parallel agents. Sources: https://cursor.com/
+
+
+  [sweep 2026-12-02] Renamed in place: per the official announcement, Cursor became Grok Build
+  on 30 November 2026, and cursor.com carries the banner ''Cursor is now Grok Build''. Name,
+  provider and URL updated; the description now names the editor, terminal app and cloud agents
+  and the unified Grok subscription (a free plan and paid plans, so access stays freemium).
+  File name tools/cursor.yml kept. This entry and tools/grok.yml were deliberately kept separate;
+  merging them is the maintainer''s call. Sources: https://grok.com/news/cursor-is-now-grok-build;
+  https://grok.com/product/build; https://grok.com/pricing'

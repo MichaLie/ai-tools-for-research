@@ -2,8 +2,9 @@ name: ChatGPT Atlas
 category: browser-automation-agents
 provider: OpenAI
 url: https://chatgpt.com/atlas
-description: Discontinued standalone browser from OpenAI. Its browser-based agent capabilities
-  moved into ChatGPT and Codex; retained here as a historical entry.
+description: Discontinued standalone browser from OpenAI. Its browsing and agent features
+  moved into the ChatGPT desktop app and a ChatGPT Chrome extension; retained here as a historical
+  entry.
 access: unknown
 domain: general
 status: deprecated
@@ -16,4 +17,10 @@ notes: 'Discontinued by OpenAI around 2026-08-09; the standalone Atlas browser w
 
   [sweep 2026-10-15] Official OpenAI support confirms Atlas shut down on 9 August 2026. The
   old URL now serves the generic ChatGPT interface, which is not evidence of a browser relaunch.
-  Sources: https://chatgpt.com/atlas; https://help.openai.com/en/articles/20001371'
+  Sources: https://chatgpt.com/atlas; https://help.openai.com/en/articles/20001371
+
+
+  [sweep 2026-12-02] Description: ''moved into ChatGPT and Codex'' replaced by the ChatGPT
+  desktop app and a ChatGPT Chrome extension; Codex is not mentioned in the sources opened
+  today. The new wording rests on press (TechCrunch, 9 July 2026); OpenAI''s retirement help
+  article gives no calendar date. Sources: https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/'

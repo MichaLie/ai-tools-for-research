@@ -2,18 +2,27 @@ name: WebMAUS
 category: transcription-qualitative-analysis
 provider: Bavarian Archive for Speech Signals (BAS), LMU Munich / CLARIN
 url: https://clarin.phonetik.uni-muenchen.de/BASWebServices/interface/WebMAUSGeneral
-description: 'Web service for forced alignment: upload audio plus transcript, receive
-  phone- and word-level time-aligned Praat TextGrid output. Munich Automatic Segmentation
-  (MAUS) engine within the BAS/CLARIN speech-tools suite.'
+description: 'Web service for forced alignment of speech: upload audio plus a transcript
+  (orthographic in WebMAUS Basic, phonemic in WebMAUS General) and receive time-aligned
+  word and phone segmentation as Praat TextGrid, ELAN, or other formats. Free for
+  members of academic institutions.'
 access: free
 domain: general
 status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Report''s
   ''free academic'' terms and ''ELAN tiers'' output not explicitly stated on any page
   fetched this session; TextGrid output and CLARIN research-infrastructure hosting
   confirmed (clarin-d.net, oralhistory.eu, bas.uni-muenchen.de). Interface URL is
   a live Angular shell listing BAS services; capability and provider confirmed via
-  BAS MAUS page and CLARIN-D service page.'
+  BAS MAUS page and CLARIN-D service page.
+
+
+  [sweep 2026-12-02] Description corrected: the listed page (WebMAUS General) takes
+  a phonemic transcript in SAMPA or IPA; the plain orthographic-transcript workflow
+  is WebMAUS Basic. ELAN output and the academic-membership condition are both on
+  the service page, which closes the October question. URL left on WebMAUS General;
+  pointing it at WebMAUS Basic is the maintainer''s choice. No job was run. Sources:
+  https://clarin.phonetik.uni-muenchen.de/BASWebServices/interface/WebMAUSBasic'

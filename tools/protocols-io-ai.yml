@@ -1,7 +1,7 @@
 name: protocols.io AI
 category: lab-bench-protocols
 provider: Springer Nature
-url: https://group.springernature.com/gp/group/media/press-releases/new-ai-capabilities-on-protocolsio/27837624
+url: https://www.protocols.io/advanced-ai
 description: Drafts structured protocols from prompts or Word/PDF uploads, suggests
   error-reduction and troubleshooting fixes, translates private protocols across 36
   languages, and summarizes reviewer feedback — inside the standard platform for publishing
@@ -11,11 +11,16 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: AI-assisted authoring and troubleshooting
   of citable, versioned wet-lab protocols in the community-standard protocol repository
   (23,000+ public protocols) Adoption: Springer Nature press release 2025-12-17; Nature
   Protocols partnership page; librarian licensing page confirms free accounts plus
   institutional plans Homepage blocks WebFetch (403); could not confirm which tier
   gets which AI features — press release notes some areas require subscription. AI
-  launch was Dec 2025, so features are new.'
+  launch was Dec 2025, so features are new.
+
+
+  [sweep 2026-12-02] URL moved from the Springer Nature press release of 17 December
+  2025 to the product page, which loads in a browser (a plain fetch returns a JavaScript
+  shell). The description''s capabilities are confirmed there. Sources: https://www.protocols.io/advanced-ai'

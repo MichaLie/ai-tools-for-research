@@ -2,15 +2,15 @@ name: Faraday
 category: autonomous-research-agents
 provider: Ascent Bio
 url: https://www.ascentbio.ai/
-description: AI scientist for drug discovery, building knowledge corpus from files, databases,
-  and tools. Specializes in molecule design and targeted protein degradation therapeutics
-  with end-to-end traceability.
+description: AI scientist for drug design that builds a knowledge corpus from uploaded files,
+  external databases, and tool outputs, with tools for structural biology, chemistry, ADME,
+  and toxicity. Access is by request.
 access: waitlist
 domain: life-sciences
 status: candidate
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] ascent.bio rendered empty; live site is ascentbio.ai (fetched):
   Faraday AI scientist, 40+ institutions, signup via accounts.platform.ascentbio.ai. platform.ascentbio.ai/faraday
   showed ''down for maintenance''. No pricing found; public beta per blog.
@@ -22,4 +22,10 @@ notes: '[sweep 2026-08-18] ascent.bio rendered empty; live site is ascentbio.ai 
 
   [sweep 2026-10-15] The homepage still ends with Request Access; the account endpoint returned
   a bot challenge. No self-serve trial or published pricing was verified. Retained candidate,
-  with no claim of a shutdown. Sources: https://www.ascentbio.ai/'
+  with no claim of a shutdown. Sources: https://www.ascentbio.ai/
+
+
+  [sweep 2026-12-02] Description limited to what the homepage states; removed ''targeted protein
+  degradation'' and ''end-to-end traceability'' (not on the page today). Kept candidate (gate
+  2): the page still ends with Request Access, the app shows a maintenance page and no price
+  is published. Sources: https://www.ascentbio.ai/'

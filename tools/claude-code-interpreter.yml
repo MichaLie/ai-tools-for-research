@@ -1,7 +1,7 @@
-name: Claude Code Interpreter
+name: Claude file creation and code execution
 category: data-analysis
 provider: Anthropic
-url: https://claude.com/resources/articles/create-files
+url: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude
 description: Create and edit spreadsheets, documents, presentations, and PDFs, or analyze
   data by running code within Claude. File creation and code execution are included in the
   free plan with usage limits; paid plans offer more capacity.
@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Description rewritten to what the linked page supports: file creation
   + data analysis in ''Claude''s computer'', paid plans only; dropped unsupported MCP and
   Node.js claims. API code-execution tool docs moved from docs.claude.com to platform.claude.com
@@ -19,4 +19,11 @@ notes: '[sweep 2026-09-11] Description rewritten to what the linked page support
 
   [sweep 2026-10-15] Current pricing supersedes the older paid-only announcement: Free explicitly
   includes file creation and running code. Updated the source redirect. Sources: https://claude.com/blog/create-files;
-  https://claude.com/pricing?content_language=English; https://claude.com/resources/articles/create-files'
+  https://claude.com/pricing?content_language=English; https://claude.com/resources/articles/create-files
+
+
+  [sweep 2026-12-02] Name changed from ''Claude Code Interpreter'': ''Code Interpreter'' is
+  not Anthropic''s name on the pages opened (the setting is ''Code execution and file creation'').
+  URL moved from the September 2025 launch article, which still says paid plans only, to the
+  support article stating the feature is available to all Claude users. File slug unchanged.
+  Sources: https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude'

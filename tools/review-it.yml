@@ -1,6 +1,6 @@
 name: Review-it
 category: ai-manuscript-review-disclosure
-provider: Review-it AI
+provider: Review-it (developed by Zaytrics)
 url: https://review-it.ai/
 description: Review academic documents for strengths, weaknesses, structural improvements,
   and suitable journals. The service offers AI-assisted feedback for manuscript revision;
@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Alive (rendered in browser; plain fetch returns empty SPA shell).
   Description rewritten capability-first with verified pricing; removed the 50%-of-researchers
   Nature statistic, which is not about the product. Small vendor with no independent coverage
@@ -19,4 +19,8 @@ notes: '[sweep 2026-09-11] Alive (rendered in browser; plain fetch returns empty
 
   [sweep 2026-10-15] Current official metadata confirms peer review and journal matching.
   Removed unverified per-document/monthly prices and additional checks not confirmed in the
-  retrieved content. Sources: https://review-it.ai/'
+  retrieved content. Sources: https://review-it.ai/
+
+
+  [sweep 2026-12-02] Provider updated to the footer''s ''Developed by Zaytrics''. Sources:
+  https://review-it.ai/'

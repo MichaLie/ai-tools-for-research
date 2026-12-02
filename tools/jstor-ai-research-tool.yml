@@ -2,13 +2,16 @@ name: JSTOR AI Research Tool
 category: publisher-database-ai-assistants
 provider: Ithaka (JSTOR)
 url: https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/
-description: Free to JSTOR-participating institutions. Surfaces key points and arguments
-  from articles, book chapters and research reports; recommends related topics and
-  content; supports natural-language Q&A grounded in the document with inline references.
-  Particularly strong for humanities, arts and social sciences.
+description: Surfaces key points and arguments from journal articles, book chapters
+  and research reports on JSTOR, suggests related topics and content, and answers
+  natural-language questions grounded in the text being read. Included at no additional
+  cost for JSTOR-participating institutions.
 access: institutional
 domain: general
 status: active
 tier: core
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
+notes: '[sweep 2026-12-02] Description cut from four sentences to two. Removed ''Particularly
+  strong for humanities, arts and social sciences'' (not on the page) and ''inline
+  references'' (supported only by a testimonial on the page). Sources: https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/'

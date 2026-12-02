@@ -5,7 +5,7 @@ for my courses and workshops on AI in science, which makes it opinionated on
 purpose: for each research task you get a handful of tools people really use,
 not everything that exists.
 
-Right now: 161 tools across 35 task areas. Latest successful public-source check: 15 October 2026.
+Right now: 160 tools across 35 task areas. Latest successful public-source check: 2 December 2026.
 Individual verification dates vary; flagged entries still need review.
 
 This space moves fast. Tools rename, merge and die constantly, so if something
@@ -32,7 +32,7 @@ Tasks grouped by research stage:
 - **Everyday AI** · [General-Purpose AI Assistants](#general-purpose-ai-assistants) (8) · [Office Suite AI Integrations](#office-suite-ai-integrations) (2) · [Browser Automation Agents](#browser-automation-agents) (2)
 - **Discover & Learn** · [AI-Powered Search Engines](#ai-powered-search-engines) (1) · [Deep Research Agents](#deep-research-agents) (5) · [Literature Discovery & Analysis](#literature-discovery--analysis) (8) · [Publisher & Database AI Assistants](#publisher--database-ai-assistants) (4) · [Citation Networks & Reference Management](#citation-networks--reference-management) (3) · [Grounded Knowledge & Specialized Databases](#grounded-knowledge--specialized-databases) (1) · [Systematic Review & Evidence Synthesis](#systematic-review--evidence-synthesis) (10) · [Staying Current](#staying-current) (5)
 - **Plan & Design** · [Ideation & Grant Funding](#ideation--grant-funding) (5) · [Survey & Experiment Design](#survey--experiment-design) (4) · [Data Management & FAIR](#data-management--fair) (4)
-- **Collect & Analyze** · [Data Analysis](#data-analysis) (4) · [Autonomous Research Agents](#autonomous-research-agents) (7) · [Code Assistants](#code-assistants) (5) · [Transcription & Qualitative Analysis](#transcription--qualitative-analysis) (8) · [OCR & Document Digitization](#ocr--document-digitization) (6) · [Lab Bench & Protocols](#lab-bench--protocols) (4) · [Instrument Data Interpretation](#instrument-data-interpretation) (2) · [Bioimage Analysis](#bioimage-analysis) (3) · [Behavioral Video Analysis](#behavioral-video-analysis) (3) · [De-identification & Data Sharing](#de-identification--data-sharing) (4)
+- **Collect & Analyze** · [Data Analysis](#data-analysis) (4) · [Autonomous Research Agents](#autonomous-research-agents) (6) · [Code Assistants](#code-assistants) (5) · [Transcription & Qualitative Analysis](#transcription--qualitative-analysis) (8) · [OCR & Document Digitization](#ocr--document-digitization) (6) · [Lab Bench & Protocols](#lab-bench--protocols) (4) · [Instrument Data Interpretation](#instrument-data-interpretation) (2) · [Bioimage Analysis](#bioimage-analysis) (3) · [Behavioral Video Analysis](#behavioral-video-analysis) (3) · [De-identification & Data Sharing](#de-identification--data-sharing) (4)
 - **Write & Illustrate** · [Writing & Translation](#writing--translation) (6) · [Visual & Presentation Creation](#visual--presentation-creation) (4) · [Scientific Image Generation](#scientific-image-generation) (3) · [LaTeX & Academic Language](#latex--academic-language) (5)
 - **Review & Publish** · [AI Manuscript Review & Disclosure](#ai-manuscript-review--disclosure) (10) · [Integrity Screening & Forensics](#integrity-screening--forensics) (5) · [Journal Selection & Publishing](#journal-selection--publishing) (1)
 - **Share & Impact** · [Conference Prep — Posters & Talk Practice](#conference-prep--posters--talk-practice) (6) · [Research Communication & Accessibility](#research-communication--accessibility) (6) · [Patents & Tech Transfer](#patents--tech-transfer) (6) · [Impact & Policy Tracking](#impact--policy-tracking) (1)
@@ -52,7 +52,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Google AI Studio](https://aistudio.google.com/) | Google | Free | Experiment with Gemini prompts and models in a browser, prototype applications, and obtain code for API integration. Web-workspace access and API usage have separate limits and pricing considerations. |
+| [Google AI Studio](https://aistudio.google.com/) | Google | Freemium | Experiment with Gemini prompts and models in a browser, prototype applications, and obtain code for API integration. Web-workspace access and API usage have separate limits and pricing considerations. |
 | [Grok](https://grok.com/) | SpaceXSI | Freemium | Ask questions, write code, and create images with an assistant that draws on the web and X for current information. Free access and paid subscriptions offer different usage limits. |
 | [LM Council](https://lmcouncil.ai/) | — | Freemium | Compare responses from multiple language models and let models discuss a question with one another. Useful for examining how different systems approach the same research or writing task. |
 | [Vibe (Mistral, formerly Le Chat)](https://chat.mistral.ai/) | Mistral AI | Freemium | Mistral’s Vibe, formerly Le Chat, supports chat, connected work tasks, and coding. Free access includes limited web searches and coding sessions; paid plans raise limits and add document creation capabilities. |
@@ -71,7 +71,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) | Anthropic | Paid | Revise Office files with shared context across applications: analyze Excel workbooks, edit Word text with tracked changes, build PowerPoint slides from templates, and draft Outlook replies. Requires a paid Claude plan; Outlook remains beta. |
+| [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) | Anthropic | Paid | Revise Office files with shared context across applications: analyze Excel workbooks, edit Word text with tracked changes, build PowerPoint slides from templates, and draft Outlook replies. Requires a paid Claude plan. |
 
 </details>
 
@@ -106,7 +106,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Claude Research](https://claude.com/resources/articles/research) | Anthropic | Paid | Investigate a question through successive searches across the web and connected sources, then inspect a cited report in Claude. Research is available on paid plans; connected-source access depends on permissions and configuration. |
-| [Edison Literature (formerly Falcon)](https://platform.edisonscientific.com/) \* | Edison Scientific | Freemium | Search scientific literature and synthesize findings with citations on the Edison Scientific platform. The platform displayed a temporary service-outage notice during this check; availability needs re-verification. |
+| [Edison Literature (formerly Falcon)](https://platform.edisonscientific.com/) \* | Edison Scientific | Freemium | Ask a scientific question and get a cited synthesis drawn from papers, clinical trials, and patents, on the Edison Scientific platform. Free tier for academics; paid plans raise rate limits. |
 | [Gemini Deep Research](https://gemini.google/overview/deep-research/) | Google | Freemium | Plan and delegate an investigation using the web, uploaded files, and optionally connected Google Workspace sources, then inspect a cited report. Available sources and usage limits depend on your account and plan. |
 
 </details>
@@ -120,7 +120,7 @@ Tasks grouped by research stage:
 | [Consensus](https://consensus.app/) | Consensus | Freemium | Ask a research question, compare paper-level answers, and inspect how selected studies agree or disagree using the Consensus Meter. Research Agent handles deeper searches; the meter’s conclusions depend on the retrieved studies. |
 | [Elicit](https://elicit.com/) | Elicit | Freemium | Find papers, screen studies, extract data, and produce research reports with AI-assisted evidence workflows. Researchers can customize covered studies and extraction questions; free access and paid plans serve different workloads. |
 | [SciSpace (Typeset)](https://scispace.com/) | SciSpace | Freemium | Search scientific literature, chat with PDFs, compare study findings, and synthesize evidence with Deep Review. Writing and citation tools are available; the journal-formatting editor has a separate plan structure. |
-| [Scite](https://scite.ai/) | Research Solutions | Paid | Smart Citations platform showing whether later papers support, contrast, or merely mention cited work. 1.6B+ citations from 317M+ full-text articles, classified by deep learning to evaluate how a claim, paper, or author has been received. |
+| [Scite](https://scite.ai/) | Research Solutions | Paid | Smart Citations show whether later studies support or contradict a cited claim, paper, or author, across 1.6B+ citations from full-text articles. Includes an AI Assistant and search; paid plans with a 7-day free trial. |
 | [Semantic Scholar](https://www.semanticscholar.org/) | Allen Institute for AI (Ai2) | Free | Find scholarly literature with AI-assisted search, TLDR summaries, citation relationships, and Semantic Reader for supported papers. Free access and a developer API support literature discovery and research applications. |
 
 <details><summary>More tools for this task (3)</summary>
@@ -128,7 +128,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [AlphaXiv](https://www.alphaxiv.org/) | alphaXiv | Free | Discover and discuss arXiv papers, ask questions grounded in the literature, and explore related researchers and organizations. Browser-extension and MCP access connect the service to research workflows. |
-| [AnswerThis](https://answerthis.io/) | AnswerThis | Freemium | Generates literature reviews with line-by-line citations over 300M+ papers, trials and PDFs; includes research-gap identification, citation mapping, systematic-review tools and an AI writer with 2,000+ citation styles. Free starter tier. |
+| [AnswerThis](https://answerthis.io/) | AnswerThis | Freemium | Generates literature reviews whose citations link to the exact paper and passage, over 300M+ papers; includes research-gap identification, citation mapping, systematic-review tools and an AI writer with 2,000+ citation styles. Free starter tier. |
 | [Paperclip by GXL](https://gxl.ai/paperclip) | Generative Expert Labs, Inc. | Freemium | Give research agents searchable, line-citable evidence from papers, patents, trials, and scientific databases via browser, CLI, or MCP. Free and paid tiers; terms permit training on submitted content, so use public research material. |
 
 </details>
@@ -139,15 +139,15 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [JSTOR AI Research Tool](https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/) | Ithaka (JSTOR) | Institutional | Free to JSTOR-participating institutions. Surfaces key points and arguments from articles, book chapters and research reports; recommends related topics and content; supports natural-language Q&A grounded in the document with inline references. Particularly strong for humanities, arts and social sciences. |
+| [JSTOR AI Research Tool](https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/) | Ithaka (JSTOR) | Institutional | Surfaces key points and arguments from journal articles, book chapters and research reports on JSTOR, suggests related topics and content, and answers natural-language questions grounded in the text being read. Included at no additional cost for JSTOR-participating institutions. |
 | [Scopus with AI](https://www.elsevier.com/products/scopus/scopus-ai) | Elsevier | Institutional | GenAI research assistant integrated into Scopus (now branded 'Scopus with AI'), drawing on content from 7,000+ publishers. Delivers referenced summaries, concept maps, emerging themes, foundational papers, and downloadable Deep Research agentic reports; RAG grounded only in curated Scopus content. |
-| [Web of Science Research Assistant](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/) \* | Clarivate | Institutional | AI assistant for exploring topics, finding journals, and reviewing literature using Web of Science content. Provides guided workflows, visualizations, and referenced responses; live product-page verification was blocked during this check. |
+| [Web of Science Research Assistant](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/) | Clarivate | Institutional | AI assistant over the Web of Science Core Collection: guided workflows for understanding a topic, reviewing literature, and finding journals, with visualizations such as topic maps and co-citation networks. Responses list their sources; requires an institutional subscription. |
 
 <details><summary>More tools for this task (1)</summary>
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [LeapSpace (formerly ScienceDirect AI)](https://www.elsevier.com/products/leapspace) | Elsevier | Paid | Search and compare scholarly evidence in Elsevier’s LeapSpace workspace, with document chat, Trust Cards, Claim Radar, and Writing Coach. Available through individual and institutional access routes. |
+| [LeapSpace (formerly ScienceDirect AI)](https://www.elsevier.com/products/leapspace) | Elsevier | Freemium | Search and compare scholarly evidence in Elsevier’s LeapSpace workspace, with document chat, Trust Cards, Claim Radar, and Writing Coach. Available through individual and institutional access routes. |
 
 </details>
 
@@ -164,7 +164,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Litmaps](https://www.litmaps.com/) | Litmaps | Freemium | Interactive citation network visualizations showing papers by publication year and citation relationships. Automated monitoring alerts when new relevant papers are published. Integrates OpenAlex, Semantic Scholar, and Crossref. |
+| [Litmaps](https://www.litmaps.com/) | Litmaps | Freemium | Build interactive citation maps that plot papers by publication date and citation count, and get alerts when new related papers appear. Draws on Crossref, Semantic Scholar and OpenAlex metadata. |
 
 </details>
 
@@ -184,7 +184,7 @@ Tasks grouped by research stage:
 |---|---|---|---|
 | [ASReview](https://asreview.nl/) | Utrecht University (open source) | Free | Runs active-learning screening locally: the model learns from your include/exclude decisions and reorders remaining records, with simulation mode to benchmark savings on your own dataset. Fully open source; data never leaves your machine. |
 | [citationchaser](https://estech.shinyapps.io/citationchaser/) | Neal R. Haddaway (with M.J. Grainger, C.T. Gray) | Free | Forward and backward citation chasing via the Lens.org API: input known relevant articles, retrieve everything they reference and everything citing them, and download all lists as RIS for systematic-review identification. |
-| [Covidence](https://www.covidence.org/) | Covidence (not-for-profit, Cochrane partnership) | Institutional | Manages the full PRISMA pipeline in one workspace: import, dedupe, dual screening, full-text review, data extraction, and quality assessment, with team roles and export to analysis. De-facto standard licensed by many university libraries. |
+| [Covidence](https://www.covidence.org/) | Covidence (Future Evidence Foundation, non-profit; Cochrane partner) | Institutional | Manages the full PRISMA pipeline in one workspace: import, dedupe, dual screening, full-text review, data extraction, and quality assessment, with team roles and export to analysis. Licensed by 500+ institutions; check your library first. |
 | [Nested Knowledge](https://nested-knowledge.com/) | Nested Knowledge, Inc. | Freemium | Combines screening (Robot Screener), smart tagging, meta-analytical extraction, and PRISMA reporting with living-review updates: searches re-run automatically and interactive evidence maps and synthesis visualizations stay current and shareable. |
 | [Polyglot (TERA)](https://tera-tools.com/) | Institute for Evidence-Based Healthcare (IEBH), Bond University | Freemium | Translates a PubMed or Ovid MEDLINE search string into syntax for Embase, CINAHL, PsycINFO, Scopus, Web of Science, Cochrane and more. Part of Bond IEBH's TERA evidence-synthesis suite (SearchRefiner, Deduplicator, Screenatron, Disputatron). |
 | [Rayyan](https://www.rayyan.ai/) | Rayyan Systems, Inc. | Freemium | Screen abstracts and full texts independently with blinded reviewer decisions, AI relevance ranking, and conflict resolution; deduplicate records and extract study data within a shared review. A free tier supports basic screening. |
@@ -194,7 +194,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [DistillerSR](https://www.distillersr.com/) | DistillerSR Inc. (Evidence Partners) | Paid | Runs audit-trailed literature reviews at regulatory grade: AI reranking of references, automatic study classifiers, generative extraction linked back to source text, and error-checking of human screening decisions, all with traceable human-in-the-loop validation. |
-| [Laser AI](https://www.laser.ai/) | Evidence Prime (makers of GRADEpro) | Paid | Extracts data from study PDFs by suggesting text passages and table values for reviewer confirmation, deduplicates references, and standardizes screening with reusable guides and vocabularies; built for living evidence synthesis feeding guideline pipelines. |
+| [Laser AI](https://www.laser.ai/) | Evidence Prime (makers of GRADEpro) | Paid | Extracts data from study PDFs by suggesting text passages and table values for reviewer confirmation, deduplicates references, and standardizes screening with reusable guides and vocabularies; from the makers of GRADEpro, for systematic-review and evidence-synthesis teams. |
 | [PubReMiner](https://hgserver2.amc.nl/cgi-bin/miner/miner2.cgi) | Jan Koster, AMC (Amsterdam UMC) | Free | Runs a PubMed query and returns frequency tables of journals, authors and words in the result set — for refining search terms, finding active experts, or choosing a target journal. |
 | [Yale MeSH Analyzer](https://mesh.med.yale.edu/) | Harvey Cushing/John Hay Whitney Medical Library, Yale University | Free | Paste up to 20 PMIDs to get a side-by-side grid of each article's MeSH headings, subheadings, major-topic flags and author keywords; exports Excel or HTML for building search strategies. |
 
@@ -207,7 +207,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [LitSuggest](https://www.ncbi.nlm.nih.gov/research/litsuggest/) | NCBI / National Library of Medicine (NIH) | Free | Train a personal machine-learning classifier by marking PubMed articles relevant or irrelevant; the system then scores new PubMed papers, sends an automated weekly digest per project, and supports shared collaborative curation. |
-| [R Discovery](https://discovery.researcher.life/) | Cactus Communications (Editage) | Freemium | Personalized reading feed over 250M+ papers: set research interests, get daily article recommendations and new-paper alerts, listen to audio versions, translate papers into 30+ languages, and chat with PDFs on mobile or web. |
+| [R Discovery](https://discovery.researcher.life/) | Cactus Communications (Editage) | Freemium | Personalized reading feed over 300M+ papers: set research interests, get daily article recommendations and new-paper alerts, listen to audio versions, translate papers into 30+ languages, and chat with PDFs on mobile or web. |
 | [Scholar Inbox](https://www.scholar-inbox.com/) | University of Tübingen (Autonomous Vision Group / Tübingen AI Center) | Free | Daily or weekly digest of new arXiv, bioRxiv, chemRxiv and medRxiv papers ranked by a recommender trained on the user's own ratings; includes semantic search, figure-preview skimming, collections, and a conference poster-session planner. |
 
 <details><summary>More tools for this task (2)</summary>
@@ -215,7 +215,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Paper Digest](https://www.paperdigest.org/daily-paper-digest/) | Paper Digest (New York, US) | Freemium | Daily email digest of new papers from arXiv, PubMed, bioRxiv, medRxiv and ClinicalTrials.gov, filtered by user-set areas, keywords and authors, with a machine-generated one-sentence summary per paper and impact-based ranking. |
-| [Stork](https://www.storkapp.me/) | Xu Cui (indie) | Freemium | Enter keywords and authors once; receive daily or weekly email alerts of matching new papers and preprints from PubMed and other sources, plus NIH grant-award alerts, with optional in-email translation of titles and abstracts. |
+| [Stork](https://www.storkapp.me/) | Xu Cui (indie) | Freemium | Enter keywords and authors once; receive email alerts of matching new papers and preprints from PubMed and other sources, plus NIH grant-award alerts, with optional in-email translation of titles and abstracts. |
 
 </details>
 
@@ -226,7 +226,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [ChatAcademia (formerly Research Kick)](https://www.chatacademia.com/) | ChatAcademia | Paid | Develop research questions, assess gaps and novelty, find literature and grants, and organize evidence in ChatAcademia. The workspace also offers data-analysis planning, claim checks, and manuscript-review tools; a free trial is available. |
-| [Granted AI](https://grantedai.com/) | Granted AI | Freemium | Find funding opportunities and funder profiles, track applications, and draft proposals from uploaded requirements. AI coaching, compliance checks, and simulated review support application preparation; free and paid access are available. |
+| [Granted AI](https://grantedai.com/) | Granted AI | Freemium | Find funding opportunities and funder profiles, track applications, and draft proposals from uploaded requirements. AI coaching, funder IRS-status verification, and simulated review support application preparation; free and paid access are available. |
 | [Instrumentl](https://www.instrumentl.com/) | Instrumentl | Paid | Find grants matched to a project, refine results with the AI Prospecting Assistant, and track funding opportunities. Paid plans and a free trial are available; grant-writing capabilities depend on the subscription. |
 
 <details><summary>More tools for this task (2)</summary>
@@ -252,7 +252,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Synthetic Users](https://www.syntheticusers.com/) | Synthetic Users Inc. | Paid | Runs no-code simulated qualitative studies: multi-agent AI participants with persistent persona profiles answer interviews, concept tests, and usability-style questions in minutes, at $2-60 per interview instead of recruiting humans. |
+| [Synthetic Users](https://www.syntheticusers.com/) | Synthetic Users Inc. | Paid | Runs simulated qualitative studies: multi-agent AI participants with personality profiles answer problem-exploration interviews, concept tests, and custom scripts. Annual plans start at $12,500; the vendor quotes $40-63 per typical interview. |
 
 </details>
 
@@ -270,7 +270,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) \* | Institut Français de Bioinformatique (IFB) / ELIXIR France | Free | Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality. |
+| [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) | Institut Français de Bioinformatique (IFB) / ELIXIR France | Free | Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality. |
 
 </details>
 
@@ -290,7 +290,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Claude Code Interpreter](https://claude.com/resources/articles/create-files) | Anthropic | Freemium | Create and edit spreadsheets, documents, presentations, and PDFs, or analyze data by running code within Claude. File creation and code execution are included in the free plan with usage limits; paid plans offer more capacity. |
+| [Claude file creation and code execution](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude) | Anthropic | Freemium | Create and edit spreadsheets, documents, presentations, and PDFs, or analyze data by running code within Claude. File creation and code execution are included in the free plan with usage limits; paid plans offer more capacity. |
 
 </details>
 
@@ -302,18 +302,17 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [BIOS / BioAgents](https://ai.bio.xyz/) | bio.xyz (Bio Protocol) | Free | Ask research questions and receive cited answers from a system that searches literature and scientific databases and performs analyses. The broader BIOS platform also advertises drug-discovery services. |
-| [Kosmos](https://edisonscientific.com/) \* | Edison Scientific | Paid | Run scientific investigations that combine literature review, data analysis, and hypothesis development, with options to steer ongoing work. Edison’s platform displayed a temporary outage during this check; current access needs re-verification. |
+| [BIOS](https://ai.bio.xyz/) | bio.xyz (Bio Protocol) | Free | Ask research questions and get a cited answer from an agent that plans the question, searches papers, patents, clinical trials and biology databases, and runs analyses. The same platform offers protein-binder design from a prompt. |
+| [Kosmos](https://edisonscientific.com/) \* | Edison Scientific | Waitlist | Run scientific investigations that combine literature review, data analysis, and hypothesis generation, steering them mid-run. Since May 2026 Kosmos is offered to R&D teams by application or demo; individual subscriptions are closed while new plans are pending. |
 
-<details><summary>More tools for this task (5)</summary>
+<details><summary>More tools for this task (4)</summary>
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [AIVA](https://chat.aivaportal.com/) | Mamidi Health | Freemium | Query genomic datasets, annotate variants, search literature, and create visualizations through a conversational interface. A free account offers limited use; uploading samples requires trial or paid access. |
-| [Heureka Bench](https://www.heurekalabs.co/) | Heureka Labs | Free | Heureka Bench: local-first desktop notebook with the ARC research agent and a proprietary biology model (Archimedes) for multi-omics data analysis, hypothesis generation, experiment design, QC and literature curation. Free macOS/Windows download, no subscription; optional cloud compute. |
+| [Heureka Bench](https://www.heurekalabs.co/) | Heureka Labs | Freemium | Local-first desktop notebook with the ARC agent for bioinformatics, statistics, figures and literature, plus the Archimedes biology model for sample placement and quality checks. The app is free; AI work needs a subscription or credits after 2,000 starter credits. |
 | [K-Dense](https://www.k-dense.ai/) | K-Dense Inc. | Freemium | Plan and execute scientific research tasks with agents that search literature, run analyses, and produce reports. Hosted plans include a free Instant level; separate open-source tools support user-provided models and research workflows. |
 | [Pipette.bio](https://pipette.bio/) | Variome Analytics | Freemium | Bioinformatics AI agent that plans and runs genomics, transcriptomics, single-cell, ChIP-seq, variant-calling and metagenomics analyses from natural-language requests, on 150+ open-source tools with reproducibility bundles. Free tier (20 credits/month); paid packs and lab plans. |
-| [Potato](https://potato.ai/) | Happy Potato, Inc. | Freemium | AI co-scientist for wet-lab work: generates protocols from stated intent, explores related literature and reviews papers on a free individual workspace; paid Optimizer tiers add guided and Bayesian experimental-design rounds and robot-ready outputs. |
 
 </details>
 
@@ -326,14 +325,14 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Claude Code](https://claude.com/product/claude-code) | Anthropic | Paid | Terminal-based agentic coding tool for code generation, debugging, and repository-wide modifications through natural language, also available in IDEs, Slack and the web. CLAUDE.md configuration for project conventions. |
-| [Cursor](https://cursor.com/) | Anysphere (SpaceX) | Freemium | Write and revise code with an AI editor and agents that can work across files, run checks, and prepare changes for review. A free tier and paid plans offer different completion and agent limits. |
 | [GitHub Copilot](https://github.com/features/copilot) | GitHub (Microsoft) | Freemium | Get code suggestions and delegate repository tasks to coding agents across supported development environments. Copilot offers free and paid plans, with features and model access varying by plan; eligible students have a dedicated program. |
+| [Grok Build (formerly Cursor)](https://grok.com/product/build) | SpaceXSI (formerly Anysphere) | Freemium | Write and revise code with an AI editor, terminal app, and cloud agents that work across files, run checks, and prepare changes for review. Renamed from Cursor on 30 November 2026; included in Grok's free and paid subscriptions. |
 
 <details><summary>More tools for this task (2)</summary>
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Codex](https://openai.com/codex/) | OpenAI | Freemium | Delegate coding tasks through the Codex app, CLI, IDE integrations, or cloud environments. Agents can edit repositories, run checks, and prepare changes for review; access and usage allowances depend on the ChatGPT plan. |
+| [Codex](https://openai.com/codex/) | OpenAI | Freemium | Delegate coding tasks through the ChatGPT desktop app, CLI, IDE extension, or cloud environments. Agents can edit repositories, run checks, and prepare changes for review; access and usage allowances depend on the ChatGPT plan. |
 | [Google Antigravity](https://antigravity.google/) | Google | Freemium | Develop software with Google’s agents across an app, CLI, and IDE, using terminal and browser tools. Projects, parallel workspaces, and scheduled tasks support longer development workflows. |
 
 </details>
@@ -345,7 +344,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Evidano](https://www.evidano.com/) | Evidano | Freemium | Uploads interview transcripts, documents, audio/video and runs thematic analysis with supporting quotes, frequency and cross-segment analysis, plus a chatbot over the data. Also fields an AI avatar that conducts semi-structured voice interviews in 100+ languages. Free tier available. |
-| [MAXQDA AI Assist](https://www.maxqda.com/products/ai-assist) | VERBI GmbH (Germany) | Institutional | AI add-on inside the MAXQDA CAQDAS: suggests codes and subcodes for text passages with explanatory comments, summarizes documents and coded segments, and answers questions about coded data with responses linked to text sections. Claims zero data retention and EU-based processing. |
+| [MAXQDA AI Assist](https://www.maxqda.com/products/ai-assist) | VERBI GmbH (Germany) | Institutional | AI add-on inside the MAXQDA CAQDAS: suggests codes and subcodes for text passages with explanatory comments, summarizes documents and coded segments, and answers questions about coded data with responses linked to text sections. Claims zero data retention and EU-based storage. |
 | [noScribe](https://noscribe.de/en/) | Kai Dröge (open-source, GPL-3.0) | Free | Transcribes interview audio fully offline on the researcher's own computer using Whisper plus pyannote speaker diarization; marks pauses, overlaps and filler words per qualitative-research conventions; includes an audio-aligned correction editor. ~60 languages; Windows/macOS/Linux. |
 | [QualCoder](https://qualcoder.org/) | Colin Curtain (open-source, LGPLv3) | Free | Code and analyze qualitative text, PDFs, images, audio, and video in an open-source desktop tool. Optional AI-assisted coding and data chat use configurable model backends and an editable prompt library. |
 
@@ -356,7 +355,7 @@ Tasks grouped by research stage:
 | [Amberscript](https://www.amberscript.com/en/business-solutions-use-cases/transcription-services-qualitative-research/) | Amberscript (Netherlands) | Paid | Cloud transcription for research interviews: machine drafts in minutes (90+ languages, ~85% accuracy) or human-verified transcripts (>99%, 18+ languages) with NDA-bound transcribers. Data stored only in Western Europe; GDPR, ISO 27001/9001. Word/TXT export, speech-to-text API. |
 | [aTrain](https://business-analytics.uni-graz.at/en/research/atrain/) | University of Graz (BANDAS Center) | Free | Offline transcription of speech recordings with speaker detection (faster-whisper, 57 languages); exports transcripts with clickable timestamps directly importable into ATLAS.ti and MAXQDA. Installs from the Microsoft Store; no data ever sent to the internet. |
 | [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) | Montreal Corpus Tools (Michael McAuliffe et al.) | Free | Command-line forced aligner built on Kaldi: time-aligns transcripts to audio at word and phone level using pretrained or self-trained acoustic models. MIT-licensed; installed via conda-forge; v3.0 cited (2026). |
-| [WebMAUS](https://clarin.phonetik.uni-muenchen.de/BASWebServices/interface/WebMAUSGeneral) | Bavarian Archive for Speech Signals (BAS), LMU Munich / CLARIN | Free | Web service for forced alignment: upload audio plus transcript, receive phone- and word-level time-aligned Praat TextGrid output. Munich Automatic Segmentation (MAUS) engine within the BAS/CLARIN speech-tools suite. |
+| [WebMAUS](https://clarin.phonetik.uni-muenchen.de/BASWebServices/interface/WebMAUSGeneral) | Bavarian Archive for Speech Signals (BAS), LMU Munich / CLARIN | Free | Web service for forced alignment of speech: upload audio plus a transcript (orthographic in WebMAUS Basic, phonemic in WebMAUS General) and receive time-aligned word and phone segmentation as Praat TextGrid, ELAN, or other formats. Free for members of academic institutions. |
 
 </details>
 
@@ -376,7 +375,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [eScriptorium](https://escriptorium.eu/about/) | École Pratique des Hautes Études (EPHE) + Inria ALMAnaCH (France) | Free | Open-source web platform for segmenting and transcribing manuscripts and archival documents using the kraken HTR engine; researchers train or fine-tune their own recognition models and export ALTO/PAGE XML; self-hostable, IIIF-compatible. |
-| [Handwriting OCR](https://www.handwritingocr.com/research-handwriting-ocr) | Handwriting OCR Ltd (UK) | Freemium | Uploads pages of contemporary handwriting — lab notebooks, field observation sheets, questionnaires, cursive letters — and returns searchable editable text; handles mixed hands, faded ink, and converts embedded equations to LaTeX. |
+| [Handwriting OCR](https://www.handwritingocr.com/research-handwriting-ocr) | Automatic Eye Ltd (UK) | Freemium | Uploads pages of contemporary handwriting — lab notebooks, field notes, cursive letters — and returns searchable editable text; handles mixed hands, faded ink, and converts embedded equations to LaTeX. |
 
 </details>
 
@@ -388,7 +387,7 @@ Tasks grouped by research stage:
 |---|---|---|---|
 | [BenchSci / EMET](https://www.benchsci.com/) | BenchSci (Toronto) | Free | Find evidence about antibodies, reagents, and experimental models in BenchSci’s EMET workspace to inform laboratory resource selection. Limited access is free for academic, nonprofit, and government researchers. |
 | [OpentronsAI](https://opentrons.com/ai) | Opentrons | Free | Generates executable, inspectable Python protocols for Opentrons liquid-handling robots from a natural-language description of the experiment, with in-chat simulation, verification, and deck-map visualization. Sign-up works even without owning a robot. |
-| [protocols.io AI](https://group.springernature.com/gp/group/media/press-releases/new-ai-capabilities-on-protocolsio/27837624) | Springer Nature | Freemium | Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods. |
+| [protocols.io AI](https://www.protocols.io/advanced-ai) | Springer Nature | Freemium | Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods. |
 
 <details><summary>More tools for this task (1)</summary>
 
@@ -473,8 +472,8 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Deepwriter AI](https://deepwriter.com/) \* | Deepwriter | Paid | Produce long-form drafts from research questions and source material using a multi-agent writing workflow. Official documentation remains online, but the product website’s certificate failed validation during this check. |
-| [Jenni](https://jenni.ai/) | Jenni AI | Freemium | Draft incrementally with AI autocomplete grounded in uploaded sources or imported reference libraries, insert traceable citations, and export to Word or LaTeX. Free and paid plans support this integrated research-writing workflow. |
+| [Deepwriter AI](https://deepwriter.com/) | Deepwriter | Paid | Produce long-form, cited drafts from a research question and uploaded sources using a multi-agent writing workflow, with export to PDF, Word, or LaTeX. Paid plans only, starting at about $160 a month. |
+| [Jenni](https://jenni.ai/) | Jenni AI (Digital Science) | Freemium | Draft incrementally with AI autocomplete grounded in uploaded sources or imported reference libraries, insert traceable citations, and export to Word or LaTeX. Free and paid plans support this integrated research-writing workflow. |
 | [QuillBot](https://quillbot.com/) | Learneo | Freemium | Paraphrase, check grammar, summarize text, and generate citations in a writing workspace. Free access has limits, while Premium expands the available modes and usage. |
 
 </details>
@@ -492,7 +491,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [Beautiful.ai](https://www.beautiful.ai/) | Beautiful Slides, Inc. | Paid | AI applying design principles in real-time with Smart Slide technology automatically adjusting layouts. Free access for students with verified .edu emails. Integrates with PowerPoint, Google Slides, Slack, and Dropbox. |
+| [Beautiful.ai](https://www.beautiful.ai/) | Beautiful Slides, Inc. | Paid | Build slide decks from a prompt, outline or document; Smart Slides adjust layout and spacing as content changes. Imports and exports PowerPoint, integrates with Slack, Dropbox and Google Drive, and gives verified .edu students Pro free for one year. |
 | [Gemini Notebook (Slide Decks)](https://notebook.google/) | Google | Freemium | Generate presentations from sources in Gemini Notebook, customize the deck, and revise individual slides. Export as PDF or PowerPoint; feature access and generation limits depend on the account. |
 
 </details>
@@ -509,8 +508,8 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [ChatGPT Images (gpt-image-2.5)](https://openai.com/index/introducing-chatgpt-images-2-5/) | OpenAI | Freemium | ChatGPT's native image model (gpt-image-2.5, released 2026-09-08): generates and edits images with accurate text rendering, reference-image preservation and multi-turn editing; usable for annotated scientific figures and infographics. Instant mode on all ChatGPT tiers including free. |
-| [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) | Google DeepMind | Paid | State-of-the-art image generation with legible text in multiple languages, up to 4K resolution, and real-time Google Search integration for accurate diagrams and educational visuals. SynthID watermarked. |
+| [ChatGPT Images (Images 2.6)](https://openai.com/index/introducing-images-2-6/) | OpenAI | Freemium | ChatGPT's image generation (Images 2.6, released 2026-11-04): generates images, edits them over several rounds, and creates animated GIFs. Available in ChatGPT and Codex on all subscription tiers, and through the API. |
+| [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) | Google DeepMind | Paid | Generate and edit images with legible text in many languages at 1K, 2K or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics. SynthID watermarked; in the Gemini app it requires a paid Google AI plan. |
 
 </details>
 
@@ -521,7 +520,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [OpenAI Prism](https://prism.openai.com/) | OpenAI | Free | Write and collaborate on scientific documents in a browser-based LaTeX workspace with integrated AI. Supports document-level editing, equations, references, and shared projects; available free with a personal ChatGPT account. |
-| [Overleaf AI Assist](https://www.overleaf.com/about/ai-features) | Overleaf (Digital Science) | Freemium | AI built into the standard collaborative LaTeX editor: explains and fixes LaTeX compile errors, generates tables and equations from images or prompts (TeXGPT), and gives Writefull-powered language feedback trained on published papers. Free daily allowances on all plans. |
+| [Overleaf AI](https://www.overleaf.com/about/ai-features) | Overleaf (Digital Science) | Freemium | AI built into the standard collaborative LaTeX editor: explains and fixes LaTeX compile errors, generates tables and equations from images or prompts (TeXGPT), and gives Writefull-powered language feedback trained on published papers. Free daily allowances on all plans. |
 | [Writefull](https://www.writefull.com/) | Digital Science (sister company of Overleaf) | Freemium | Language feedback for scientific text from models trained on millions of published journal articles, delivered inside Overleaf (edits in LaTeX source), Word, or a standalone Revise uploader. Adds paraphrasing, abstract/title generation, and TeXGPT table/equation code generation. |
 
 <details><summary>More tools for this task (2)</summary>
@@ -541,7 +540,7 @@ Tasks grouped by research stage:
 |---|---|---|---|
 | [Enago AI Disclosure](https://www.enago.com/ai-disclosure-statement-generator/) | Enago | Free | Generate an AI Disclosure Statement for your manuscript that you can use while submitting your manuscript to a publisher. |
 | [Proofig + PubShield](https://www.proofig.com/pubshield/) | Proofig AI / Turnitin | Institutional | Screen manuscripts through PubShield’s institutional quality-assurance workflow, combining Proofig image-integrity checks with text-similarity screening and additional manuscript checks. Helps authors and institutions identify issues before journal submission. |
-| [Prophy](https://www.prophy.ai/) \* | Prophy | — | Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Prophy serves publishers, funders, and research offices; public access remains demo-led with no listed price. |
+| [Prophy](https://www.prophy.ai/) \* | Prophy | — | Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; Referee Finder is demo-led with no listed price, though personal accounts can be registered (scope not tested). |
 | [RegCheck](https://regcheck.app/) | Psychology of Digitalisation group, University of Bern (SNSF-funded) | Free | Upload a preregistration (or ClinicalTrials.gov link) plus the final paper; an LLM compares them dimension-by-dimension and flags deviations, quoting verbatim text from both documents so every judgement is checkable. Free, with API. |
 | [SciScore](https://sciscore.com/) | SciCrunch, Inc. | Paid | Check a manuscript’s methods for reported blinding, randomization, power analysis, and research-resource identifiers (RRIDs), then review missing items against reporting guidelines. Paid author reports are available through Aseda Sciences; the score assesses reporting completeness. |
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | Stanford ML Group | Free | Submit a research paper to Stanford Agentic Reviewer for AI-generated review feedback. The interface supports venue context and returns suggestions for revision; researchers should evaluate the feedback themselves. |
@@ -551,9 +550,9 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Manusights](https://manusights.com/) | Manusights | Freemium | Check a manuscript’s submission readiness, methods, figures, and citation support, then prioritize revisions. A free Readiness Scan and paid Full Review are available; the service publishes manuscript-handling controls in its Trust Center. |
-| [QED Science](https://www.qedscience.com/) | QED Science | Freemium | Examine manuscript or grant claims, identify logical and methodological gaps, and assess novelty against related work. Academic researchers can request a free account; enterprise access serves commercial research teams. |
-| [Review-it](https://review-it.ai/) | Review-it AI | Paid | Review academic documents for strengths, weaknesses, structural improvements, and suitable journals. The service offers AI-assisted feedback for manuscript revision; consult its current plans before uploading a document. |
-| [Reviewer3](https://reviewer3.com/) | Reviewer3 | Paid | Check manuscripts for reference problems, unsupported claims, methodological issues, and other submission risks. Separate workflows support authors, reviewers, and editorial teams; findings are organized for human review. |
+| [QED Science](https://www.qedscience.com/) | QED Science | Freemium | Examine manuscript or grant claims, identify logical and methodological gaps, and assess novelty against related work. Researchers can sign up for a free account; a premium product for pharma and biotech teams is by early-access request. |
+| [Review-it](https://review-it.ai/) | Review-it (developed by Zaytrics) | Paid | Review academic documents for strengths, weaknesses, structural improvements, and suitable journals. The service offers AI-assisted feedback for manuscript revision; consult its current plans before uploading a document. |
+| [Reviewer3](https://reviewer3.com/) | Reviewer3 | Freemium | Check manuscripts for reference problems, unsupported claims, methodological issues, and other submission risks. Separate workflows support authors, reviewers, and editorial teams; findings are organized for human review. |
 
 </details>
 
@@ -564,7 +563,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Argos](https://www.scitility.com/) | Scitility PBC | Freemium | Check references for retractions and other integrity concerns, monitor citation-related risks, and investigate flagged publications. Scitility provides interfaces and API access for researchers and organizations. |
-| [Pangram](https://www.pangram.com/) | Pangram Labs (Brooklyn, NY, founded 2023) | Freemium | Classifies text as human- or AI-written with per-document and per-sentence results via web dashboard and API; 20 free checks daily. Reports a 1-in-10,000 false-positive rate, with an independent University of Chicago evaluation. |
+| [Pangram](https://www.pangram.com/) | Pangram Labs (Brooklyn, NY, founded 2023) | Freemium | Classifies text as human- or AI-written with per-document and per-segment results via web dashboard and API; 20 free checks daily. Reports a 1-in-10,000 false-positive rate, with an independent University of Chicago evaluation. |
 | [Problematic Paper Screener](https://www.irit.fr/~Guillaume.Cabanac/problematic-paper-screener) | Guillaume Cabanac, IRIT / Universite de Toulouse (with Labbe & Magazinov) | Free | Browsable dashboard screening the literature with detectors for tortured phrases, SCIgen/Mathgen text, citejacking, Seek & Blastn nucleotide errors, problematic cell lines, and retracted or concerning references. Check a DOI before citing it, or trawl your field for flagged papers. |
 | [statcheck](https://statcheck.io/) | Michele Nuijten & Sacha Epskamp (Tilburg University) | Free | Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom. |
 
@@ -592,13 +591,13 @@ Tasks grouped by research stage:
 |---|---|---|---|
 | [Paper2Poster](https://github.com/Paper2Poster/Paper2Poster) | Paper2Poster (open-source, NeurIPS 2025) | Free | Multi-agent pipeline that converts a paper PDF into an editable PowerPoint conference poster: parses the paper into assets, plans a panel layout, renders and self-corrects with VLM feedback. Runs locally or via API models; Docker supported. |
 | [Paper2Video](https://github.com/showlab/Paper2Video) | Show Lab, NUS (open-source) | Free | Convert LaTeX paper sources into a conference-talk video with slides, narration, subtitles, and synchronized cursor movements. Open-source local software; setup and model compute are required, with a 48GB GPU recommended and an optional talking-head presenter. |
-| [Yoodli](https://yoodli.ai/use-cases/public-speaking) | Yoodli | Freemium | Records a practice talk via webcam or uploaded video and scores filler words, pacing, eye contact, clarity, and structure, benchmarking each rehearsal against the last; AI follow-up questions simulate audience Q&A after a conference talk. |
+| [Yoodli](https://yoodli.ai/use-cases/public-speaking) | Yoodli | Freemium | Rehearse a talk in private and get scored feedback on pacing, filler words, clarity, conciseness, and structure, with progress tracked across sessions; opt-in AI follow-up questions prepare you for Q&A. The free Starter plan is limited to 5 lifetime sessions. |
 
 <details><summary>More tools for this task (3)</summary>
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [ChatSlide](https://www.chatslide.ai/guides/research-poster-presentation-ai-guide) | ChatSlide AI | Freemium | Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx. |
+| [ChatSlide](https://www.chatslide.ai/guides/research-poster-presentation-ai-guide) \* | ChatSlide AI | Freemium | Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx. |
 | [PowerPoint Speaker Coach](https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach) | Microsoft | Free | Rehearse a talk against your actual slide deck inside PowerPoint (web, Windows, Mac, mobile); flags pacing, pitch, filler words, monotone delivery, and reading text off slides, then produces a rehearsal report with statistics. |
 | [VirtualSpeech](https://virtualspeech.com/platform/public-speaking) | VirtualSpeech Ltd | Paid | Practice presentations in simulated settings using your slides, then receive feedback on content and delivery and answer AI-generated audience questions. Browser and VR options support individual or organizational training. |
 
@@ -613,14 +612,14 @@ Tasks grouped by research stage:
 | [Audemic Scholar](https://audemic.io/) | Audemic | Paid | Reads uploaded or reference-manager-imported papers aloud with synchronized text highlighting; reorder sections, capture highlights and notes. Dyslexia-friendly fonts, background color options, and adjustable pacing support researchers with dyslexia, ADHD, or visual impairment. |
 | [Cassyni](https://cassyni.com/) | Cassyni (founders of Mendeley, Publons, Kopernio) | Freemium | Runs and records research seminars, then AI-enhances them: transcripts, slide extraction, semantic chapters, resolved references to cited papers, and a DOI per talk — turning seminars into citable, searchable scholarly objects researchers can browse. |
 | [Kudos](https://www.growkudos.com/) | Kudos Innovations Ltd | Freemium | Researcher creates a free showcase page explaining a publication in plain language; Kudos's AI service drafts the summary and a paid campaign promotes it via email, social media, and themed showcases, with tracked views, Altmetric scores, and citations. |
-| [Listening](https://www.listening.com/) | Listening (listening.com) | Paid | Converts paper PDFs into natural-sounding audio that automatically skips citations, references, and footnotes; listen by section (abstract, results) at up to 4x speed. Mobile apps and Chrome extension for consuming a reading backlog while commuting. |
-| [Wondercraft](https://www.wondercraft.ai/tools/research-paper-to-podcast-generator) | Wondercraft Limited | Freemium | Turns an uploaded paper or URL into a conversational podcast episode; edit the script word-by-word, choose or clone voices, add team review flows, then export WAV or publish toward Spotify and Apple Podcasts. Free tier includes starter credits. |
+| [Listening](https://www.listening.com/) | Listening (listening.com) | Paid | Converts paper PDFs into natural-sounding audio that automatically skips citations, references, and footnotes; listen by section (abstract, results) at up to 3x speed. Mobile apps and Chrome extension for consuming a reading backlog while commuting. |
+| [Wondercraft](https://www.wondercraft.ai/tools/research-paper-to-podcast-generator) | Wondercraft Limited | Freemium | Turns a pasted paper URL, text, or upload into a conversational podcast episode: edit the script, choose voices, invite co-authors to comment and approve, then download or share on Spotify and Apple Podcasts. Free plan includes 150 credits. |
 
 <details><summary>More tools for this task (1)</summary>
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [ElevenReader](https://elevenreader.io/) | ElevenLabs | Freemium | Free reader app from ElevenLabs that voices PDFs, preprints, and web articles with realistic neural voices, reading abbreviations naturally ('e.g.' as 'for example'). 10 free hours monthly; Ultra ($99/yr) adds smart imports that strip headers and footers. |
+| [ElevenReader](https://elevenreader.io/) | ElevenLabs | Freemium | Reader app from ElevenLabs that voices PDFs, preprints, and web articles in a choice of synthetic voices. 10 free hours monthly; Ultra ($99/yr) adds unlimited listening for uploads and imports that skip headers and footers. |
 
 </details>
 
@@ -631,16 +630,16 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Google Patents](https://patents.google.com/) | Google | Free | Free worldwide patent full-text search with ML features: machine-classified CPC code suggestions, 'Similar' documents ranked by a full-text model, one-click 'Find prior art' scoped to before the priority date, SMILES chemical-structure search, and Google Scholar non-patent literature integration. |
-| [PQAI](https://projectpq.ai/) | Project PQAI (nonprofit initiative, AT&T / Georgia IP Alliance) | Free | Paste a plain-language invention description; deep-learning models trained on examiner citation data return ranked prior art from USPTO, EPO and open-access journals, plus concept extraction and CPC/IPC code suggestions. Open-source (MIT); free web search, paid API tiers. |
+| [PQAI](https://projectpq.ai/) | Project PQAI (initiative by AT&T, GLIPA (Global IP Alliance), InspireIP, GreyB) | Freemium | Paste a plain-language invention description; models trained on examiner citations return ranked prior art from USPTO, EPO and open-access journals, plus concept extraction and CPC/IPC code suggestions. Open-source (MIT); free search (20 results per query), paid PQAI+ and API tiers. |
 | [The Lens](https://about.lens.org/) | The Lens Limited (Australian non-profit, wholly owned subsidiary of SPIE; formerly Cambia) | Freemium | Links 155M+ patent records with 270M+ scholarly works: landscape dashboards, patent-to-paper citation mapping, PatSeq search for DNA/protein sequences inside patents, freedom-to-operate style filtering. Free personal accounts for academic researchers (exports up to 50,000 records); institutional toolkit for universities. |
 
 <details><summary>More tools for this task (3)</summary>
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [CAS SciFinder Prior Art](https://www.cas.org/resources/cas-insights/prior-art-search-and-analysis-scientific-ip-strategies) | CAS (American Chemical Society) | Institutional | Inside CAS SciFinder: paste 200+ characters of invention text (claims or abstract) and AI algorithm streams return similar patents and non-patent literature published before your priority date, drawing on CAS's human-curated chemistry collection including Markush structures. |
-| [InventGenie](https://www.inventgenie.com/for-researchers) | InventGenie (Calgary, Canada) | Paid | Turns research papers, notes and technical input into structured invention-disclosure building blocks: draft patent claims, specification text and figure suggestions, formatted for tech-transfer review, with multi-inventor collaboration. Pay-per-draft or monthly seat pricing (free trial); attorney review still required before filing. |
-| [PatSnap](https://www.patsnap.com/) | PatSnap | Paid | AI innovation-intelligence platform: patent landscape maps, novelty and FTO search agents (Eureka), drafting agents, litigation and market data, biosequence and chemical structure search. Tech transfer offices use it to judge whether an invention's space is commercially active before funding proof-of-concept. |
+| [CAS SciFinder Prior Art Analysis](https://www.cas.org/resources/cas-insights/prior-art-search-and-analysis-scientific-ip-strategies) | CAS (American Chemical Society) | Institutional | Inside CAS SciFinder: starting from a patent record, Prior Art Analysis uses AI-based relevance prediction over CAS concepts, indexed substances, IPC codes and full text to return a ranked list of earlier patents and non-patent literature. |
+| [InventGenie](https://www.inventgenie.com/for-researchers) | InventGenie (Calgary, Canada) | Paid | Organizes research results into structured invention-disclosure building blocks: draft patent claims, specification text and figure suggestions, formatted for tech-transfer review, with multi-inventor collaboration. Pay-per-draft or monthly seat pricing (free trial); attorney review still required before filing. |
+| [Patsnap](https://www.patsnap.com/) | PatSnap | Paid | AI innovation-intelligence platform: patent landscape maps, novelty and FTO search agents (Eureka), drafting agents, litigation and market data, biosequence and chemical structure search. Tech transfer offices use it to judge whether an invention's space is commercially active before funding proof-of-concept. |
 
 </details>
 
@@ -660,14 +659,20 @@ Noticed but not properly vetted yet — waitlisted, too young, or missing a priv
 [sweep 2026-09-11] Still 'Express interest' only (gate 2, usable this week, fails); Nature paper and CDC-forecasting claim reconfirmed. Keep candidate until self-serve access opens.
 
 [sweep 2026-10-15] The live Google Labs page still offers Express interest. Gate 2 fails; retained candidate. Removed the historical disease-forecasting result from the short product description. Sources: https://labs.google/science
-- [Gemini Co-Scientist](https://labs.google/science) — [sweep 2026-08-18] description flagged: Fetched labs.google/science and blog.google I/O 2026 post: Co-Scientist Nature paper confirmed, but Stanford liver-fibrosis/Vorinostat result was published in Advanced Science, not Nature. Access via 'Express interest' waitlist. Google-branded (blog.google/labs.google), not DeepMind.
+
+[sweep 2026-12-02] labs.google/science now leads with 'Co-Scientist Workbench' (Early Access Program, interest form) that brings the three experiments together; Computational Discovery still listed, access still Express interest. Gate 2 fails; kept candidate. Sources: https://labs.google/science
+- [Co-Scientist (Google Labs)](https://labs.google/science) — [sweep 2026-08-18] description flagged: Fetched labs.google/science and blog.google I/O 2026 post: Co-Scientist Nature paper confirmed, but Stanford liver-fibrosis/Vorinostat result was published in Advanced Science, not Nature. Access via 'Express interest' waitlist. Google-branded (blog.google/labs.google), not DeepMind.
 [sweep 2026-09-11] Gate 2 fails: still 'Express interest' waitlist on labs.google/science (gradual rollout, no open access as of Sept 2026) — keep candidate. Description fix: Stanford vorinostat result is Advanced Science 2025, not Nature; Co-Scientist paper itself is in Nature (blog.google).
 
 [sweep 2026-10-15] The live Google Labs page still offers Express interest. Gate 2 fails; retained candidate. Simplified the description to current advertised capabilities. Sources: https://labs.google/science
+
+[sweep 2026-12-02] Name changed from 'Gemini Co-Scientist': that string does not appear on the page, which uses 'Co-Scientist', 'Co-Scientist Workbench' and 'Hypothesis Generation' (file slug unchanged). Description updated for the Co-Scientist Workbench Early Access Program. Kept candidate (gate 2): every entry point is still an interest form. Sources: https://labs.google/science
 - [Literature Insights (Gemini for Science)](https://labs.google/science) — [sweep 2026-08-18] Fetched labs.google/science: Literature Insights listed, built with Gemini Notebook; tables, reports, slide decks, infographics confirmed. Access is 'Express interest' only — no open availability. Audio/video overviews not confirmed.
 [sweep 2026-09-11] Gate 2 fails: still 'Express interest' waitlist, gradual rollout — keep candidate. Audio/video overviews now confirmed on blog.google I/O post (previous caveat resolved). Description accurate.
 
 [sweep 2026-10-15] Live Google Labs page confirms literature search, extraction tables, and generated artifacts, but access is still Express interest. Gate 2 fails; retained candidate. Sources: https://labs.google/science
+
+[sweep 2026-12-02] Description rewritten to the page's feature list; removed 'custom searchable attributes', 'video overviews' and the research-gaps sentence (not on the page for this experiment). Kept candidate (gate 2): Express interest only. The page now opens with the Co-Scientist Workbench Early Access Program, which may absorb this experiment. Sources: https://labs.google/science
 - [Nature Research Assistant](https://natureresearchassistant.com/) — [sweep 2026-08-18] Fetched site: Springer Nature confirmed, still beta; new users must join waiting list, no pricing disclosed. Summaries, paper chat, figure descriptions with audio all confirmed on page.
 [sweep 2026-09-11] Still beta + waiting list, no pricing: fails gate 2 (usable this week). Keep candidate; re-check next sweep. New 'Manuscript Adviser' feature and publisher-agnostic scope now on page.
 
@@ -684,6 +689,12 @@ Noticed but not properly vetted yet — waitlisted, too young, or missing a priv
 [sweep 2026-09-11] Access is request/invite-gated per Ascent Bio docs (alpha program) and blog (request an access link); no public pricing. Per gate 2 waitlist tools are candidate, not active. Revert to active if self-serve signup is confirmed.
 
 [sweep 2026-10-15] The homepage still ends with Request Access; the account endpoint returned a bot challenge. No self-serve trial or published pricing was verified. Retained candidate, with no claim of a shutdown. Sources: https://www.ascentbio.ai/
+
+[sweep 2026-12-02] Description limited to what the homepage states; removed 'targeted protein degradation' and 'end-to-end traceability' (not on the page today). Kept candidate (gate 2): the page still ends with Request Access, the app shows a maintenance page and no price is published. Sources: https://www.ascentbio.ai/
+- [Potato](https://potato.ai/) — [sweep 2026-08-18] potato.ai fetched: first product 'The Optimizer' opening for early access with selected teams; beta request page; app at app.potatodemo.com. University list mostly matches; Harvard and Wiley RAG not confirmed on current page.
+[sweep 2026-09-11] Free Open Access plan now openly sign-uppable -> passes gate 2; real entity (Happy Potato, Inc., Seattle), privacy policy and pricing on site -> gate 4; alive. Recommend promote to active/extended, access freemium, domain life-sciences. Description rewritten: Stanford/MIT/Harvard list and Wiley RAG not on current site. Caveat: privacy policy allows Potato to use inputs/outputs to improve its own services.
+
+[sweep 2026-12-02] Status active -> candidate and access freemium -> waitlist (gate 2): the pricing page now offers the introductory tools 'free upon request' to select users (Request Access) and the paid tiers through 'Request Early Access'. The open sign-up recorded on 2026-09-11 is no longer what the page says. Description updated to match. Sources: https://www.potato.ai/pricing/
 - [Genemod](https://genemod.net/) — [discovery 2026-08-18] Unique use case: Conversational agent acting over lab inventory and sample records (the inventory/ordering AI slot), or null if judged too close to generic ELN AI Adoption: Capterra and FitGap listings; own academic-labs pricing packages Weakest vetting: genemod.net pages repeatedly failed direct fetch (oversized pages); AI-agent and pricing claims come from genemod.net snippets via search. ~$199/month, 14-day trial, annual contract; no confirmed permanent free tier.
 [sweep 2026-09-11] Still cannot fetch genemod.net directly. Alive, but Capterra now shows contact-for-pricing with no trial/free version; fails gate 4 (transparent pricing) and gate 2 is unverified. Keep candidate.
 
@@ -705,6 +716,8 @@ Noticed but not properly vetted yet — waitlisted, too young, or missing a priv
 
 [sweep 2026-10-15] The previously recorded paid-Gemini requirement was not confirmed on the inspected page; its Add credits step means author attribution. No price was established, so changed paid to unknown. Generated material and feedback may support research/model improvement; retained candidate pending clear access and manuscript-data terms. Sources: https://www.papertok.com
 
+[sweep 2026-12-02] UW News 2026-06-25 states access needs a paid Google Gemini subscription; site still has no privacy policy and its open-source link is a placeholder. Gate 4 fails. Sources: https://www.washington.edu/news/2026/06/25/papertok-an-ai-system-that-helps-users-turn-research-papers-into-short-engaging-videos/
+
 ## Retired
 
 Kept for the record.
@@ -712,6 +725,8 @@ Kept for the record.
 - **ChatGPT Atlas** (deprecated) — Discontinued by OpenAI around 2026-08-09; the standalone Atlas browser was folded into the ChatGPT desktop app. Kept for the historical record.
 
 [sweep 2026-10-15] Official OpenAI support confirms Atlas shut down on 9 August 2026. The old URL now serves the generic ChatGPT interface, which is not evidence of a browser relaunch. Sources: https://chatgpt.com/atlas; https://help.openai.com/en/articles/20001371
+
+[sweep 2026-12-02] Description: 'moved into ChatGPT and Codex' replaced by the ChatGPT desktop app and a ChatGPT Chrome extension; Codex is not mentioned in the sources opened today. The new wording rests on press (TechCrunch, 9 July 2026); OpenAI's retirement help article gives no calendar date. Sources: https://techcrunch.com/2026/07/09/openai-is-shutting-down-atlas-but-its-ai-browser-ambitions-are-still-growing/
 - **You.com** (deprecated) — [sweep 2026-08-18] description flagged: Fetched you.com twice: now an enterprise/developer API platform (Search, Contents, Research, Finance APIs); no ARI or consumer answer engine mentioned. 2026 reporting confirms pivot; consumer plans gone. Usage-billed with one-time trial credits.
 [sweep 2026-09-11] Resolved needs-review: the consumer AI search/ARI product the entry described no longer exists; you.com is a usage-billed retrieval/research API for developers (pivot confirmed 2026). Deprecated with epitaph — not usable by students as an AI search engine. If a developer-API category ever exists, it could be re-listed there.
 

@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] OpenAI help article renamed ''Data analysis with ChatGPT'' (same
   article ID); ''20 files'' is the per-GPT limit, not per conversation, so dropped. Consider
   renaming entry to ''ChatGPT Data Analysis''. Figures from help-center search snippets; direct

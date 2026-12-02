@@ -2,12 +2,14 @@ name: Litmaps
 category: citation-networks-reference-management
 provider: Litmaps
 url: https://www.litmaps.com/
-description: Interactive citation network visualizations showing papers by publication
-  year and citation relationships. Automated monitoring alerts when new relevant papers
-  are published. Integrates OpenAlex, Semantic Scholar, and Crossref.
+description: Build interactive citation maps that plot papers by publication date
+  and citation count, and get alerts when new related papers appear. Draws on Crossref,
+  Semantic Scholar and OpenAlex metadata.
 access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
+notes: '[sweep 2026-12-02] Description cut from three sentences to two and rewritten
+  capability-first; no factual change. Sources: https://docs.litmaps.com/en/articles/7212085-litmaps-database-coverage-open-access-and-article-indexing'

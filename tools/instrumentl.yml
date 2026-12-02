@@ -19,4 +19,7 @@ notes: '[sweep 2026-09-11] Site blocks fetch (403); alive per search, $55M Summi
 
   [sweep 2026-10-15] Direct website access was blocked; the official help article was retrieved
   through web browsing and confirms the current Discover beta and its access conditions. Removed
-  the unverified starting price. Sources: https://www.instrumentl.com/; https://help.instrumentl.com/en/articles/15723039-the-new-instrumentl-discover-beta'
+  the unverified starting price. Sources: https://www.instrumentl.com/; https://help.instrumentl.com/en/articles/15723039-the-new-instrumentl-discover-beta
+
+
+  [sweep 2026-12-02] Scripted fetches hit a Cloudflare challenge on every official page. Opened https://www.instrumentl.com/ in a browser: the site is live (title "Instrumentl - Your intelligent grant operating system") and describes AI drafting of proposals and grant tracking. The homepage shows neither the "AI Prospecting Assistant" nor a free trial, which the description states; those two points were not confirmed today, so last_verified is not updated. Maintainer to review the description.'

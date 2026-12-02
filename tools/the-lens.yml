@@ -12,7 +12,7 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Seeing which patents cite your own
   papers, and finding biological sequences buried in patents (PatSeq) — the scholarly-patent
   bridge no general assistant or single-corpus tool covers Adoption: Listed on WIPO
@@ -24,4 +24,9 @@ notes: '[discovery 2026-08-18] Unique use case: Seeing which patents cite your o
   [sweep 2026-09-11] The Lens Limited is now a wholly owned subsidiary of SPIE (relaunch
   announced 2026-06-26); platform, free personal accounts and 50,000-record exports
   unchanged, so status stays active rather than acquired. $1,000/yr commercial figure
-  not re-verified.'
+  not re-verified.
+
+
+  [sweep 2026-12-02] Release 9.10 (2026-10-12) adds Lens.org Beta with AI natural-language
+  search (LLM turns a prompt into a Lens query; 10 searches/day, signed-in users).
+  $1,000 USD/yr individual commercial use re-verified 2026-12-02. Sources: https://about.lens.org/release-9-10/'

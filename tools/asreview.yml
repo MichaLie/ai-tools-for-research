@@ -10,10 +10,14 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: transparent, simulatable machine-learning
   screening you can audit and run offline — the only open-source option with a validation/simulation
   framework Adoption: Europe PMC: 313 Methods-section mentions; site reports 638k+
   installations; v2.0 released, actively maintained on GitHub Single-reviewer paradigm
   by default (Crowdscreen adds collaboration); local install required, which is a
-  feature for GDPR but a hurdle for novices.'
+  feature for GDPR but a hurdle for novices.
+
+
+  [sweep 2026-12-02] Site now reports 903K+ installations; current release line is
+  v3 (3.0.8, 2026-06-18, PyPI). Sources: https://pypi.org/project/asreview/'

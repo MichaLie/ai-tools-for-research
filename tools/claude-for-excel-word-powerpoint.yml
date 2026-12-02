@@ -4,13 +4,13 @@ provider: Anthropic
 url: https://claude.com/claude-for-microsoft-365
 description: 'Revise Office files with shared context across applications: analyze Excel workbooks,
   edit Word text with tracked changes, build PowerPoint slides from templates, and draft Outlook
-  replies. Requires a paid Claude plan; Outlook remains beta.'
+  replies. Requires a paid Claude plan.'
 access: paid
 domain: general
 status: active
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] anthropic.com/claude/excel is 404. Official page fetched: product
   is branded ''Claude for Microsoft 365''. GA May 7 2026, Outlook beta, AppSource install,
   all-paid-plans access all confirmed.
@@ -25,4 +25,9 @@ notes: '[sweep 2026-08-18] anthropic.com/claude/excel is 404. Official page fetc
   task represented by Microsoft Copilot. Shared cross-file context remains a meaningful distinction;
   feature parity is not claimed. Bowdoin documents an actual Claude Office pilot and cross-file
   setup, so this is not an absence-of-adoption finding. Sources: https://bowdoin.teamdynamix.com/TDClient/1814/Portal/KB/Article/174810/Install-the-Claude-add-in-for-Excel-Word-and-PowerPoint;
-  https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook'
+  https://claude.com/resources/articles/collaborate-with-claude-across-excel-powerpoint-word-and-outlook
+
+
+  [sweep 2026-12-02] Removed ''Outlook remains beta'': the pages opened say Claude for Excel,
+  PowerPoint, Word and Outlook are generally available on all paid Claude plans. Sources:
+  https://claude.com/docs/office-agents/outlook'

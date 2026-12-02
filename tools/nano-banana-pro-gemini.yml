@@ -2,16 +2,24 @@ name: Nano Banana Pro (Gemini)
 category: scientific-image-generation
 provider: Google DeepMind
 url: https://deepmind.google/models/gemini-image/pro/
-description: State-of-the-art image generation with legible text in multiple languages,
-  up to 4K resolution, and real-time Google Search integration for accurate diagrams
-  and educational visuals. SynthID watermarked.
+description: Generate and edit images with legible text in many languages at 1K, 2K
+  or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics.
+  SynthID watermarked; in the Gemini app it requires a paid Google AI plan.
 access: paid
 domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Page alive, claims supported. access paid -> freemium:
   reachable via the free Gemini app with a limited daily quota (third-party guides;
   DeepMind page lists Gemini-app availability without pricing). Note Nano Banana 2
-  / 2 Lite now exist; Pro remains the current high-fidelity model page.'
+  / 2 Lite now exist; Pro remains the current high-fidelity model page.
+
+
+  [sweep 2026-12-02] Description: removed ''State-of-the-art'' (marketing adjective)
+  and ''real-time Google Search integration'' (not on the DeepMind page). Gemini app
+  page: free tier uses Nano Banana 2; Nano Banana Pro is reached via "Redo with Pro"
+  on Google AI Plus/Pro/Ultra. Keep access: paid. Nano Banana 2.1 is now Google''s
+  top image model in the app. Sources: https://deepmind.google/models/gemini-image/pro/;
+  https://gemini.google/overview/image-generation/?hl=en'

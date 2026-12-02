@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: Renamed Gemini Notebook (Wikipedia: July 16,
   2026); notebooklm.google 301s to notebook.google, app login at notebook.google.com. Free
   plus paid Plus tier confirmed; ''500 notebooks Pro tier'' and 50-source limits unverified.

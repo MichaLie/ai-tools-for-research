@@ -3,14 +3,14 @@ category: ai-manuscript-review-disclosure
 provider: QED Science
 url: https://www.qedscience.com/
 description: Examine manuscript or grant claims, identify logical and methodological gaps,
-  and assess novelty against related work. Academic researchers can request a free account;
-  enterprise access serves commercial research teams.
+  and assess novelty against related work. Researchers can sign up for a free account; a premium
+  product for pharma and biotech teams is by early-access request.
 access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] ''1,000+ institutions'' -> ''1,500 institutions / 70+ countries''
   per QED Science press release 2026-06-24 (own blog). Site now brands the product ''QED Science''
   / ''QED Score''; ''q.e.d.'' no longer visible - consider renaming entry. access freemium
@@ -18,4 +18,10 @@ notes: '[sweep 2026-09-11] ''1,000+ institutions'' -> ''1,500 institutions / 70+
 
 
   [sweep 2026-10-15] Current academic signup is visible. Removed adoption counts not restated
-  on the inspected page. Sources: https://www.qedscience.com/'
+  on the inspected page. Sources: https://www.qedscience.com/
+
+
+  [sweep 2026-12-02] Description: researchers sign up for a free account themselves (no request
+  step); the premium product for pharma and biotech is by early-access request. The page''s
+  statements on whether uploads are used to train QED''s models conflict with each other.
+  Sources: https://www.qedscience.com/'

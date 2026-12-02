@@ -10,6 +10,6 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-10-15] The submission interface is live. Removed correlation figures not
   established on the fetched product page. Sources: https://paperreview.ai/'

@@ -2,17 +2,21 @@ name: ElevenReader
 category: communication-accessibility
 provider: ElevenLabs
 url: https://elevenreader.io/
-description: Free reader app from ElevenLabs that voices PDFs, preprints, and web
-  articles with realistic neural voices, reading abbreviations naturally ('e.g.' as
-  'for example'). 10 free hours monthly; Ultra ($99/yr) adds smart imports that strip
-  headers and footers.
+description: Reader app from ElevenLabs that voices PDFs, preprints, and web articles
+  in a choice of synthetic voices. 10 free hours monthly; Ultra ($99/yr) adds unlimited
+  listening for uploads and imports that skip headers and footers.
 access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Adoption: Genomics researcher Stephen Turner''s ''Paired
   Ends'' Substack (Apr 2025) documents using it to listen to preprints and papers
   General-purpose reader, not academia-specific; no citation skipping. GenFM podcast
-  feature not confirmed on current site.'
+  feature not confirmed on current site.
+
+
+  [sweep 2026-12-02] Removed the abbreviation example (''e.g.'' read as ''for example''),
+  which is not on the page today, and the adjective ''realistic''; Ultra wording follows
+  the pricing page. Sources: https://elevenreader.io/pricing'

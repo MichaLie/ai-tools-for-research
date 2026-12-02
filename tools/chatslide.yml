@@ -7,7 +7,7 @@ description: Upload a paper or paste an abstract; generates a single-page academ
   PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx.
 access: freemium
 domain: general
-status: active
+status: needs-review
 tier: extended
 added: 2026-08
 last_verified: '2026-10-15'
@@ -15,4 +15,12 @@ notes: '[discovery 2026-08-18] Unique use case: No-code hosted paper-to-poster w
   print-size and editable-pptx export (the accessible counterpart to Paper2Poster)
   Adoption: Self-reported use at 750+ universities — unverified externally Free tier
   is 100 signup credits; paid from $99/yr. States GDPR compliance and has a privacy
-  policy. Small SF startup; adoption claims are its own.'
+  policy. Small SF startup; adoption claims are its own.
+
+
+  [sweep 2026-12-02] Status active -> needs-review. The listed guide still describes
+  A0 / 36 x 48 in poster output, but ChatSlide''s own research page says print-ready
+  A0 and A1 poster export and poster layouts are ''on the roadmap''. The entry''s
+  claim cannot be confirmed without generating a poster; maintainer to test. Description
+  unchanged; last_verified not updated. The EDU40 discount on the same page is ''.edu
+  only''. Sources: https://chatslide.ai/research'

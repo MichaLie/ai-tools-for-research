@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Dropped unsupported ''46% of code'' figure; ''up to 55%'' still
   on page. New Max ($100/mo) tier and agent delegation to Claude/Codex agents added on page;
   access stays freemium.

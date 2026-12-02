@@ -10,7 +10,7 @@ domain: general
 status: candidate
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Paper to short-form social video for public
   science communication Adoption: CHI 2026 paper (Barcelona, April 2026); TechXplore coverage
   June 2026 Academic prototype, live site with generate button; requires user''s paid Google
@@ -24,4 +24,9 @@ notes: '[discovery 2026-08-18] Unique use case: Paper to short-form social video
   [sweep 2026-10-15] The previously recorded paid-Gemini requirement was not confirmed on
   the inspected page; its Add credits step means author attribution. No price was established,
   so changed paid to unknown. Generated material and feedback may support research/model improvement;
-  retained candidate pending clear access and manuscript-data terms. Sources: https://www.papertok.com'
+  retained candidate pending clear access and manuscript-data terms. Sources: https://www.papertok.com
+
+
+  [sweep 2026-12-02] UW News 2026-06-25 states access needs a paid Google Gemini subscription;
+  site still has no privacy policy and its open-source link is a placeholder. Gate 4 fails.
+  Sources: https://www.washington.edu/news/2026/06/25/papertok-an-ai-system-that-helps-users-turn-research-papers-into-short-engaging-videos/'

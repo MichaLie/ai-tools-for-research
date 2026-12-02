@@ -1,17 +1,18 @@
 name: PQAI
 category: patents-tech-transfer
-provider: Project PQAI (nonprofit initiative, AT&T / Georgia IP Alliance)
+provider: Project PQAI (initiative by AT&T, GLIPA (Global IP Alliance), InspireIP,
+  GreyB)
 url: https://projectpq.ai/
-description: Paste a plain-language invention description; deep-learning models trained
-  on examiner citation data return ranked prior art from USPTO, EPO and open-access
-  journals, plus concept extraction and CPC/IPC code suggestions. Open-source (MIT);
-  free web search, paid API tiers.
-access: free
+description: Paste a plain-language invention description; models trained on examiner
+  citations return ranked prior art from USPTO, EPO and open-access journals, plus
+  concept extraction and CPC/IPC code suggestions. Open-source (MIT); free search
+  (20 results per query), paid PQAI+ and API tiers.
+access: freemium
 domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Free, open-source semantic prior-art
   search an academic can run before submitting an invention disclosure; API is explicitly
   pitched at university tech transfer offices Adoption: Unified Patents support article
@@ -20,4 +21,12 @@ notes: '[discovery 2026-08-18] Unique use case: Free, open-source semantic prior
   jurisdictions; results are a first-pass screen, not a professional novelty search.
 
   [sweep 2026-09-11] Site now lists API access as paid (tiered); web search still
-  free. Description adjusted; MIT license not re-checked this sweep.'
+  free. Description adjusted; MIT license not re-checked this sweep.
+
+
+  [sweep 2026-12-02] access free -> freemium: the pricing page lists a Free plan (up
+  to 20 results per query, no API), PQAI+ and paid API tiers. Provider wording follows
+  the site''s ''An initiative by'' block (AT&T, GLIPA, InspireIP, GreyB); glipa.org
+  is titled ''Global IP Alliance'' (the entry said ''Georgia IP Alliance''), and ''nonprofit''
+  was not seen on the pages opened. Description shortened to stay within 40 words
+  (''deep-learning'' dropped). Sources: https://projectpq.ai/; https://projectpq.ai/pricing/'

@@ -2,16 +2,21 @@ name: Web of Science Research Assistant
 category: publisher-database-ai-assistants
 provider: Clarivate
 url: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/
-description: AI assistant for exploring topics, finding journals, and reviewing literature
-  using Web of Science content. Provides guided workflows, visualizations, and referenced
-  responses; live product-page verification was blocked during this check.
+description: 'AI assistant over the Web of Science Core Collection: guided workflows for understanding
+  a topic, reviewing literature, and finding journals, with visualizations such as topic maps
+  and co-citation networks. Responses list their sources; requires an institutional subscription.'
 access: institutional
 domain: general
-status: needs-review
+status: active
 tier: core
 added: 2026-05
-last_verified: '2026-09-11'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-10-15] Official product URL returned HTTP 403 in both direct and web fetches.
   An indexed official page remains discoverable, but live verification could not be completed;
   preserved the previous verification date. This is not a finding that the product is unavailable.
-  Sources: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/'
+  Sources: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/
+
+
+  [sweep 2026-12-02] Status needs-review -> active: the listed Clarivate page opened today
+  (it returned 403 to scripts in October). Description updated from the page and the maintenance
+  sentence removed. Sources: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/'

@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: Homepage fetched: free Readiness Scan + paid
   Full Review now $39 (description says $29) + human Expert tier. Citation verification, figure
   analysis, Anthropic privacy/no-training claims confirmed; signup open.
@@ -22,4 +22,8 @@ notes: '[sweep 2026-08-18] description flagged: Homepage fetched: free Readiness
 
   [sweep 2026-10-15] Removed the unsupported label Anthropic privacy partner and fixed turnaround
   promise; the site documents model-provider controls rather than that partnership claim.
-  Sources: https://manusights.com/'
+  Sources: https://manusights.com/
+
+
+  [sweep 2026-12-02] Human Expert Review ended on 1 October 2026; all tiers are now automated.
+  New $99 Submission-Ready Dossier. Description unchanged. Sources: https://manusights.com/faq'

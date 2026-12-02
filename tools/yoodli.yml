@@ -2,19 +2,27 @@ name: Yoodli
 category: conference-prep
 provider: Yoodli
 url: https://yoodli.ai/use-cases/public-speaking
-description: Records a practice talk via webcam or uploaded video and scores filler
-  words, pacing, eye contact, clarity, and structure, benchmarking each rehearsal
-  against the last; AI follow-up questions simulate audience Q&A after a conference
-  talk.
+description: Rehearse a talk in private and get scored feedback on pacing, filler
+  words, clarity, conciseness, and structure, with progress tracked across sessions;
+  opt-in AI follow-up questions prepare you for Q&A. The free Starter plan is limited
+  to 5 lifetime sessions.
 access: freemium
 domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Quantified delivery feedback across
   repeated rehearsals of the same conference talk, plus simulated Q&A Adoption: Recommended
   on University of Hawai''i–West O''ahu official Distance Learning student-resources
   page (fetched); UW career-center resource page seen in search results Free tier
   is only 5 lifetime sessions; Pro $8/mo billed annually. Paid Advanced tier needed
-  to exclude data from AI training.'
+  to exclude data from AI training.
+
+
+  [sweep 2026-12-02] Description corrected: ''webcam'', ''uploaded video'' and ''eye
+  contact'' are not on the page today; the wording now follows the public-speaking
+  use-case page and the Starter plan limit. Flag (maintainer to review): Yoodli''s
+  homepage now centres on enterprise sales role-plays (''AI Roleplays for Sales Training,
+  Onboarding and L&D''); the individual public-speaking page and the free Starter
+  plan are still live. No status or tier change. Sources: https://yoodli.ai/use-cases/public-speaking'

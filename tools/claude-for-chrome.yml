@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Product is now branded ''Claude in Chrome'' (GA 2026-08-26, all
   paid plans); canonical page moved from blog post to claude.com/chrome; ''workflow recording''
   claim not on product page, dropped. Consider renaming file/name to ''Claude in Chrome''.

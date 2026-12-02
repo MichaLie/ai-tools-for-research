@@ -2,14 +2,21 @@ name: Scite
 category: literature-discovery-analysis
 provider: Research Solutions
 url: https://scite.ai/
-description: Smart Citations platform showing whether later papers support, contrast,
-  or merely mention cited work. 1.6B+ citations from 317M+ full-text articles, classified
-  by deep learning to evaluate how a claim, paper, or author has been received.
+description: Smart Citations show whether later studies support or contradict a cited
+  claim, paper, or author, across 1.6B+ citations from full-text articles. Includes
+  an AI Assistant and search; paid plans with a 7-day free trial.
 access: paid
 domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] citation count updated 1.4B+ -> 1.6B+ (317M+ full-text
-  articles) per scite.ai homepage.'
+  articles) per scite.ai homepage.
+
+
+  [sweep 2026-12-02] Description rewritten: ''classified by deep learning'' was not
+  found on the pages opened, and the full-text article count is no longer 317M+. Two
+  reads of the homepage today disagree on the new count (335M+ rendered in a browser,
+  323M+ by plain fetch), so the count is dropped and ''1.6B+ citations'', confirmed
+  by both reads, is kept. No free plan; 7-day free trial. Sources: https://scite.ai/'

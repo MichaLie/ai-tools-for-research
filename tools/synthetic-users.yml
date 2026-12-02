@@ -2,19 +2,28 @@ name: Synthetic Users
 category: survey-experiment-design
 provider: Synthetic Users Inc.
 url: https://www.syntheticusers.com/
-description: 'Runs no-code simulated qualitative studies: multi-agent AI participants
-  with persistent persona profiles answer interviews, concept tests, and usability-style
-  questions in minutes, at $2-60 per interview instead of recruiting humans.'
+description: 'Runs simulated qualitative studies: multi-agent AI participants with
+  personality profiles answer problem-exploration interviews, concept tests, and custom
+  scripts. Annual plans start at $12,500; the vendor quotes $40-63 per typical interview.'
 access: paid
 domain: general
 status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Turnkey simulated qualitative interviews
   for early problem discovery and concept testing without recruitment Adoption: Publishes
   a /science validation section claiming 85-92% synthetic-organic parity; widely debated:
   NN/g article ''Synthetic Users: If, When, and How'' explicitly warns against substituting
   for real users Controversial by design: NN/g documents sycophancy and uniformly
   positive feedback; defensible for hypothesis generation and piloting, not for validation
-  claims. Free demo, no ongoing free tier confirmed.'
+  claims. Free demo, no ongoing free tier confirmed.
+
+
+  [sweep 2026-12-02] Description corrected: ''$2-60 per interview'' appears nowhere
+  on the pages opened; the site now states $40 to $63 per typical interview and the
+  pricing page says plans start at $12,500 per year. ''No-code'' and ''in minutes''
+  were not re-checked and are dropped. Flag (maintainer to review): Synthetic Users
+  lists plans from $12,500 per year with demo-only access (no free trial or free tier),
+  which makes gates 2 and 4 doubtful for an individual student. No status or tier
+  change. Sources: https://www.syntheticusers.com/pricing'

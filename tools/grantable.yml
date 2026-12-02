@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Pricing changed: ''from $24/month'' gone, now Free / Starter $50
   ($25 nonprofit) / Pro $150. Dropped unsupported 11M-data-point and 130,000-funder figures.
   Access freemium confirmed.

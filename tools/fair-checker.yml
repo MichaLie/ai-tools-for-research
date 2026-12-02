@@ -7,10 +7,10 @@ description: Assesses FAIRness of a web resource or dataset by extracting its me
   community profiles, to help providers improve resource quality.
 access: free
 domain: general
-status: needs-review
+status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-09-11'
+last_verified: '2026-12-02'
 notes: '[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Minor: report''s
   ''SPARQL/SHACL'' and ''OLS, BioPortal'' specifics not visible on the fetched homepage text;
   semantic-web validation against DataCite/OpenAIRE/Wikidata/LOV/Bioschemas confirmed. Free,
@@ -21,4 +21,10 @@ notes: '[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: M
   [sweep 2026-10-15] The public service timed out on two direct fetches. The official source
   repository remains reachable, so this is an unresolved hosted-service check, not a shutdown.
   Preserved the previous verification date. Sources: https://fair-checker.france-bioinformatique.fr/;
-  https://github.com/IFB-ElixirFr/fair-checker'
+  https://github.com/IFB-ElixirFr/fair-checker
+
+
+  [sweep 2026-12-02] Status needs-review -> active: the service is back online. A banner on
+  the homepage reports a cyber attack on the Elixir-FR web server on 30 November 2026 that
+  shut the service down. Only the homepage was loaded; no assessment was run. Second outage
+  in two months (timeouts in October). Sources: https://fair-checker.france-bioinformatique.fr/'

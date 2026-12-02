@@ -10,7 +10,7 @@ domain: life-sciences
 status: candidate
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Conversational agent acting over lab inventory
   and sample records (the inventory/ordering AI slot), or null if judged too close to generic
   ELN AI Adoption: Capterra and FitGap listings; own academic-labs pricing packages Weakest

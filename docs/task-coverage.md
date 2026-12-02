@@ -1,6 +1,6 @@
 # Task-coverage map — AI Tools for Scientific Research
 
-Generated from the catalog data: 178 tools, 35 task categories; newest verification 2026-10-15.
+Generated from the catalog data: 178 tools, 35 task categories; newest verification 2026-12-02.
 Purpose: input for external gap-hunting — which academic/research tasks
 augmentable by AI are NOT yet represented below?
 
@@ -32,7 +32,7 @@ Available examples:
 Task: AI inside the documents, spreadsheets and slides you already work in.
 
 Available examples:
-- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) (extended) — Revise Office files with shared context across applications: analyze Excel workbooks, edit Word text with tracked changes, build PowerPoint slides from templates, and draft Outlook replies. Requires a paid Claude plan; Outlook remains beta.
+- [Claude for Microsoft 365](https://claude.com/claude-for-microsoft-365) (extended) — Revise Office files with shared context across applications: analyze Excel workbooks, edit Word text with tracked changes, build PowerPoint slides from templates, and draft Outlook replies. Requires a paid Claude plan.
 - [Microsoft Copilot — editing in Office](https://www.microsoft.com/microsoft-365/copilot) (core) — Create and revise editable Word documents, Excel workbooks, and PowerPoint presentations directly in Office with Copilot. Formerly called Agent Mode; available editing features depend on the app, subscription, rollout, and organizational settings.
 
 ### Browser Automation Agents (2 active tools)
@@ -63,42 +63,42 @@ Available examples:
 
 Pending or unconfirmed — excluded from available coverage:
 - [AlphaEvolve + ERA](https://labs.google/science) (candidate) — Experimental Computational Discovery system built with AlphaEvolve and Empirical Research Assistance. Generates and evaluates code variations against researcher-defined optimization metrics; access remains through an expression-of-interest form.
-- [Edison Literature (formerly Falcon)](https://platform.edisonscientific.com/) (needs-review) — Search scientific literature and synthesize findings with citations on the Edison Scientific platform. The platform displayed a temporary service-outage notice during this check; availability needs re-verification.
-- [Gemini Co-Scientist](https://labs.google/science) (candidate) — Experimental hypothesis-generation system that uses multiple agents to develop, debate, and refine research ideas and plans. Part of Google Labs’ science experiments; access remains through an expression-of-interest form.
+- [Co-Scientist (Google Labs)](https://labs.google/science) (candidate) — Experimental multi-agent system that generates research hypotheses, ranks them in a tournament, and proposes testable plans. Offered in Google Labs as Hypothesis Generation and the new Co-Scientist Workbench; both require an expression of interest.
+- [Edison Literature (formerly Falcon)](https://platform.edisonscientific.com/) (needs-review) — Ask a scientific question and get a cited synthesis drawn from papers, clinical trials, and patents, on the Edison Scientific platform. Free tier for academics; paid plans raise rate limits.
 
 ### Literature Discovery & Analysis (8 active tools)
 Task: find, screen and synthesize papers beyond what you can read yourself.
 
 Available examples:
 - [AlphaXiv](https://www.alphaxiv.org/) (extended) — Discover and discuss arXiv papers, ask questions grounded in the literature, and explore related researchers and organizations. Browser-extension and MCP access connect the service to research workflows.
-- [AnswerThis](https://answerthis.io/) (extended) — Generates literature reviews with line-by-line citations over 300M+ papers, trials and PDFs; includes research-gap identification, citation mapping, systematic-review tools and an AI writer with 2,000+ citation styles. Free starter tier.
+- [AnswerThis](https://answerthis.io/) (extended) — Generates literature reviews whose citations link to the exact paper and passage, over 300M+ papers; includes research-gap identification, citation mapping, systematic-review tools and an AI writer with 2,000+ citation styles. Free starter tier.
 - [Consensus](https://consensus.app/) (core) — Ask a research question, compare paper-level answers, and inspect how selected studies agree or disagree using the Consensus Meter. Research Agent handles deeper searches; the meter’s conclusions depend on the retrieved studies.
 - [Elicit](https://elicit.com/) (core) — Find papers, screen studies, extract data, and produce research reports with AI-assisted evidence workflows. Researchers can customize covered studies and extraction questions; free access and paid plans serve different workloads.
 - [Paperclip by GXL](https://gxl.ai/paperclip) (extended) — Give research agents searchable, line-citable evidence from papers, patents, trials, and scientific databases via browser, CLI, or MCP. Free and paid tiers; terms permit training on submitted content, so use public research material.
 - [SciSpace (Typeset)](https://scispace.com/) (core) — Search scientific literature, chat with PDFs, compare study findings, and synthesize evidence with Deep Review. Writing and citation tools are available; the journal-formatting editor has a separate plan structure.
-- [Scite](https://scite.ai/) (core) — Smart Citations platform showing whether later papers support, contrast, or merely mention cited work. 1.6B+ citations from 317M+ full-text articles, classified by deep learning to evaluate how a claim, paper, or author has been received.
+- [Scite](https://scite.ai/) (core) — Smart Citations show whether later studies support or contradict a cited claim, paper, or author, across 1.6B+ citations from full-text articles. Includes an AI Assistant and search; paid plans with a 7-day free trial.
 - [Semantic Scholar](https://www.semanticscholar.org/) (core) — Find scholarly literature with AI-assisted search, TLDR summaries, citation relationships, and Semantic Reader for supported papers. Free access and a developer API support literature discovery and research applications.
 
 Pending or unconfirmed — excluded from available coverage:
-- [Literature Insights (Gemini for Science)](https://labs.google/science) (candidate) — Chat interface over scientific literature that builds structured tables with custom searchable attributes for side-by-side comparison and generates reports, slide decks, infographics and audio/video overviews. Helps identify research gaps across a curated corpus.
+- [Literature Insights (Gemini for Science)](https://labs.google/science) (candidate) — Searches scientific literature, extracts findings into a comparison table, and writes traceable reports linking claims to source text, plus slide decks, infographics and audio overviews. Built with Gemini Notebook; access by expression of interest only.
 
-### Publisher & Database AI Assistants (3 active tools)
+### Publisher & Database AI Assistants (4 active tools)
 Task: interrogate the curated scholarly databases your library already licenses.
 
 Available examples:
-- [JSTOR AI Research Tool](https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/) (core) — Free to JSTOR-participating institutions. Surfaces key points and arguments from articles, book chapters and research reports; recommends related topics and content; supports natural-language Q&A grounded in the document with inline references. Particularly strong for humanities, arts and social sciences.
+- [JSTOR AI Research Tool](https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/) (core) — Surfaces key points and arguments from journal articles, book chapters and research reports on JSTOR, suggests related topics and content, and answers natural-language questions grounded in the text being read. Included at no additional cost for JSTOR-participating institutions.
 - [LeapSpace (formerly ScienceDirect AI)](https://www.elsevier.com/products/leapspace) (extended) — Search and compare scholarly evidence in Elsevier’s LeapSpace workspace, with document chat, Trust Cards, Claim Radar, and Writing Coach. Available through individual and institutional access routes.
 - [Scopus with AI](https://www.elsevier.com/products/scopus/scopus-ai) (core) — GenAI research assistant integrated into Scopus (now branded 'Scopus with AI'), drawing on content from 7,000+ publishers. Delivers referenced summaries, concept maps, emerging themes, foundational papers, and downloadable Deep Research agentic reports; RAG grounded only in curated Scopus content.
+- [Web of Science Research Assistant](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/) (core) — AI assistant over the Web of Science Core Collection: guided workflows for understanding a topic, reviewing literature, and finding journals, with visualizations such as topic maps and co-citation networks. Responses list their sources; requires an institutional subscription.
 
 Pending or unconfirmed — excluded from available coverage:
 - [Nature Research Assistant](https://natureresearchassistant.com/) (candidate) — Read and discuss research papers using summaries, paper chat, figure walkthroughs, and related-paper suggestions. Manuscript Adviser offers communication feedback; the Springer Nature service remains in beta with a waiting list.
-- [Web of Science Research Assistant](https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/) (needs-review) — AI assistant for exploring topics, finding journals, and reviewing literature using Web of Science content. Provides guided workflows, visualizations, and referenced responses; live product-page verification was blocked during this check.
 
 ### Citation Networks & Reference Management (3 active tools)
 Task: map citation networks and keep your reference library organized.
 
 Available examples:
-- [Litmaps](https://www.litmaps.com/) (extended) — Interactive citation network visualizations showing papers by publication year and citation relationships. Automated monitoring alerts when new relevant papers are published. Integrates OpenAlex, Semantic Scholar, and Crossref.
+- [Litmaps](https://www.litmaps.com/) (extended) — Build interactive citation maps that plot papers by publication date and citation count, and get alerts when new related papers appear. Draws on Crossref, Semantic Scholar and OpenAlex metadata.
 - [ResearchRabbit](https://www.researchrabbit.ai/) (core) — Explore related papers through citation networks and recommendations, organize collections, and import references from Zotero. Free discovery features are complemented by a paid RR+ plan.
 - [Zotero](https://www.zotero.org/) (core) — Collect, organize, annotate, and cite sources with a free open-source reference manager. Browser capture and Word, LibreOffice, and Google Docs integrations support reference management; third-party extensions provide optional AI features.
 
@@ -114,9 +114,9 @@ Task: screen thousands of abstracts, extract evidence, and keep a review living 
 Available examples:
 - [ASReview](https://asreview.nl/) (core) — Runs active-learning screening locally: the model learns from your include/exclude decisions and reorders remaining records, with simulation mode to benchmark savings on your own dataset. Fully open source; data never leaves your machine.
 - [citationchaser](https://estech.shinyapps.io/citationchaser/) (core) — Forward and backward citation chasing via the Lens.org API: input known relevant articles, retrieve everything they reference and everything citing them, and download all lists as RIS for systematic-review identification.
-- [Covidence](https://www.covidence.org/) (core) — Manages the full PRISMA pipeline in one workspace: import, dedupe, dual screening, full-text review, data extraction, and quality assessment, with team roles and export to analysis. De-facto standard licensed by many university libraries.
+- [Covidence](https://www.covidence.org/) (core) — Manages the full PRISMA pipeline in one workspace: import, dedupe, dual screening, full-text review, data extraction, and quality assessment, with team roles and export to analysis. Licensed by 500+ institutions; check your library first.
 - [DistillerSR](https://www.distillersr.com/) (extended) — Runs audit-trailed literature reviews at regulatory grade: AI reranking of references, automatic study classifiers, generative extraction linked back to source text, and error-checking of human screening decisions, all with traceable human-in-the-loop validation.
-- [Laser AI](https://www.laser.ai/) (extended) — Extracts data from study PDFs by suggesting text passages and table values for reviewer confirmation, deduplicates references, and standardizes screening with reusable guides and vocabularies; built for living evidence synthesis feeding guideline pipelines.
+- [Laser AI](https://www.laser.ai/) (extended) — Extracts data from study PDFs by suggesting text passages and table values for reviewer confirmation, deduplicates references, and standardizes screening with reusable guides and vocabularies; from the makers of GRADEpro, for systematic-review and evidence-synthesis teams.
 - [Nested Knowledge](https://nested-knowledge.com/) (core) — Combines screening (Robot Screener), smart tagging, meta-analytical extraction, and PRISMA reporting with living-review updates: searches re-run automatically and interactive evidence maps and synthesis visualizations stay current and shareable.
 - [Polyglot (TERA)](https://tera-tools.com/) (core) — Translates a PubMed or Ovid MEDLINE search string into syntax for Embase, CINAHL, PsycINFO, Scopus, Web of Science, Cochrane and more. Part of Bond IEBH's TERA evidence-synthesis suite (SearchRefiner, Deduplicator, Screenatron, Disputatron).
 - [PubReMiner](https://hgserver2.amc.nl/cgi-bin/miner/miner2.cgi) (extended) — Runs a PubMed query and returns frequency tables of journals, authors and words in the result set — for refining search terms, finding active experts, or choosing a target journal.
@@ -129,9 +129,9 @@ Task: keep up with new papers without reading feeds all day — trained, persona
 Available examples:
 - [LitSuggest](https://www.ncbi.nlm.nih.gov/research/litsuggest/) (core) — Train a personal machine-learning classifier by marking PubMed articles relevant or irrelevant; the system then scores new PubMed papers, sends an automated weekly digest per project, and supports shared collaborative curation.
 - [Paper Digest](https://www.paperdigest.org/daily-paper-digest/) (extended) — Daily email digest of new papers from arXiv, PubMed, bioRxiv, medRxiv and ClinicalTrials.gov, filtered by user-set areas, keywords and authors, with a machine-generated one-sentence summary per paper and impact-based ranking.
-- [R Discovery](https://discovery.researcher.life/) (core) — Personalized reading feed over 250M+ papers: set research interests, get daily article recommendations and new-paper alerts, listen to audio versions, translate papers into 30+ languages, and chat with PDFs on mobile or web.
+- [R Discovery](https://discovery.researcher.life/) (core) — Personalized reading feed over 300M+ papers: set research interests, get daily article recommendations and new-paper alerts, listen to audio versions, translate papers into 30+ languages, and chat with PDFs on mobile or web.
 - [Scholar Inbox](https://www.scholar-inbox.com/) (core) — Daily or weekly digest of new arXiv, bioRxiv, chemRxiv and medRxiv papers ranked by a recommender trained on the user's own ratings; includes semantic search, figure-preview skimming, collections, and a conference poster-session planner.
-- [Stork](https://www.storkapp.me/) (extended) — Enter keywords and authors once; receive daily or weekly email alerts of matching new papers and preprints from PubMed and other sources, plus NIH grant-award alerts, with optional in-email translation of titles and abstracts.
+- [Stork](https://www.storkapp.me/) (extended) — Enter keywords and authors once; receive email alerts of matching new papers and preprints from PubMed and other sources, plus NIH grant-award alerts, with optional in-email translation of titles and abstracts.
 
 ### Ideation & Grant Funding (5 active tools)
 Task: find the gap, find the call, draft the proposal.
@@ -140,7 +140,7 @@ Available examples:
 - [ChatAcademia (formerly Research Kick)](https://www.chatacademia.com/) (core) — Develop research questions, assess gaps and novelty, find literature and grants, and organize evidence in ChatAcademia. The workspace also offers data-analysis planning, claim checks, and manuscript-review tools; a free trial is available.
 - [Grantable](https://grantable.co/) (extended) — Find relevant funders, assess opportunities, and draft grant proposals using your organization’s documents and past applications. The platform supports proposal checklists and grant tracking, with free and paid access.
 - [GrantBoost](https://www.grantboost.io/) (extended) — Discover matched grants, organize a funding pipeline, and draft proposals using templates and your organization’s voice. A permanent limited free plan is available; paid plans separate discovery from proposal-writing features.
-- [Granted AI](https://grantedai.com/) (core) — Find funding opportunities and funder profiles, track applications, and draft proposals from uploaded requirements. AI coaching, compliance checks, and simulated review support application preparation; free and paid access are available.
+- [Granted AI](https://grantedai.com/) (core) — Find funding opportunities and funder profiles, track applications, and draft proposals from uploaded requirements. AI coaching, funder IRS-status verification, and simulated review support application preparation; free and paid access are available.
 - [Instrumentl](https://www.instrumentl.com/) (core) — Find grants matched to a project, refine results with the AI Prospecting Assistant, and track funding opportunities. Paid plans and a free trial are available; grant-writing capabilities depend on the subscription.
 
 ### Survey & Experiment Design (4 active tools)
@@ -150,22 +150,20 @@ Available examples:
 - [Expected Parrot](https://www.expectedparrot.com) (core) — Open-source Python DSL for building surveys and experiments, running them on panels of LLM-simulated respondents across many models, then re-fielding the identical instrument to real humans ('Humanize') and analyzing both in one results object.
 - [NC3Rs Experimental Design Assistant](https://eda.nc3rs.org.uk/) (core) — Free web tool where researchers diagram an in vivo experiment and receive automated bespoke critique: statistical-method recommendations, randomization and blinding support, sample-size calculation, and a shareable design report for funders and ethical review.
 - [Qualtrics AI](https://www.qualtrics.com/support/survey-platform/distributions-module/synthetic-panels/) (core) — Create and evaluate surveys in Qualtrics, including simulated responses through Synthetic Panels. The documented panel represents the United States general population; availability depends on institutional licensing and enabled features.
-- [Synthetic Users](https://www.syntheticusers.com/) (extended) — Runs no-code simulated qualitative studies: multi-agent AI participants with persistent persona profiles answer interviews, concept tests, and usability-style questions in minutes, at $2-60 per interview instead of recruiting humans.
+- [Synthetic Users](https://www.syntheticusers.com/) (extended) — Runs simulated qualitative studies: multi-agent AI participants with personality profiles answer problem-exploration interviews, concept tests, and custom scripts. Annual plans start at $12,500; the vendor quotes $40-63 per typical interview.
 
 Pending or unconfirmed — excluded from available coverage:
 - [PowerGPT](https://power-gpt.net/) (candidate) — Conversational power-analysis assistant wired to statistical engines: guides test selection and computes a priori sample size for t-tests, ANOVA, proportions, chi-square, Cox, logrank. Free, pick your institution or 'Other Institutions'; no login.
 - [Protocol Builder](https://protocolbuilderpro.com/) (candidate) — Drafts clinical research protocols and informed-consent forms section-by-section from institutional templates; the built-in AI assistant completes sections, generates consent drafts from protocol text, and rewrites consent language at an 8th-grade reading level.
 
-### Data Management & FAIR (3 active tools)
+### Data Management & FAIR (4 active tools)
 Task: funder-compliant, machine-actionable data management plans and FAIR checks on what you deposit.
 
 Available examples:
 - [ARGOS (OpenAIRE)](https://argos.openaire.eu/portal/) (core) — Creates data and software management plans from funder and institutional templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo. OpenAIRE service integrated with EOSC; free for individual researchers.
 - [Data Stewardship Wizard](https://ds-wizard.org/) (core) — Builds collaborative, machine-actionable data management plans via guided knowledge-model questionnaires, with FAIR guidance, versioning, and funder-compliant exports including Horizon Europe. Open-source ELIXIR Recommended Interoperability Resource.
 - [F-UJI](https://www.f-uji.net/) (core) — Scores a published dataset's FAIRness from its identifier, programmatically evaluating the actual harvested metadata against the FAIRsFAIR data object assessment metrics, via web interface and web service.
-
-Pending or unconfirmed — excluded from available coverage:
-- [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) (needs-review) — Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality.
+- [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) (extended) — Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality.
 
 ### Data Analysis (4 active tools)
 Task: analyze data conversationally — upload, ask, get code and plots back.
@@ -173,33 +171,33 @@ Task: analyze data conversationally — upload, ask, get code and plots back.
 Available examples:
 - [Benchling AI](https://www.benchling.com/ai) (core) — Query Benchling records, import PDFs and external reports as structured data, draft notebook entries and study reports, and run protein structure models within the notebook. Free access is available to academic scientists.
 - [ChatGPT Data Analysis (Code Interpreter)](https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt) (core) — Upload data to ChatGPT for cleaning, calculations, statistical analysis, and charts. For suitable tasks it executes Python in a notebook environment and exposes results and analysis details for review; usage varies by plan.
-- [Claude Code Interpreter](https://claude.com/resources/articles/create-files) (extended) — Create and edit spreadsheets, documents, presentations, and PDFs, or analyze data by running code within Claude. File creation and code execution are included in the free plan with usage limits; paid plans offer more capacity.
+- [Claude file creation and code execution](https://support.claude.com/en/articles/12111783-create-and-edit-files-with-claude) (extended) — Create and edit spreadsheets, documents, presentations, and PDFs, or analyze data by running code within Claude. File creation and code execution are included in the free plan with usage limits; paid plans offer more capacity.
 - [Julius](https://julius.ai/) (core) — Analyze data and spreadsheets through conversational requests, then create charts, reports, and presentations. Julius also supports data connections and app-building tools; review its current plans for usage and access limits.
 
-### Autonomous Research Agents (6 active tools)
+### Autonomous Research Agents (5 active tools)
 Task: hand an agent a research question and let it plan, execute and report autonomously.
 
 Available examples:
 - [AIVA](https://chat.aivaportal.com/) (extended) — Query genomic datasets, annotate variants, search literature, and create visualizations through a conversational interface. A free account offers limited use; uploading samples requires trial or paid access.
-- [BIOS / BioAgents](https://ai.bio.xyz/) (core) — Ask research questions and receive cited answers from a system that searches literature and scientific databases and performs analyses. The broader BIOS platform also advertises drug-discovery services.
-- [Heureka Bench](https://www.heurekalabs.co/) (extended) — Heureka Bench: local-first desktop notebook with the ARC research agent and a proprietary biology model (Archimedes) for multi-omics data analysis, hypothesis generation, experiment design, QC and literature curation. Free macOS/Windows download, no subscription; optional cloud compute.
+- [BIOS](https://ai.bio.xyz/) (core) — Ask research questions and get a cited answer from an agent that plans the question, searches papers, patents, clinical trials and biology databases, and runs analyses. The same platform offers protein-binder design from a prompt.
+- [Heureka Bench](https://www.heurekalabs.co/) (extended) — Local-first desktop notebook with the ARC agent for bioinformatics, statistics, figures and literature, plus the Archimedes biology model for sample placement and quality checks. The app is free; AI work needs a subscription or credits after 2,000 starter credits.
 - [K-Dense](https://www.k-dense.ai/) (extended) — Plan and execute scientific research tasks with agents that search literature, run analyses, and produce reports. Hosted plans include a free Instant level; separate open-source tools support user-provided models and research workflows.
 - [Pipette.bio](https://pipette.bio/) (extended) — Bioinformatics AI agent that plans and runs genomics, transcriptomics, single-cell, ChIP-seq, variant-calling and metagenomics analyses from natural-language requests, on 150+ open-source tools with reproducibility bundles. Free tier (20 credits/month); paid packs and lab plans.
-- [Potato](https://potato.ai/) (extended) — AI co-scientist for wet-lab work: generates protocols from stated intent, explores related literature and reviews papers on a free individual workspace; paid Optimizer tiers add guided and Bayesian experimental-design rounds and robot-ready outputs.
 
 Pending or unconfirmed — excluded from available coverage:
-- [Faraday](https://www.ascentbio.ai/) (candidate) — AI scientist for drug discovery, building knowledge corpus from files, databases, and tools. Specializes in molecule design and targeted protein degradation therapeutics with end-to-end traceability.
-- [Kosmos](https://edisonscientific.com/) (needs-review) — Run scientific investigations that combine literature review, data analysis, and hypothesis development, with options to steer ongoing work. Edison’s platform displayed a temporary outage during this check; current access needs re-verification.
+- [Faraday](https://www.ascentbio.ai/) (candidate) — AI scientist for drug design that builds a knowledge corpus from uploaded files, external databases, and tool outputs, with tools for structural biology, chemistry, ADME, and toxicity. Access is by request.
+- [Kosmos](https://edisonscientific.com/) (needs-review) — Run scientific investigations that combine literature review, data analysis, and hypothesis generation, steering them mid-run. Since May 2026 Kosmos is offered to R&D teams by application or demo; individual subscriptions are closed while new plans are pending.
+- [Potato](https://potato.ai/) (candidate) — AI co-scientist for wet-lab work: generates protocols from stated intent, explores related literature and reviews papers in an individual workspace (free on request for selected users); paid Optimizer tiers add guided and Bayesian experimental-design rounds and automation-ready outputs.
 
 ### Code Assistants (5 active tools)
 Task: write and debug research code with an AI pair programmer or agent.
 
 Available examples:
 - [Claude Code](https://claude.com/product/claude-code) (core) — Terminal-based agentic coding tool for code generation, debugging, and repository-wide modifications through natural language, also available in IDEs, Slack and the web. CLAUDE.md configuration for project conventions.
-- [Codex](https://openai.com/codex/) (extended) — Delegate coding tasks through the Codex app, CLI, IDE integrations, or cloud environments. Agents can edit repositories, run checks, and prepare changes for review; access and usage allowances depend on the ChatGPT plan.
-- [Cursor](https://cursor.com/) (core) — Write and revise code with an AI editor and agents that can work across files, run checks, and prepare changes for review. A free tier and paid plans offer different completion and agent limits.
+- [Codex](https://openai.com/codex/) (extended) — Delegate coding tasks through the ChatGPT desktop app, CLI, IDE extension, or cloud environments. Agents can edit repositories, run checks, and prepare changes for review; access and usage allowances depend on the ChatGPT plan.
 - [GitHub Copilot](https://github.com/features/copilot) (core) — Get code suggestions and delegate repository tasks to coding agents across supported development environments. Copilot offers free and paid plans, with features and model access varying by plan; eligible students have a dedicated program.
 - [Google Antigravity](https://antigravity.google/) (extended) — Develop software with Google’s agents across an app, CLI, and IDE, using terminal and browser tools. Projects, parallel workspaces, and scheduled tasks support longer development workflows.
+- [Grok Build (formerly Cursor)](https://grok.com/product/build) (core) — Write and revise code with an AI editor, terminal app, and cloud agents that work across files, run checks, and prepare changes for review. Renamed from Cursor on 30 November 2026; included in Grok's free and paid subscriptions.
 
 ### Transcription & Qualitative Analysis (8 active tools)
 Task: turn interviews and focus groups into text, then into coded themes — with sensitive data kept safe.
@@ -208,18 +206,18 @@ Available examples:
 - [Amberscript](https://www.amberscript.com/en/business-solutions-use-cases/transcription-services-qualitative-research/) (extended) — Cloud transcription for research interviews: machine drafts in minutes (90+ languages, ~85% accuracy) or human-verified transcripts (>99%, 18+ languages) with NDA-bound transcribers. Data stored only in Western Europe; GDPR, ISO 27001/9001. Word/TXT export, speech-to-text API.
 - [aTrain](https://business-analytics.uni-graz.at/en/research/atrain/) (extended) — Offline transcription of speech recordings with speaker detection (faster-whisper, 57 languages); exports transcripts with clickable timestamps directly importable into ATLAS.ti and MAXQDA. Installs from the Microsoft Store; no data ever sent to the internet.
 - [Evidano](https://www.evidano.com/) (core) — Uploads interview transcripts, documents, audio/video and runs thematic analysis with supporting quotes, frequency and cross-segment analysis, plus a chatbot over the data. Also fields an AI avatar that conducts semi-structured voice interviews in 100+ languages. Free tier available.
-- [MAXQDA AI Assist](https://www.maxqda.com/products/ai-assist) (core) — AI add-on inside the MAXQDA CAQDAS: suggests codes and subcodes for text passages with explanatory comments, summarizes documents and coded segments, and answers questions about coded data with responses linked to text sections. Claims zero data retention and EU-based processing.
+- [MAXQDA AI Assist](https://www.maxqda.com/products/ai-assist) (core) — AI add-on inside the MAXQDA CAQDAS: suggests codes and subcodes for text passages with explanatory comments, summarizes documents and coded segments, and answers questions about coded data with responses linked to text sections. Claims zero data retention and EU-based storage.
 - [Montreal Forced Aligner](https://github.com/MontrealCorpusTools/Montreal-Forced-Aligner) (extended) — Command-line forced aligner built on Kaldi: time-aligns transcripts to audio at word and phone level using pretrained or self-trained acoustic models. MIT-licensed; installed via conda-forge; v3.0 cited (2026).
 - [noScribe](https://noscribe.de/en/) (core) — Transcribes interview audio fully offline on the researcher's own computer using Whisper plus pyannote speaker diarization; marks pauses, overlaps and filler words per qualitative-research conventions; includes an audio-aligned correction editor. ~60 languages; Windows/macOS/Linux.
 - [QualCoder](https://qualcoder.org/) (core) — Code and analyze qualitative text, PDFs, images, audio, and video in an open-source desktop tool. Optional AI-assisted coding and data chat use configurable model backends and an editable prompt library.
-- [WebMAUS](https://clarin.phonetik.uni-muenchen.de/BASWebServices/interface/WebMAUSGeneral) (extended) — Web service for forced alignment: upload audio plus transcript, receive phone- and word-level time-aligned Praat TextGrid output. Munich Automatic Segmentation (MAUS) engine within the BAS/CLARIN speech-tools suite.
+- [WebMAUS](https://clarin.phonetik.uni-muenchen.de/BASWebServices/interface/WebMAUSGeneral) (extended) — Web service for forced alignment of speech: upload audio plus a transcript (orthographic in WebMAUS Basic, phonemic in WebMAUS General) and receive time-aligned word and phone segmentation as Praat TextGrid, ELAN, or other formats. Free for members of academic institutions.
 
 ### OCR & Document Digitization (6 active tools)
 Task: turn handwriting, archives, equations and PDFs into editable, analyzable text and LaTeX.
 
 Available examples:
 - [eScriptorium](https://escriptorium.eu/about/) (extended) — Open-source web platform for segmenting and transcribing manuscripts and archival documents using the kraken HTR engine; researchers train or fine-tune their own recognition models and export ALTO/PAGE XML; self-hostable, IIIF-compatible.
-- [Handwriting OCR](https://www.handwritingocr.com/research-handwriting-ocr) (extended) — Uploads pages of contemporary handwriting — lab notebooks, field observation sheets, questionnaires, cursive letters — and returns searchable editable text; handles mixed hands, faded ink, and converts embedded equations to LaTeX.
+- [Handwriting OCR](https://www.handwritingocr.com/research-handwriting-ocr) (extended) — Uploads pages of contemporary handwriting — lab notebooks, field notes, cursive letters — and returns searchable editable text; handles mixed hands, faded ink, and converts embedded equations to LaTeX.
 - [Marker](https://github.com/datalab-to/marker) (core) — Open-source pipeline converting PDF, DOCX, PPTX, EPUB, and images to Markdown, JSON, or HTML with equations, tables, and reading order preserved — for building searchable or LLM-ready corpora from paper collections; runs locally.
 - [Mathpix](https://mathpix.com/) (core) — Screenshot-to-LaTeX OCR: converts images of equations, handwriting, chemistry structures, tables, and full PDFs into LaTeX, Markdown, DOCX, or CSV via the Snip desktop tool and editor. One keyboard shortcut turns any on-screen formula into paste-ready code.
 - [Transkribus](https://www.transkribus.org/pricing) (core) — Uploads scans of handwritten or printed historical documents and gets searchable transcriptions; trains custom recognition models for a specific hand, script, or language; recognizes tables and form fields.
@@ -233,7 +231,7 @@ Task: draft, troubleshoot and execute protocols at the bench — hands-free, rob
 Available examples:
 - [BenchSci / EMET](https://www.benchsci.com/) (core) — Find evidence about antibodies, reagents, and experimental models in BenchSci’s EMET workspace to inform laboratory resource selection. Limited access is free for academic, nonprofit, and government researchers.
 - [OpentronsAI](https://opentrons.com/ai) (core) — Generates executable, inspectable Python protocols for Opentrons liquid-handling robots from a natural-language description of the experiment, with in-chat simulation, verification, and deck-map visualization. Sign-up works even without owning a robot.
-- [protocols.io AI](https://group.springernature.com/gp/group/media/press-releases/new-ai-capabilities-on-protocolsio/27837624) (core) — Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods.
+- [protocols.io AI](https://www.protocols.io/advanced-ai) (core) — Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods.
 - [SciNote AI](https://www.scinote.net/product/ai-and-automations/) (extended) — Electronic lab notebook whose AI converts PDF-based SOPs and protocols into structured, reusable ELN templates and auto-updates task/project progress from user activity; includes inventory management and compliance tools. Core ELN is open source; free plan for individuals.
 
 Pending or unconfirmed — excluded from available coverage:
@@ -271,18 +269,18 @@ Available examples:
 - [QualiAnon](https://github.com/pangaea-data-publisher/qualianon) (extended) — Anonymizes or pseudonymizes qualitative text data such as interview transcripts, with user-controlled replacements and separation of identifiers, original data, and edited materials — the German FDZ (Qualiservice) archival workflow.
 - [Textwash](https://www.textwash.eu/) (core) — Removes personal data from interviews, documents, and logs using a small on-device AI model (16 configurable entity types, contextual not keyword-based), in English, German, Dutch, French, Spanish, Italian. Free GPL-3.0 Python CLI covers English and Dutch.
 
-### Writing & Translation (5 active tools)
+### Writing & Translation (6 active tools)
 Task: draft, polish and translate scholarly text, and get the manuscript into the journal's shape. No mature dedicated reformatting tool exists yet; a coding agent given the author-guidelines URL does the job under your supervision.
 
 Available examples:
 - [DeepL](https://www.deepl.com/en/translator) (core) — Translate text or whole documents while preserving document layout, and use glossaries to maintain terminology across research materials. Free and paid plans differ in document translation limits and available features.
+- [Deepwriter AI](https://deepwriter.com/) (extended) — Produce long-form, cited drafts from a research question and uploaded sources using a multi-agent writing workflow, with export to PDF, Word, or LaTeX. Paid plans only, starting at about $160 a month.
 - [Grammarly](https://www.grammarly.com/) (core) — Correct grammar, spelling, clarity, and tone as you write emails, forms, proposals, and drafts across applications. Free and paid plans offer different features; institutional settings may restrict generative assistance.
 - [Jenni](https://jenni.ai/) (extended) — Draft incrementally with AI autocomplete grounded in uploaded sources or imported reference libraries, insert traceable citations, and export to Word or LaTeX. Free and paid plans support this integrated research-writing workflow.
 - [Paperpal](https://paperpal.com/) (core) — Draft academic manuscripts using saved sources, predictive writing, and insertable citations, then check language and submission readiness. Reference-library imports and journal-oriented preflight checks connect drafting with publication preparation; features vary by plan.
 - [QuillBot](https://quillbot.com/) (extended) — Paraphrase, check grammar, summarize text, and generate citations in a writing workspace. Free access has limits, while Premium expands the available modes and usage.
 
 Pending or unconfirmed — excluded from available coverage:
-- [Deepwriter AI](https://deepwriter.com/) (needs-review) — Produce long-form drafts from research questions and source material using a multi-agent writing workflow. Official documentation remains online, but the product website’s certificate failed validation during this check.
 - [Paper Pivot](https://paperpivot.com/) (candidate) — Planned manuscript-formatting tool that would adapt documents to journal requirements and let authors review proposed changes. The website currently collects waitlist interest; no product is offered for purchase.
 
 Retired — excluded from coverage: FormatMyPaper.
@@ -291,7 +289,7 @@ Retired — excluded from coverage: FormatMyPaper.
 Task: turn text into diagrams, posters and slide decks.
 
 Available examples:
-- [Beautiful.ai](https://www.beautiful.ai/) (extended) — AI applying design principles in real-time with Smart Slide technology automatically adjusting layouts. Free access for students with verified .edu emails. Integrates with PowerPoint, Google Slides, Slack, and Dropbox.
+- [Beautiful.ai](https://www.beautiful.ai/) (extended) — Build slide decks from a prompt, outline or document; Smart Slides adjust layout and spacing as content changes. Imports and exports PowerPoint, integrates with Slack, Dropbox and Google Drive, and gives verified .edu students Pro free for one year.
 - [Gamma](https://gamma.app/) (core) — Turn outlines or source content into presentations, documents, and websites, then revise their layout and visuals with AI assistance. Free and paid plans provide different creation and export limits.
 - [Gemini Notebook (Slide Decks)](https://notebook.google/) (extended) — Generate presentations from sources in Gemini Notebook, customize the deck, and revise individual slides. Export as PDF or PowerPoint; feature access and generation limits depend on the account.
 - [Napkin](https://www.napkin.ai/) (core) — Turn text into editable diagrams, flowcharts, mind maps, infographics, and charts. Napkin Slides also creates presentations; a free plan provides weekly generation credits, with higher allowances on paid plans.
@@ -301,8 +299,8 @@ Task: generate scientific illustrations and publication figures.
 
 Available examples:
 - [BioRender](https://www.biorender.com/) (core) — Create scientific illustrations, graphs, and slides with BioRender’s icon and template libraries. Leo by BioRender adds AI-assisted figure creation with editable elements; free access and paid publication-oriented plans serve different needs.
-- [ChatGPT Images (gpt-image-2.5)](https://openai.com/index/introducing-chatgpt-images-2-5/) (extended) — ChatGPT's native image model (gpt-image-2.5, released 2026-09-08): generates and edits images with accurate text rendering, reference-image preservation and multi-turn editing; usable for annotated scientific figures and infographics. Instant mode on all ChatGPT tiers including free.
-- [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) (extended) — State-of-the-art image generation with legible text in multiple languages, up to 4K resolution, and real-time Google Search integration for accurate diagrams and educational visuals. SynthID watermarked.
+- [ChatGPT Images (Images 2.6)](https://openai.com/index/introducing-images-2-6/) (extended) — ChatGPT's image generation (Images 2.6, released 2026-11-04): generates images, edits them over several rounds, and creates animated GIFs. Available in ChatGPT and Codex on all subscription tiers, and through the API.
+- [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) (extended) — Generate and edit images with legible text in many languages at 1K, 2K or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics. SynthID watermarked; in the Gemini app it requires a paid Google AI plan.
 
 Pending or unconfirmed — excluded from available coverage:
 - [Sciloom](https://sciloom.si/) (candidate) — Drafts a graphical abstract from a pasted abstract as editable vector shapes in 7 layouts, with export to SVG, PDF, PNG or PowerPoint. A separate generator builds PRISMA flow diagrams.
@@ -312,7 +310,7 @@ Task: AI inside the scholarly writing toolchain — LaTeX editing, published-lan
 
 Available examples:
 - [OpenAI Prism](https://prism.openai.com/) (core) — Write and collaborate on scientific documents in a browser-based LaTeX workspace with integrated AI. Supports document-level editing, equations, references, and shared projects; available free with a personal ChatGPT account.
-- [Overleaf AI Assist](https://www.overleaf.com/about/ai-features) (core) — AI built into the standard collaborative LaTeX editor: explains and fixes LaTeX compile errors, generates tables and equations from images or prompts (TeXGPT), and gives Writefull-powered language feedback trained on published papers. Free daily allowances on all plans.
+- [Overleaf AI](https://www.overleaf.com/about/ai-features) (core) — AI built into the standard collaborative LaTeX editor: explains and fixes LaTeX compile errors, generates tables and equations from images or prompts (TeXGPT), and gives Writefull-powered language feedback trained on published papers. Free daily allowances on all plans.
 - [Papers AI](https://papers.ai/) (extended) — Offline-first AI research workspace: write in LaTeX, Typst, Markdown or Word alongside Jupyter notebooks and CSVs, with a context-aware assistant that reads drafts, data and references together. Compiles locally in-browser; can run entirely on local models via Ollama/LM Studio/vLLM.
 - [Trinka](https://www.trinka.ai/features/latex-grammar-checker) (extended) — Upload a .tex file and get it proofread with LaTeX commands untouched: returns a corrected LaTeX file plus a Word file with tracked changes, a language-quality score, and revision breakdown. Style-guide aware (APA, AMA, IEEE).
 - [Writefull](https://www.writefull.com/) (core) — Language feedback for scientific text from models trained on millions of published journal articles, delivered inside Overleaf (edits in LaTeX source), Word, or a standalone Revise uploader. Adds paraphrasing, abstract/title generation, and TeXGPT table/equation code generation.
@@ -324,7 +322,7 @@ Available examples:
 - [Enago AI Disclosure](https://www.enago.com/ai-disclosure-statement-generator/) (core) — Generate an AI Disclosure Statement for your manuscript that you can use while submitting your manuscript to a publisher.
 - [Manusights](https://manusights.com/) (extended) — Check a manuscript’s submission readiness, methods, figures, and citation support, then prioritize revisions. A free Readiness Scan and paid Full Review are available; the service publishes manuscript-handling controls in its Trust Center.
 - [Proofig + PubShield](https://www.proofig.com/pubshield/) (core) — Screen manuscripts through PubShield’s institutional quality-assurance workflow, combining Proofig image-integrity checks with text-similarity screening and additional manuscript checks. Helps authors and institutions identify issues before journal submission.
-- [QED Science](https://www.qedscience.com/) (extended) — Examine manuscript or grant claims, identify logical and methodological gaps, and assess novelty against related work. Academic researchers can request a free account; enterprise access serves commercial research teams.
+- [QED Science](https://www.qedscience.com/) (extended) — Examine manuscript or grant claims, identify logical and methodological gaps, and assess novelty against related work. Researchers can sign up for a free account; a premium product for pharma and biotech teams is by early-access request.
 - [RegCheck](https://regcheck.app/) (core) — Upload a preregistration (or ClinicalTrials.gov link) plus the final paper; an LLM compares them dimension-by-dimension and flags deviations, quoting verbatim text from both documents so every judgement is checkable. Free, with API.
 - [Review-it](https://review-it.ai/) (extended) — Review academic documents for strengths, weaknesses, structural improvements, and suitable journals. The service offers AI-assisted feedback for manuscript revision; consult its current plans before uploading a document.
 - [Reviewer3](https://reviewer3.com/) (extended) — Check manuscripts for reference problems, unsupported claims, methodological issues, and other submission risks. Separate workflows support authors, reviewers, and editorial teams; findings are organized for human review.
@@ -332,7 +330,7 @@ Available examples:
 - [Stanford Agentic Reviewer](https://paperreview.ai/) (core) — Submit a research paper to Stanford Agentic Reviewer for AI-generated review feedback. The interface supports venue context and returns suggestions for revision; researchers should evaluate the feedback themselves.
 
 Pending or unconfirmed — excluded from available coverage:
-- [Prophy](https://www.prophy.ai/) (needs-review) — Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Prophy serves publishers, funders, and research offices; public access remains demo-led with no listed price.
+- [Prophy](https://www.prophy.ai/) (needs-review) — Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; Referee Finder is demo-led with no listed price, though personal accounts can be registered (scope not tested).
 - [RefereeBio](https://refereebio.com/) (candidate) — Simulates pre-submission peer review of life-science manuscripts: three reviewer critiques, statistical-methods audit, journal-fit ranking across 150+ journals. Revision-check compares a revised manuscript against reviewer comments and drafts point-by-point rebuttals.
 
 ### Integrity Screening & Forensics (5 active tools)
@@ -341,7 +339,7 @@ Task: screen the literature — and your own reference list — for fabrication,
 Available examples:
 - [Argos](https://www.scitility.com/) (core) — Check references for retractions and other integrity concerns, monitor citation-related risks, and investigate flagged publications. Scitility provides interfaces and API access for researchers and organizations.
 - [Imagetwin](https://imagetwin.ai/pricing) (extended) — Scans figures (western blots, microscopy, photos) for duplications, manipulations, and AI-generated images; matches against a 150M+ published-figure database to catch cross-paper reuse. Pay-per-scan from EUR 29 makes lab-level pre-submission screening feasible.
-- [Pangram](https://www.pangram.com/) (core) — Classifies text as human- or AI-written with per-document and per-sentence results via web dashboard and API; 20 free checks daily. Reports a 1-in-10,000 false-positive rate, with an independent University of Chicago evaluation.
+- [Pangram](https://www.pangram.com/) (core) — Classifies text as human- or AI-written with per-document and per-segment results via web dashboard and API; 20 free checks daily. Reports a 1-in-10,000 false-positive rate, with an independent University of Chicago evaluation.
 - [Problematic Paper Screener](https://www.irit.fr/~Guillaume.Cabanac/problematic-paper-screener) (core) — Browsable dashboard screening the literature with detectors for tortured phrases, SCIgen/Mathgen text, citejacking, Seek & Blastn nucleotide errors, problematic cell lines, and retracted or concerning references. Check a DOI before citing it, or trawl your field for flagged papers.
 - [statcheck](https://statcheck.io/) (core) — Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom.
 
@@ -354,16 +352,18 @@ Task: pick the right venue — open-access options, fit, and legitimacy.
 Available examples:
 - [B!SON](https://service.tib.eu/bison/) (core) — Paste a manuscript's title, abstract, and references; machine-learning similarity against DOAJ article and citation data ranks quality-assured open-access journals publishing similar work, with transparent per-journal reasoning and an open API.
 
-### Conference Prep — Posters & Talk Practice (6 active tools)
+### Conference Prep — Posters & Talk Practice (5 active tools)
 Task: get from accepted paper to poster, slides rehearsed, and delivery polished.
 
 Available examples:
-- [ChatSlide](https://www.chatslide.ai/guides/research-poster-presentation-ai-guide) (extended) — Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx.
 - [Paper2Poster](https://github.com/Paper2Poster/Paper2Poster) (core) — Multi-agent pipeline that converts a paper PDF into an editable PowerPoint conference poster: parses the paper into assets, plans a panel layout, renders and self-corrects with VLM feedback. Runs locally or via API models; Docker supported.
 - [Paper2Video](https://github.com/showlab/Paper2Video) (core) — Convert LaTeX paper sources into a conference-talk video with slides, narration, subtitles, and synchronized cursor movements. Open-source local software; setup and model compute are required, with a 48GB GPU recommended and an optional talking-head presenter.
 - [PowerPoint Speaker Coach](https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach) (extended) — Rehearse a talk against your actual slide deck inside PowerPoint (web, Windows, Mac, mobile); flags pacing, pitch, filler words, monotone delivery, and reading text off slides, then produces a rehearsal report with statistics.
 - [VirtualSpeech](https://virtualspeech.com/platform/public-speaking) (extended) — Practice presentations in simulated settings using your slides, then receive feedback on content and delivery and answer AI-generated audience questions. Browser and VR options support individual or organizational training.
-- [Yoodli](https://yoodli.ai/use-cases/public-speaking) (core) — Records a practice talk via webcam or uploaded video and scores filler words, pacing, eye contact, clarity, and structure, benchmarking each rehearsal against the last; AI follow-up questions simulate audience Q&A after a conference talk.
+- [Yoodli](https://yoodli.ai/use-cases/public-speaking) (core) — Rehearse a talk in private and get scored feedback on pacing, filler words, clarity, conciseness, and structure, with progress tracked across sessions; opt-in AI follow-up questions prepare you for Q&A. The free Starter plan is limited to 5 lifetime sessions.
+
+Pending or unconfirmed — excluded from available coverage:
+- [ChatSlide](https://www.chatslide.ai/guides/research-poster-presentation-ai-guide) (needs-review) — Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx.
 
 ### Research Communication & Accessibility (6 active tools)
 Task: consume research by ear and communicate it beyond the paper — audio, podcast, plain language.
@@ -371,10 +371,10 @@ Task: consume research by ear and communicate it beyond the paper — audio, pod
 Available examples:
 - [Audemic Scholar](https://audemic.io/) (core) — Reads uploaded or reference-manager-imported papers aloud with synchronized text highlighting; reorder sections, capture highlights and notes. Dyslexia-friendly fonts, background color options, and adjustable pacing support researchers with dyslexia, ADHD, or visual impairment.
 - [Cassyni](https://cassyni.com/) (core) — Runs and records research seminars, then AI-enhances them: transcripts, slide extraction, semantic chapters, resolved references to cited papers, and a DOI per talk — turning seminars into citable, searchable scholarly objects researchers can browse.
-- [ElevenReader](https://elevenreader.io/) (extended) — Free reader app from ElevenLabs that voices PDFs, preprints, and web articles with realistic neural voices, reading abbreviations naturally ('e.g.' as 'for example'). 10 free hours monthly; Ultra ($99/yr) adds smart imports that strip headers and footers.
+- [ElevenReader](https://elevenreader.io/) (extended) — Reader app from ElevenLabs that voices PDFs, preprints, and web articles in a choice of synthetic voices. 10 free hours monthly; Ultra ($99/yr) adds unlimited listening for uploads and imports that skip headers and footers.
 - [Kudos](https://www.growkudos.com/) (core) — Researcher creates a free showcase page explaining a publication in plain language; Kudos's AI service drafts the summary and a paid campaign promotes it via email, social media, and themed showcases, with tracked views, Altmetric scores, and citations.
-- [Listening](https://www.listening.com/) (core) — Converts paper PDFs into natural-sounding audio that automatically skips citations, references, and footnotes; listen by section (abstract, results) at up to 4x speed. Mobile apps and Chrome extension for consuming a reading backlog while commuting.
-- [Wondercraft](https://www.wondercraft.ai/tools/research-paper-to-podcast-generator) (core) — Turns an uploaded paper or URL into a conversational podcast episode; edit the script word-by-word, choose or clone voices, add team review flows, then export WAV or publish toward Spotify and Apple Podcasts. Free tier includes starter credits.
+- [Listening](https://www.listening.com/) (core) — Converts paper PDFs into natural-sounding audio that automatically skips citations, references, and footnotes; listen by section (abstract, results) at up to 3x speed. Mobile apps and Chrome extension for consuming a reading backlog while commuting.
+- [Wondercraft](https://www.wondercraft.ai/tools/research-paper-to-podcast-generator) (core) — Turns a pasted paper URL, text, or upload into a conversational podcast episode: edit the script, choose voices, invite co-authors to comment and approve, then download or share on Spotify and Apple Podcasts. Free plan includes 150 credits.
 
 Pending or unconfirmed — excluded from available coverage:
 - [PaperTok](https://www.papertok.com) (candidate) — Turn a research paper into a short explainer video by refining its script and visuals, then generating narration and a final credit screen. A university research prototype; availability and data-use terms require review.
@@ -383,11 +383,11 @@ Pending or unconfirmed — excluded from available coverage:
 Task: prior-art checks, patent landscapes and invention disclosures. Caution: unfiled inventions are confidential — check your TTO's policy before pasting disclosure text into third-party AI.
 
 Available examples:
-- [CAS SciFinder Prior Art](https://www.cas.org/resources/cas-insights/prior-art-search-and-analysis-scientific-ip-strategies) (extended) — Inside CAS SciFinder: paste 200+ characters of invention text (claims or abstract) and AI algorithm streams return similar patents and non-patent literature published before your priority date, drawing on CAS's human-curated chemistry collection including Markush structures.
+- [CAS SciFinder Prior Art Analysis](https://www.cas.org/resources/cas-insights/prior-art-search-and-analysis-scientific-ip-strategies) (extended) — Inside CAS SciFinder: starting from a patent record, Prior Art Analysis uses AI-based relevance prediction over CAS concepts, indexed substances, IPC codes and full text to return a ranked list of earlier patents and non-patent literature.
 - [Google Patents](https://patents.google.com/) (core) — Free worldwide patent full-text search with ML features: machine-classified CPC code suggestions, 'Similar' documents ranked by a full-text model, one-click 'Find prior art' scoped to before the priority date, SMILES chemical-structure search, and Google Scholar non-patent literature integration.
-- [InventGenie](https://www.inventgenie.com/for-researchers) (extended) — Turns research papers, notes and technical input into structured invention-disclosure building blocks: draft patent claims, specification text and figure suggestions, formatted for tech-transfer review, with multi-inventor collaboration. Pay-per-draft or monthly seat pricing (free trial); attorney review still required before filing.
-- [PatSnap](https://www.patsnap.com/) (extended) — AI innovation-intelligence platform: patent landscape maps, novelty and FTO search agents (Eureka), drafting agents, litigation and market data, biosequence and chemical structure search. Tech transfer offices use it to judge whether an invention's space is commercially active before funding proof-of-concept.
-- [PQAI](https://projectpq.ai/) (core) — Paste a plain-language invention description; deep-learning models trained on examiner citation data return ranked prior art from USPTO, EPO and open-access journals, plus concept extraction and CPC/IPC code suggestions. Open-source (MIT); free web search, paid API tiers.
+- [InventGenie](https://www.inventgenie.com/for-researchers) (extended) — Organizes research results into structured invention-disclosure building blocks: draft patent claims, specification text and figure suggestions, formatted for tech-transfer review, with multi-inventor collaboration. Pay-per-draft or monthly seat pricing (free trial); attorney review still required before filing.
+- [Patsnap](https://www.patsnap.com/) (extended) — AI innovation-intelligence platform: patent landscape maps, novelty and FTO search agents (Eureka), drafting agents, litigation and market data, biosequence and chemical structure search. Tech transfer offices use it to judge whether an invention's space is commercially active before funding proof-of-concept.
+- [PQAI](https://projectpq.ai/) (core) — Paste a plain-language invention description; models trained on examiner citations return ranked prior art from USPTO, EPO and open-access journals, plus concept extraction and CPC/IPC code suggestions. Open-source (MIT); free search (20 results per query), paid PQAI+ and API tiers.
 - [The Lens](https://about.lens.org/) (core) — Links 155M+ patent records with 270M+ scholarly works: landscape dashboards, patent-to-paper citation mapping, PatSeq search for DNA/protein sequences inside patents, freedom-to-operate style filtering. Free personal accounts for academic researchers (exports up to 50,000 records); institutional toolkit for universities.
 
 ### Impact & Policy Tracking (1 active tool)

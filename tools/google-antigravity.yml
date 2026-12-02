@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-10-15] Current product includes app, CLI, and IDE surfaces. Official pricing
   lists free Individual access plus Google AI Pro, Ultra, and business/API options; changed
   free to freemium and removed the dated launch/database count. Sources: https://antigravity.google/;

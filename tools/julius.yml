@@ -13,4 +13,7 @@ added: 2026-02
 last_verified: '2026-10-15'
 notes: '[sweep 2026-10-15] The current platform has expanded beyond data analysis. Removed
   the unverified 32GB limit, student discount, and automatic-test-selection promise. Sources:
-  https://julius.ai/'
+  https://julius.ai/
+
+
+  [sweep 2026-12-02] Scripted fetches hit a Cloudflare challenge. Opened https://julius.ai/ in a browser: the site is live and lists AI Data Analysis, a presentation maker, a report generator, connectors and a website builder. Plans and limits were not re-read, so last_verified is not updated.'

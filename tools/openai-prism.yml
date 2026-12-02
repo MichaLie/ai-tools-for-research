@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor free with any
   ChatGPT account — the whole-document AI context (not per-sentence) plus built-in arXiv literature
   agent Adoption: HKUST Library news page recommending it to academic writers (fetched); Engadget
@@ -21,4 +21,10 @@ notes: '[discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor fre
 
 
   [sweep 2026-10-15] Official launch page and live application confirm the workspace. Removed
-  the fixed underlying-model claim. Sources: https://prism.openai.com/; https://openai.com/index/introducing-prism/'
+  the fixed underlying-model claim. Sources: https://prism.openai.com/; https://openai.com/index/introducing-prism/
+
+
+  [sweep 2026-12-02] OpenAI''s launch page states Prism will shut down on January 1, 2027
+  and asks users to export their Prism projects before then; the app carries the same notice.
+  Status and tier kept (active, core) by the maintainer''s decision; retire the entry on that
+  date. Description unchanged. Sources: https://openai.com/index/introducing-prism/'

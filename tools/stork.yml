@@ -2,15 +2,15 @@ name: Stork
 category: staying-current
 provider: Xu Cui (indie)
 url: https://www.storkapp.me/
-description: Enter keywords and authors once; receive daily or weekly email alerts
-  of matching new papers and preprints from PubMed and other sources, plus NIH grant-award
-  alerts, with optional in-email translation of titles and abstracts.
+description: Enter keywords and authors once; receive email alerts of matching new
+  papers and preprints from PubMed and other sources, plus NIH grant-award alerts,
+  with optional in-email translation of titles and abstracts.
 access: freemium
 domain: life-sciences
 status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Tracks NIH grant awards alongside
   papers — monitoring who just got funded in your field, not only who just published
   Adoption: Recommended in ResearchGate community threads on best literature-alert
@@ -20,4 +20,9 @@ notes: '[discovery 2026-08-18] Unique use case: Tracks NIH grant awards alongsid
 
   [sweep 2026-09-11] Alive. Pricing captured: features $12/mo each or academic membership
   $1,310-1,512/yr. Operator identified only via App Store seller (Xu Cui); iOS app
-  last updated 2019, so ''iOS app live'' is stale.'
+  last updated 2019, so ''iOS app live'' is stale.
+
+
+  [sweep 2026-12-02] Removed ''daily or weekly'': no public page states the email
+  frequency (the About page says only that the system searches every day). The About
+  page now names the founder, Dr. Xu Cui. Sources: https://www.storkapp.me/about.php'

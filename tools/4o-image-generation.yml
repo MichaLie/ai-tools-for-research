@@ -1,11 +1,10 @@
-name: ChatGPT Images (gpt-image-2.5)
+name: ChatGPT Images (Images 2.6)
 category: scientific-image-generation
 provider: OpenAI
-url: https://openai.com/index/introducing-chatgpt-images-2-5/
-description: 'ChatGPT''s native image model (gpt-image-2.5, released 2026-09-08):
-  generates and edits images with accurate text rendering, reference-image preservation
-  and multi-turn editing; usable for annotated scientific figures and infographics.
-  Instant mode on all ChatGPT tiers including free.'
+url: https://openai.com/index/introducing-images-2-6/
+description: 'ChatGPT''s image generation (Images 2.6, released 2026-11-04): generates
+  images, edits them over several rounds, and creates animated GIFs. Available in ChatGPT and Codex on all subscription tiers,
+  and through the API.'
 access: freemium
 domain: general
 status: active
@@ -20,4 +19,14 @@ notes: '[sweep 2026-08-18] description flagged: Announcement page exists (openai
   [sweep 2026-09-11] 4o image gen superseded twice: ChatGPT Images 2.0 (2026-04-21)
   then Images 2.5 (2026-09-08). Recommend renaming entry/slug to ''ChatGPT Images
   (gpt-image-2.5)'', new URL, drop the 87%/62% convincingness figures (from the 2025
-  4o post, not on any current page). Resolves needs-review.'
+  4o post, not on any current page). Resolves needs-review.
+
+
+  [sweep 2026-12-02] Superseded again: OpenAI''s post ''Introducing Images 2.6'' (4
+  November 2026) follows the Images 2.5 post this entry pointed to. Name, URL and
+  description moved to Images 2.6; removed ''accurate text rendering'', ''Instant
+  mode'' and the explicit free-tier wording, which are on neither page. Free-tier
+  availability was not confirmed from an OpenAI page today (''all subscription tiers''
+  is the only wording), so access: freemium rests on earlier sweeps and last_verified
+  is not updated. Maintainer call: point the entry at a stable page instead of each
+  launch post. Sources: https://openai.com/index/introducing-images-2-6/'

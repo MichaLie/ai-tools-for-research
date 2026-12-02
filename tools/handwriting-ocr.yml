@@ -1,16 +1,16 @@
 name: Handwriting OCR
 category: ocr-document-digitization
-provider: Handwriting OCR Ltd (UK)
+provider: Automatic Eye Ltd (UK)
 url: https://www.handwritingocr.com/research-handwriting-ocr
-description: Uploads pages of contemporary handwriting — lab notebooks, field observation
-  sheets, questionnaires, cursive letters — and returns searchable editable text; handles
-  mixed hands, faded ink, and converts embedded equations to LaTeX.
+description: Uploads pages of contemporary handwriting — lab notebooks, field notes, cursive
+  letters — and returns searchable editable text; handles mixed hands, faded ink, and converts
+  embedded equations to LaTeX.
 access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Digitizing modern research handwriting (lab
   notebooks, field notes) with an explicit no-training-on-your-data policy — a privacy fit
   for unpublished data Adoption: Dedicated laboratory-notebook use-case page; no libguide
@@ -19,4 +19,10 @@ notes: '[discovery 2026-08-18] Unique use case: Digitizing modern research handw
   session.
 
 
-  [sweep 2026-10-15] Updated to the redirected research-specific product page. Sources: https://www.handwritingocr.com/handwritten-laboratory-notes-ocr'
+  [sweep 2026-10-15] Updated to the redirected research-specific product page. Sources: https://www.handwritingocr.com/handwritten-laboratory-notes-ocr
+
+
+  [sweep 2026-12-02] Provider corrected to Automatic Eye Ltd: the Terms (updated 16 November
+  2026) name it as the operator of the site. Description: dropped ''questionnaires'' (on none
+  of the pages opened) and used the page''s ''field notes''. Sources: https://www.handwritingocr.com/terms;
+  https://www.handwritingocr.com/research-handwriting-ocr'

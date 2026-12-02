@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Fetch blocked (403); alive per search. Description referenced Grok
   4.1 and a ''65% hallucination reduction'' figure that no reachable page supports — replaced
   with version-neutral capability text; current flagship is Grok 4.6.

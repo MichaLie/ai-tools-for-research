@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] ''Free Zotero two-way sync'' no longer accurate: official guide
   says the Zotero Importer is import-only with two-way sync in development. Pricing verified
   (Free / RR+ $10-12.50 per month). Provider legal name is Litmap Ltd.

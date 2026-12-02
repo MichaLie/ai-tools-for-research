@@ -2,15 +2,15 @@ name: Literature Insights (Gemini for Science)
 category: literature-discovery-analysis
 provider: Google
 url: https://labs.google/science
-description: Chat interface over scientific literature that builds structured tables with
-  custom searchable attributes for side-by-side comparison and generates reports, slide decks,
-  infographics and audio/video overviews. Helps identify research gaps across a curated corpus.
+description: Searches scientific literature, extracts findings into a comparison table, and
+  writes traceable reports linking claims to source text, plus slide decks, infographics and
+  audio overviews. Built with Gemini Notebook; access by expression of interest only.
 access: waitlist
 domain: general
 status: candidate
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] Fetched labs.google/science: Literature Insights listed, built
   with Gemini Notebook; tables, reports, slide decks, infographics confirmed. Access is ''Express
   interest'' only — no open availability. Audio/video overviews not confirmed.
@@ -22,4 +22,11 @@ notes: '[sweep 2026-08-18] Fetched labs.google/science: Literature Insights list
 
   [sweep 2026-10-15] Live Google Labs page confirms literature search, extraction tables,
   and generated artifacts, but access is still Express interest. Gate 2 fails; retained candidate.
-  Sources: https://labs.google/science'
+  Sources: https://labs.google/science
+
+
+  [sweep 2026-12-02] Description rewritten to the page''s feature list; removed ''custom searchable
+  attributes'', ''video overviews'' and the research-gaps sentence (not on the page for this
+  experiment). Kept candidate (gate 2): Express interest only. The page now opens with the
+  Co-Scientist Workbench Early Access Program, which may absorb this experiment. Sources:
+  https://labs.google/science'

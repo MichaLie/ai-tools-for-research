@@ -5,12 +5,12 @@ url: https://www.elsevier.com/products/leapspace
 description: Search and compare scholarly evidence in Elsevier’s LeapSpace workspace, with
   document chat, Trust Cards, Claim Radar, and Writing Coach. Available through individual
   and institutional access routes.
-access: paid
+access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] ScienceDirect AI has been folded into LeapSpace (customers auto-upgraded,
   Q1 2026); old URL now serves the LeapSpace page. Recommend renaming entry to ''LeapSpace''
   (name/slug change needs Michaela) and pointing url to elsevier.com/products/leapspace. Reading
@@ -19,4 +19,10 @@ notes: '[sweep 2026-09-11] ScienceDirect AI has been folded into LeapSpace (cust
 
 
   [sweep 2026-10-15] Confirmed current LeapSpace features; removed corpus totals not restated
-  on the fetched product page. Sources: https://www.elsevier.com/products/leapspace'
+  on the fetched product page. Sources: https://www.elsevier.com/products/leapspace
+
+
+  [sweep 2026-12-02] access paid -> freemium: Elsevier''s individual store offers a EUR 0
+  plan that is unlimited for 14 days and then usable with limits, next to a paid subscription.
+  The free plan is labelled ''Available for a limited time only'', so re-check at the next
+  sweep; the maintainer may prefer to keep paid. Sources: https://researcher.elsevier.com/eur/'

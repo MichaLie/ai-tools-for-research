@@ -2,12 +2,18 @@ name: Beautiful.ai
 category: visual-presentation-creation
 provider: Beautiful Slides, Inc.
 url: https://www.beautiful.ai/
-description: AI applying design principles in real-time with Smart Slide technology
-  automatically adjusting layouts. Free access for students with verified .edu emails.
-  Integrates with PowerPoint, Google Slides, Slack, and Dropbox.
+description: Build slide decks from a prompt, outline or document; Smart Slides adjust
+  layout and spacing as content changes. Imports and exports PowerPoint, integrates
+  with Slack, Dropbox and Google Drive, and gives verified .edu students Pro free
+  for one year.
 access: paid
 domain: general
 status: active
 tier: extended
 added: 2026-02
 last_verified: '2026-10-15'
+notes: '[sweep 2026-12-02] Description rewritten capability-first. Google Slides is
+  not listed on the integrations page (it appears only as a comparison page); Slack,
+  Dropbox and Google Drive are. The student offer is a free annual Pro subscription
+  for a verified .edu address, 12 months, new student subscribers only. The sweep
+  marked the entry partly verified, so last_verified is not updated. Sources: https://www.beautiful.ai/integrations'

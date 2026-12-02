@@ -10,9 +10,12 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Fully automated paper-PDF-to-editable-pptx
   poster generation, open source and locally runnable Adoption: Accepted to NeurIPS
   2025 Datasets & Benchmarks track; 3.9k GitHub stars; independent blog coverage (BrightCoding,
   Dec 2025) MIT license; needs an OpenAI API key or local vLLM models plus LibreOffice/poppler
-  — technical setup, not point-and-click.'
+  — technical setup, not point-and-click.
+
+
+  [sweep 2026-12-02] 4.1k GitHub stars (2026-12-02). Sources: https://github.com/Paper2Poster/Paper2Poster'

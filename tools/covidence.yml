@@ -1,18 +1,28 @@
 name: Covidence
 category: systematic-review-evidence-synthesis
-provider: Covidence (not-for-profit, Cochrane partnership)
+provider: Covidence (Future Evidence Foundation, non-profit; Cochrane partner)
 url: https://www.covidence.org/
 description: 'Manages the full PRISMA pipeline in one workspace: import, dedupe, dual
   screening, full-text review, data extraction, and quality assessment, with team
-  roles and export to analysis. De-facto standard licensed by many university libraries.'
+  roles and export to analysis. Licensed by 500+ institutions; check your library
+  first.'
 access: institutional
 domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Adoption: Europe PMC: 22,854 Methods-section mentions
   — the most-cited SR platform; institutional licenses common; Cochrane partnership
   referenced on site No free tier beyond a 500-record trial; personal plan $339/year
   per review. Check whether the university already licenses it before recommending
-  purchase.'
+  purchase.
+
+
+  [sweep 2026-12-02] Provider wording updated to the site''s own (''Owned by the Future
+  Evidence Foundation, a non-profit''); the Terms page still names Veritas Health
+  Innovation Ltd as operator, so this may be a relabel and no change of owner. Description:
+  ''De-facto standard licensed by many university libraries'' is a judgement the page
+  does not state; replaced with the page''s ''500+ institutions''. Individuals can
+  also buy a licence and there is a free trial; access kept institutional. Sources:
+  https://www.covidence.org/; https://www.covidence.org/about-us-covidence/'

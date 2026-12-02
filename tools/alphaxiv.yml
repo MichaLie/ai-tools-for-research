@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Site alive, free. Description trimmed to verified capabilities:
   dropped unsupported ''Mistral OCR + Claude'', ''SOTA leaderboards'' and Yann LeCun backing
   (SiliconANGLE seed-round coverage names Schmidt and Thrun only).

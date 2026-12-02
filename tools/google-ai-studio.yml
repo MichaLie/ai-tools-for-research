@@ -5,12 +5,19 @@ url: https://aistudio.google.com/
 description: Experiment with Gemini prompts and models in a browser, prototype applications,
   and obtain code for API integration. Web-workspace access and API usage have separate limits
   and pricing considerations.
-access: free
+access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-10-15] Official AI Studio quickstart fetched; removed the implication
   that all embedded Deep Research/API usage is free. Sources: https://aistudio.google.com/;
-  https://ai.google.dev/gemini-api/docs/ai-studio-quickstart'
+  https://ai.google.dev/gemini-api/docs/ai-studio-quickstart
+
+
+  [sweep 2026-12-02] access free -> freemium: the billing page describes a Free Tier covering
+  certain models up to rate limits and a Paid Tier set up inside AI Studio, and the pricing
+  page names a model that is not available on the Free tier. The quickstart source cited on
+  2026-10-15 moved to https://aistudio.google.com/docs/ai-studio-quickstart (the old ai.google.dev
+  URL redirects there). Sources: https://aistudio.google.com/docs/billing; https://aistudio.google.com/docs/ai-studio-quickstart'

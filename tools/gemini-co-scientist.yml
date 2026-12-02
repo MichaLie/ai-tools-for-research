@@ -1,16 +1,16 @@
-name: Gemini Co-Scientist
+name: Co-Scientist (Google Labs)
 category: deep-research-agents
 provider: Google
 url: https://labs.google/science
-description: Experimental hypothesis-generation system that uses multiple agents to develop,
-  debate, and refine research ideas and plans. Part of Google Labs’ science experiments; access
-  remains through an expression-of-interest form.
+description: Experimental multi-agent system that generates research hypotheses, ranks them
+  in a tournament, and proposes testable plans. Offered in Google Labs as Hypothesis Generation
+  and the new Co-Scientist Workbench; both require an expression of interest.
 access: waitlist
 domain: general
 status: candidate
 tier: extended
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: Fetched labs.google/science and blog.google
   I/O 2026 post: Co-Scientist Nature paper confirmed, but Stanford liver-fibrosis/Vorinostat
   result was published in Advanced Science, not Nature. Access via ''Express interest'' waitlist.
@@ -24,4 +24,10 @@ notes: '[sweep 2026-08-18] description flagged: Fetched labs.google/science and 
 
   [sweep 2026-10-15] The live Google Labs page still offers Express interest. Gate 2 fails;
   retained candidate. Simplified the description to current advertised capabilities. Sources:
-  https://labs.google/science'
+  https://labs.google/science
+
+
+  [sweep 2026-12-02] Name changed from ''Gemini Co-Scientist'': that string does not appear
+  on the page, which uses ''Co-Scientist'', ''Co-Scientist Workbench'' and ''Hypothesis Generation''
+  (file slug unchanged). Description updated for the Co-Scientist Workbench Early Access Program.
+  Kept candidate (gate 2): every entry point is still an interest form. Sources: https://labs.google/science'

@@ -10,7 +10,7 @@ domain: life-sciences
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Report
   left TERA pricing unverified. Partially resolved: TERA homepage (rendered in browser)
   shows ''Sign up free''; IEBH''s own sr-accelerator.com states SRA was replaced by
@@ -20,4 +20,9 @@ notes: '[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: R
   Subscription tiers/prices sit behind login (/subscribe and /help/subscriptions return
   404/error anonymously) — exact free-tier limits still unverified. tera-tools.com
   403s plain fetches; renders in browser. Legacy polyglot.sr-accelerator.com works
-  free, no login, 14+ database targets. Footer @IEBH/TERA v1.15.1.'
+  free, no login, 14+ database targets. Footer @IEBH/TERA v1.15.1.
+
+
+  [sweep 2026-12-02] TERA v1.16.0. Plan matrix in the app: free = 1 personal project
+  and up to 1,000 credits; paid/institute = unlimited projects, 20,000 credits. Prices
+  not seen. Sources: https://tera-tools.com/'

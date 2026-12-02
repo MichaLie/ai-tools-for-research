@@ -2,16 +2,16 @@ name: Heureka Bench
 category: autonomous-research-agents
 provider: Heureka Labs
 url: https://www.heurekalabs.co/
-description: 'Heureka Bench: local-first desktop notebook with the ARC research agent
-  and a proprietary biology model (Archimedes) for multi-omics data analysis, hypothesis
-  generation, experiment design, QC and literature curation. Free macOS/Windows download,
-  no subscription; optional cloud compute.'
-access: free
-domain: general
+description: Local-first desktop notebook with the ARC agent for bioinformatics, statistics,
+  figures and literature, plus the Archimedes biology model for sample placement and
+  quality checks. The app is free; AI work needs a subscription or credits after 2,000
+  starter credits.
+access: freemium
+domain: life-sciences
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: heureka.ai DNS-dead. heurekalabs.co
   live: Heureka Bench desktop app with ARC agent and Archimedes model, direct Mac/Windows
   downloads, ''no subscription''. QuartzReport not mentioned anywhere; pricing page
@@ -20,4 +20,13 @@ notes: '[sweep 2026-08-18] description flagged: heureka.ai DNS-dead. heurekalabs
   [sweep 2026-09-11] access unknown->free (no-subscription desktop app, verified on
   homepage); description rewritten around Heureka Bench/ARC, QuartzReport dropped
   (not on any page). Consider renaming entry to ''Heureka Bench''. Company: Heureka
-  Labs UG (Hamburg, per Startup City Hamburg listing).'
+  Labs UG (Hamburg, per Startup City Hamburg listing).
+
+
+  [sweep 2026-12-02] access free -> freemium and description rewritten: Heureka Bench
+  itself is free, but AI work is paid by subscription or credits after 2,000 starter
+  credits, so ''no subscription'' no longer holds; ''multi-omics'', ''experiment design''
+  and ''literature curation'' are not on the pages. domain general -> life-sciences:
+  the platform page is titled ''Research infrastructure for biomedical discovery''
+  and the model and pipelines are biology-only. The legal entity is not stated on
+  the site. Sources: https://www.heurekalabs.co/pricing.html; https://www.heurekalabs.co/platform.html'

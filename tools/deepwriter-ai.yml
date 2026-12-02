@@ -2,15 +2,15 @@ name: Deepwriter AI
 category: writing-translation
 provider: Deepwriter
 url: https://deepwriter.com/
-description: Produce long-form drafts from research questions and source material using a
-  multi-agent writing workflow. Official documentation remains online, but the product website’s
-  certificate failed validation during this check.
+description: Produce long-form, cited drafts from a research question and uploaded sources
+  using a multi-agent writing workflow, with export to PDF, Word, or LaTeX. Paid plans only,
+  starting at about $160 a month.
 access: paid
 domain: general
-status: needs-review
+status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-09-11'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] access freemium -> paid: pricing page lists no free plan (Starter
   $159.99/mo); ''275+ pages'' corrected to ''up to 275 pages'' per pricing page. Free signup
   exists but no free tier is advertised.
@@ -19,4 +19,11 @@ notes: '[sweep 2026-09-11] access freemium -> paid: pricing page lists no free p
   [sweep 2026-10-15] Repeated HTTPS fetches failed with an expired-certificate error; web
   fetch also failed. Official documentation is reachable. Preserved the prior verification
   date and removed unsupported price, page-count, and file-count claims. Sources: https://deepwriter.com/;
-  https://docs.deepwriter.com/'
+  https://docs.deepwriter.com/
+
+
+  [sweep 2026-12-02] Status needs-review -> active: the site is reachable again over HTTPS
+  (the October certificate failure is gone). Description updated from the homepage and pricing
+  page and the outage sentence removed. No free plan is listed, and no legal entity name appears
+  on the site, privacy page or pricing page: gate 4 is the weak point and stays the maintainer''s
+  call. Sources: https://deepwriter.com/; https://deepwriter.com/pricing/'

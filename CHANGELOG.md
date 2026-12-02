@@ -181,3 +181,80 @@ category changed. Findings, numbers and task-gap leads:
 - Site: the four filters are mirrored in the URL hash
   (`#cat=…&acc=…&dom=…&q=…`), so a slide can link straight to one task's view; a
   new field filter isolates the life-sciences entries.
+
+## Unreleased — verification sweep 2026-12-02
+
+Checked 177 entries against the tools' own pages (six parallel checkers; the
+Sciloom candidate was not part of this sweep). This is a public-source
+maintenance check, not a functional test. 151 entries were verified, 22 partly,
+and 4 could not be reached (FormatMyPaper, Instrumentl, Julius, SciSpace); those
+four are left untouched for a look in a browser.
+
+52 entries have substantive edits: 40 descriptions, 8 names, 4 URLs, 6
+providers, 7 access classifications, 2 domains and 5 status changes. Another 12
+entries receive maintenance notes only. Updated verification dates for 159
+entries; 18 keep their older date. No tools or categories were added or
+deleted, and no tier changed.
+
+- Renamed (file slugs unchanged): Cursor → Grok Build (formerly Cursor). The
+  rename took effect on 30 November 2026; provider is now SpaceXSI (formerly
+  Anysphere) and the URL is grok.com/product/build. The entry stays separate
+  from Grok; merging the two is Michaela's call. Also: ChatGPT Images
+  (gpt-image-2.5) → ChatGPT Images (Images 2.6), with URL and description moved
+  to the 4 November 2026 launch post; BIOS / BioAgents → BIOS; CAS SciFinder
+  Prior Art → CAS SciFinder Prior Art Analysis; Claude Code Interpreter → Claude
+  file creation and code execution, with the URL moved to the support article;
+  Gemini Co-Scientist → Co-Scientist (Google Labs); Overleaf AI Assist →
+  Overleaf AI; PatSnap → Patsnap.
+- Provider changes: Digital Science announced the acquisition of Jenni AI on
+  29 October 2026; Jenni continues as a standalone product, so its status stays
+  active. Handwriting OCR is operated by Automatic Eye Ltd. Covidence, PQAI and
+  Review-it now follow the wording on their own sites.
+- Status changes: Web of Science Research Assistant, Deepwriter AI and
+  FAIR-Checker return to active because their pages are reachable again
+  (FAIR-Checker reports a cyber attack on 30 November 2026 and is back online).
+  Potato moves from active to candidate: every tier is now by request. ChatSlide
+  moves from active to needs-review: the vendor's own pages contradict each
+  other on print-size poster export. Edison Literature stays needs-review until
+  someone has seen the app in a browser. Kosmos stays needs-review with access
+  now waitlist; the sweep recommends candidate, but Kosmos holds a core slot and
+  the validator does not accept a candidate there, so the slot is Michaela's
+  decision.
+- Access changes: Google AI Studio, Heureka Bench and PQAI free → freemium;
+  Reviewer3 and LeapSpace paid → freemium (LeapSpace's free plan is labelled as
+  available for a limited time); Kosmos paid → waitlist; Potato freemium →
+  waitlist.
+- Domain changes: Heureka Bench general → life-sciences; K-Dense life-sciences →
+  general.
+- Notable description corrections: Synthetic Users (annual plans start at
+  $12,500 and the vendor quotes $40-63 per typical interview; "$2-60 per
+  interview" is gone); Scite (the deep-learning claim and the 317M+ article
+  count removed; two reads of the new count disagreed, so no count is given);
+  Listening (up to 3x speed, was 4x); R Discovery (300M+ papers, was 250M+);
+  Claude for Microsoft 365 (Outlook is no longer beta); Yoodli (webcam,
+  uploaded-video and eye-contact claims removed); Wondercraft (WAV export, voice
+  cloning and word-by-word editing removed); CAS SciFinder Prior Art Analysis
+  (the analysis starts from a patent record); Nano Banana Pro (marketing
+  adjective and the Google Search claim removed); PQAI (free search is capped
+  at 20 results per query). The October outage sentences left the public
+  descriptions of Kosmos, Edison Literature, Deepwriter AI and Web of Science
+  Research Assistant. JSTOR AI Research Tool and Litmaps were cut to two
+  sentences.
+- Flagged in notes for Michaela's review: Yoodli (the homepage now centres on
+  enterprise sales role-plays), Synthetic Users (demo-only access at that
+  price), BIOS (free access could not be confirmed; the app sits behind a bot
+  check) and CAS SciFinder Prior Art Analysis (no official product page found).
+- Shutdown notice: OpenAI's launch page states that Prism will shut down on
+  January 1, 2027 and asks users to export their projects before then. Prism
+  stays active and core until that date and is retired then.
+- Five proposals were not applied because the current text is supported by the
+  tool's page or the change is cosmetic: aTrain, Enago AI Disclosure and
+  RegCheck descriptions, the QuillBot spelling, and the Microsoft Copilot
+  editing-in-Office URL. BIOS keeps access free until the app has been checked
+  by hand.
+- Core slots: Publisher & Database AI Assistants goes from two to three active
+  core tools with Web of Science Research Assistant back. No category exceeds
+  six.
+
+Catalog is 178 records / 35 categories: 156 active, 4 needs-review,
+14 candidates and 4 retired.

@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[core review 2026-10-15] Keep core as the delegated cited-report exemplar. Illinois
   explicitly includes Deep Research in its ChatGPT Edu license. Gemini also has strong feature-specific
   university provision; this is an editorial tie-break, not proof of higher adoption or better

@@ -3,9 +3,9 @@ category: autonomous-research-agents
 provider: Edison Scientific
 url: https://edisonscientific.com/
 description: Run scientific investigations that combine literature review, data analysis,
-  and hypothesis development, with options to steer ongoing work. Edison’s platform displayed
-  a temporary outage during this check; current access needs re-verification.
-access: paid
+  and hypothesis generation, steering them mid-run. Since May 2026 Kosmos is offered to R&D
+  teams by application or demo; individual subscriptions are closed while new plans are pending.
+access: waitlist
 domain: general
 status: needs-review
 tier: core
@@ -20,4 +20,15 @@ notes: '[sweep 2026-09-11] dropped unsupported ''12-hour'' figure; 42,000 lines 
   [sweep 2026-10-15] The marketing site is live and describes the current R&D platform, but
   its Try Kosmos route leads to the Edison service-outage page. Preserved the prior verification
   date; removed historical run averages and the unconfirmed per-run price. Sources: https://edisonscientific.com/;
-  https://platform.edisonscientific.com/; https://platform.edisonscientific.com/get-kosmos'
+  https://platform.edisonscientific.com/; https://platform.edisonscientific.com/get-kosmos
+
+
+  [sweep 2026-12-02] access paid -> waitlist and description updated; the October outage sentence
+  is removed. Edison''s post of 19 May 2026 says founding Kosmos subscriptions are no longer
+  available and access to the rebuilt Kosmos is by application; the site offers a demo to
+  R&D teams, and no new subscription announcement appears on Edison''s blog list through 18
+  November 2026. The sweep recommends status candidate (gate 2). Status is left at needs-review
+  for now: Kosmos holds a core slot in autonomous-research-agents, and validate.py does not
+  accept a candidate in a core slot. Tier is unchanged; the future of the slot, and with it
+  the move to candidate, is the maintainer''s call. last_verified not updated. Sources: https://edisonscientific.com/;
+  https://edisonscientific.com/news/building-ai-native-biopharma-announcing-our-partnership-with-incyte-corporation-and-kosmos-for-r-d-teams'

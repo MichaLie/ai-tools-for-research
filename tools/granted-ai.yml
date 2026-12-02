@@ -3,17 +3,23 @@ category: ideation-grant-funding
 provider: Granted AI
 url: https://grantedai.com/
 description: Find funding opportunities and funder profiles, track applications, and draft
-  proposals from uploaded requirements. AI coaching, compliance checks, and simulated review
-  support application preparation; free and paid access are available.
+  proposals from uploaded requirements. AI coaching, funder IRS-status verification, and simulated
+  review support application preparation; free and paid access are available.
 access: freemium
 domain: general
 status: active
 tier: core
 added: 2026-05
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Grant count updated 85,000+ -> 140,000+; other numbers and pricing
   unchanged.
 
 
   [sweep 2026-10-15] Removed volatile database totals and the subscription price while preserving
-  the verified workflow. Sources: https://grantedai.com/'
+  the verified workflow. Sources: https://grantedai.com/
+
+
+  [sweep 2026-12-02] Description: ''compliance checks'' replaced by ''funder IRS-status verification'';
+  the page''s compliance feature is a 4-source IRS check of funders and does not check the
+  proposal. The vendor''s own pages give two starting prices ($29 and $57 a month); the description
+  carries none. Sources: https://grantedai.com/'

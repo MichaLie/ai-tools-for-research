@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] chatgpt.com blocks fetch (403); alive per search. Dropped stale
   ''4o'' model name and unverified ''100+ sources'' figure; plan names (Go/Plus/Pro) from
   third-party pricing roundups, not the product page.

@@ -23,4 +23,7 @@ notes: '[sweep 2026-08-18] typeset.io 301-redirects to scispace.com, which bot-b
   [sweep 2026-10-15] Homepage returned an empty HTTP 202 response; official pricing and Deep
   Review documentation were fetched successfully. Removed stale corpus/price claims and clarified
   that editor plans are separate. Sources: https://scispace.com/; https://scispace.com/pricing;
-  https://scispace.com/help/en/articles/10864812-how-to-use-deep-review-for-advanced-literature-analysis-in-scispace'
+  https://scispace.com/help/en/articles/10864812-how-to-use-deep-review-for-advanced-literature-analysis-in-scispace
+
+
+  [sweep 2026-12-02] Scripted fetches returned 202/403 on every official page. Opened https://scispace.com/ in a browser: the site is live and lists Chat with PDF, Literature Review, an AI writer and a citation generator, with free sign-up. Deep Review and the journal-formatting editor were not seen on the homepage, so last_verified is not updated.'

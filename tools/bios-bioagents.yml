@@ -1,10 +1,10 @@
-name: BIOS / BioAgents
+name: BIOS
 category: autonomous-research-agents
 provider: bio.xyz (Bio Protocol)
 url: https://ai.bio.xyz/
-description: Ask research questions and receive cited answers from a system that searches
-  literature and scientific databases and performs analyses. The broader BIOS platform also
-  advertises drug-discovery services.
+description: Ask research questions and get a cited answer from an agent that plans the question,
+  searches papers, patents, clinical trials and biology databases, and runs analyses. The
+  same platform offers protein-binder design from a prompt.
 access: free
 domain: life-sciences
 status: active
@@ -23,4 +23,13 @@ notes: '[sweep 2026-08-18] bio.tools is ELIXIR''s registry, unrelated. Real prod
 
   [sweep 2026-10-15] Removed the dated leaderboard result and narrowed the description to
   currently advertised capabilities. No biological design or experimental workflow was tested.
-  Sources: https://ai.bio.xyz/'
+  Sources: https://ai.bio.xyz/
+
+
+  [sweep 2026-12-02] Name changed from ''BIOS / BioAgents'' to ''BIOS'': the name BioAgents
+  is on none of the pages opened (file slug unchanged). Description updated to the literature
+  research agent and protein-binder design described on ai.bio.xyz. The app link is now https://app.biosdiscovery.ai
+  (was chat.bio.xyz) and sits behind a bot check, so free access could not be confirmed today;
+  access is left as free and last_verified is not updated. Maintainer to open the app in a
+  browser. ''Bio Protocol'' in the provider field was also not seen on the pages opened. Sources:
+  https://ai.bio.xyz/'

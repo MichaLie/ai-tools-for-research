@@ -10,7 +10,7 @@ domain: general
 status: deprecated
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: Peer-review-backed LLM transcription workflow:
   the accompanying study found LLMs beat specialized HTR (Transkribus) on 18th/19th-c. English
   documents — the easter egg of this area Adoption: Companion paper published in Historical

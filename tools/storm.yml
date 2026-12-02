@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-09-11] Dropped unsupported ''99% factual accuracy'' figure; not on demo
   page or repo. Demo alive but repo activity last noted Jan 2025 — research prototype, watch
   for demo shutdown. storm-project.stanford.edu could not be fetched (network policy).

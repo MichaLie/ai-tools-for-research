@@ -3,15 +3,15 @@ category: autonomous-research-agents
 provider: Happy Potato, Inc.
 url: https://potato.ai/
 description: 'AI co-scientist for wet-lab work: generates protocols from stated intent,
-  explores related literature and reviews papers on a free individual workspace; paid
-  Optimizer tiers add guided and Bayesian experimental-design rounds and robot-ready
-  outputs.'
-access: freemium
+  explores related literature and reviews papers in an individual workspace (free
+  on request for selected users); paid Optimizer tiers add guided and Bayesian experimental-design
+  rounds and automation-ready outputs.'
+access: waitlist
 domain: life-sciences
-status: active
+status: candidate
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] potato.ai fetched: first product ''The Optimizer'' opening
   for early access with selected teams; beta request page; app at app.potatodemo.com.
   University list mostly matches; Harvard and Wiley RAG not confirmed on current page.
@@ -21,4 +21,11 @@ notes: '[sweep 2026-08-18] potato.ai fetched: first product ''The Optimizer'' op
   -> gate 4; alive. Recommend promote to active/extended, access freemium, domain
   life-sciences. Description rewritten: Stanford/MIT/Harvard list and Wiley RAG not
   on current site. Caveat: privacy policy allows Potato to use inputs/outputs to improve
-  its own services.'
+  its own services.
+
+
+  [sweep 2026-12-02] Status active -> candidate and access freemium -> waitlist (gate
+  2): the pricing page now offers the introductory tools ''free upon request'' to
+  select users (Request Access) and the paid tiers through ''Request Early Access''.
+  The open sign-up recorded on 2026-09-11 is no longer what the page says. Description
+  updated to match. Sources: https://www.potato.ai/pricing/'

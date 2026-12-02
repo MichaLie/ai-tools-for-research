@@ -1,11 +1,10 @@
-name: CAS SciFinder Prior Art
+name: CAS SciFinder Prior Art Analysis
 category: patents-tech-transfer
 provider: CAS (American Chemical Society)
 url: https://www.cas.org/resources/cas-insights/prior-art-search-and-analysis-scientific-ip-strategies
-description: 'Inside CAS SciFinder: paste 200+ characters of invention text (claims
-  or abstract) and AI algorithm streams return similar patents and non-patent literature
-  published before your priority date, drawing on CAS''s human-curated chemistry collection
-  including Markush structures.'
+description: 'Inside CAS SciFinder: starting from a patent record, Prior Art Analysis
+  uses AI-based relevance prediction over CAS concepts, indexed substances, IPC codes
+  and full text to return a ranked list of earlier patents and non-patent literature.'
 access: institutional
 domain: life-sciences
 status: active
@@ -18,4 +17,14 @@ notes: '[discovery 2026-08-18] Unique use case: Chemistry-aware prior-art search
   guides both list Prior Art Discovery as an AI feature of CAS SciFinder Requires
   an institutional SciFinder subscription; direct product-help page returned 403,
   feature confirmed via cas.org and two libguides. CAS Newton conversational AI is
-  a separate, newer layer.'
+  a separate, newer layer.
+
+
+  [sweep 2026-12-02] Name changed to ''CAS SciFinder Prior Art Analysis'', the feature
+  name in the CAS SciFinder Quick Reference Guide Academic (a CAS document read on
+  a university library host, not on cas.org). Description rewritten to that guide:
+  the analysis starts from a patent record. The earlier ''200+ characters of invention
+  text'', ''algorithm streams'' and ''priority date'' wording could not be confirmed
+  on any page opened. The listed URL is a general CAS Insights article and no official
+  cas.org page for the feature was found, so the URL is unchanged and last_verified
+  is not updated. Maintainer to review, ideally with a SciFinder login. Sources: https://library.unist.ac.kr/wp-content/uploads/2019/11/Quick-Reference-Guide-Academic-CAS-SciFinderEN_2026-압축됨.pdf'

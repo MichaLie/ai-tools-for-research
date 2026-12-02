@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[grok-gap-hunt 2026-08-18, independently verified] Both homepage and about page fetched
   2026-08-18; k-/km-anonymity, on-premise operation, demo-only caveat all confirmed.
 
@@ -22,4 +22,9 @@ notes: '[grok-gap-hunt 2026-08-18, independently verified] Both homepage and abo
 
   [sweep 2026-10-15] Removed the unconditional claim that using the software makes any dataset
   non-personal under GDPR. The product’s technical privacy guarantees do not by themselves
-  establish that legal conclusion. Sources: https://amnesia.openaire.eu/'
+  establish that legal conclusion. Sources: https://amnesia.openaire.eu/
+
+
+  [sweep 2026-12-02] Subscriptions page fetched: Standard EUR 0; Advanced EUR 500/month for
+  SMEs (faster support, more training). Software itself remains free; access kept free. Sources:
+  https://amnesia.openaire.eu/subscriptions.html'

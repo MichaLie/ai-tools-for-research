@@ -10,7 +10,7 @@ domain: life-sciences
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-10-15] Official subscription documentation resolves unknown access: Free,
   Trial, Plus, Pro, and Enterprise tiers are listed, with uploads unavailable on Free. The
   documentation identifies Mamidi Health. Sources: https://chat.aivaportal.com/; https://docs.aivaportal.com/quick-start/;

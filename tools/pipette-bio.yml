@@ -11,7 +11,7 @@ domain: life-sciences
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: Homepage and pricing page fetched:
   conversational bioinformatics agent confirmed; free intro credits, packs $25-100,
   team plans $49-99/seat/mo. ''Free during beta'' in description is outdated — paid
@@ -19,4 +19,8 @@ notes: '[sweep 2026-08-18] description flagged: Homepage and pricing page fetche
 
   [sweep 2026-09-11] Provider now stated on site as Variome Analytics; ''Free during
   beta'' removed — free tier is 20 credits/month plus paid packs/lab plans; /pricing
-  page 404s so specific prices not re-verified.'
+  page 404s so specific prices not re-verified.
+
+
+  [sweep 2026-12-02] Pricing lives at /pricing.html: free 20 credits/month, packs
+  $25-100, Lab seats $49/$99 per month (team plans on waitlist). Sources: https://pipette.bio/pricing.html'

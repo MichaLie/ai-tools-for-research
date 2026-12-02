@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[sweep 2026-08-18] description flagged: URL is consumer Copilot (free; Copilot Pro
   discontinued Oct 2025, folded into M365 Premium $19.99). Description actually describes
   Microsoft 365 Copilot: Researcher/Analyst agents and $18 academic pricing verified as M365
@@ -24,4 +24,9 @@ notes: '[sweep 2026-08-18] description flagged: URL is consumer Copilot (free; C
 
   [sweep 2026-10-15] The old entry URL redirects to copilot.com. Replaced the academic price
   and Researcher/Analyst bundle claim with the current unified app and account-dependent availability.
-  Sources: https://copilot.microsoft.com/; https://copilot.com/; https://support.microsoft.com/en-us/microsoft-365-copilot/what-is-microsoft-copilot-app'
+  Sources: https://copilot.microsoft.com/; https://copilot.com/; https://support.microsoft.com/en-us/microsoft-365-copilot/what-is-microsoft-copilot-app
+
+
+  [sweep 2026-12-02] Consolidated Copilot app: sign in by 31 Dec 2026 to preserve old chats/content;
+  Podcasts, Deep Research and Group chat retiring. Free with limits, more via Microsoft 365
+  subscription. Sources: https://support.microsoft.com/en-us/microsoft-365-copilot/learning/changes-microsoft-copilot-app'

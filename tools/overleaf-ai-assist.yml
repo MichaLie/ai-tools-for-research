@@ -1,4 +1,4 @@
-name: Overleaf AI Assist
+name: Overleaf AI
 category: latex-academic-language
 provider: Overleaf (Digital Science)
 url: https://www.overleaf.com/about/ai-features
@@ -11,11 +11,16 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: LaTeX error diagnosis and repair inside
   the editor 20M+ researchers already write in — no copy-pasting code into a chatbot
   Adoption: Official overleaf.com/about/ai-features page (fetched); docs.overleaf.com
   AI-features pages; Overleaf blog ''Overleaf AI now a part of Overleaf plans'' (July
   2026); Overleaf itself appears across university libguides (e.g. Bristol) Since
   July 2026 included in all plans with daily caps (quota resets ~72h); paid plans
-  raise allowances. Error assist uses OpenAI as third party.'
+  raise allowances. Error assist uses OpenAI as third party.
+
+
+  [sweep 2026-12-02] Name changed from ''Overleaf AI Assist'': the features page uses
+  ''Overleaf AI'' throughout and never ''AI Assist'' (''AI Assistant'' is now one
+  sub-feature on paid plans). File slug unchanged. Sources: https://www.overleaf.com/about/ai-features'

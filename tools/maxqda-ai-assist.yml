@@ -5,13 +5,13 @@ url: https://www.maxqda.com/products/ai-assist
 description: 'AI add-on inside the MAXQDA CAQDAS: suggests codes and subcodes for text passages
   with explanatory comments, summarizes documents and coded segments, and answers questions
   about coded data with responses linked to text sections. Claims zero data retention and
-  EU-based processing.'
+  EU-based storage.'
 access: institutional
 domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: AI code suggestions embedded in the standard
   institutional coding workflow — keeps the audit trail and codebook of classic CAQDAS while
   accelerating first-pass coding Adoption: MAXQDA appears across university QDA libguides;
@@ -21,4 +21,8 @@ notes: '[discovery 2026-08-18] Unique use case: AI code suggestions embedded in 
 
 
   [sweep 2026-10-15] Updated the canonical redirect destination; current page still documents
-  code suggestions, summaries, and source-linked data chat. Sources: https://www.maxqda.com/ai-assist'
+  code suggestions, summaries, and source-linked data chat. Sources: https://www.maxqda.com/ai-assist
+
+
+  [sweep 2026-12-02] Description: ''EU-based processing'' corrected to ''EU-based storage'';
+  the page says encrypted data is stored in the EU. Sources: https://www.maxqda.com/products/ai-assist'
