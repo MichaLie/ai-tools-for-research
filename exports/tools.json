@@ -2197,6 +2197,21 @@
    "slug": "nano-banana-pro-gemini"
   },
   {
+   "name": "Sciloom",
+   "category": "scientific-image-generation",
+   "provider": "Zebra Nine Studio Inc.",
+   "url": "https://sciloom.si/",
+   "description": "Drafts a graphical abstract from a pasted abstract as editable vector shapes in 7 layouts, with export to SVG, PDF, PNG or PowerPoint. A separate generator builds PRISMA flow diagrams.",
+   "access": "freemium",
+   "domain": "general",
+   "status": "candidate",
+   "tier": "extended",
+   "added": "2026-12",
+   "last_verified": null,
+   "notes": "[captured 2026-12-02] Suggested in issue #8. Site read on 2026-12-02: editable vector graphical abstracts in 7 layouts (\"No AI-generated images\"), a PRISMA flow diagram generator, free use with a watermark, Researcher plan $12 per month. The domain was registered on 26 November 2026, so there is no track record yet. To be vetted at the next sweep.",
+   "slug": "sciloom"
+  },
+  {
    "name": "OpenAI Prism",
    "category": "latex-academic-language",
    "provider": "OpenAI",

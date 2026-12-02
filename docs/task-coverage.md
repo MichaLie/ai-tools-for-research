@@ -1,6 +1,6 @@
 # Task-coverage map — AI Tools for Scientific Research
 
-Generated from the catalog data: 177 tools, 35 task categories; newest verification 2026-10-15.
+Generated from the catalog data: 178 tools, 35 task categories; newest verification 2026-10-15.
 Purpose: input for external gap-hunting — which academic/research tasks
 augmentable by AI are NOT yet represented below?
 
@@ -303,6 +303,9 @@ Available examples:
 - [BioRender](https://www.biorender.com/) (core) — Create scientific illustrations, graphs, and slides with BioRender’s icon and template libraries. Leo by BioRender adds AI-assisted figure creation with editable elements; free access and paid publication-oriented plans serve different needs.
 - [ChatGPT Images (gpt-image-2.5)](https://openai.com/index/introducing-chatgpt-images-2-5/) (extended) — ChatGPT's native image model (gpt-image-2.5, released 2026-09-08): generates and edits images with accurate text rendering, reference-image preservation and multi-turn editing; usable for annotated scientific figures and infographics. Instant mode on all ChatGPT tiers including free.
 - [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) (extended) — State-of-the-art image generation with legible text in multiple languages, up to 4K resolution, and real-time Google Search integration for accurate diagrams and educational visuals. SynthID watermarked.
+
+Pending or unconfirmed — excluded from available coverage:
+- [Sciloom](https://sciloom.si/) (candidate) — Drafts a graphical abstract from a pasted abstract as editable vector shapes in 7 layouts, with export to SVG, PDF, PNG or PowerPoint. A separate generator builds PRISMA flow diagrams.
 
 ### LaTeX & Academic Language (5 active tools)
 Task: AI inside the scholarly writing toolchain — LaTeX editing, published-language feedback.
