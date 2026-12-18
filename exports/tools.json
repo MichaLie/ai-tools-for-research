@@ -201,7 +201,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] chatgpt.com blocks fetch (403); alive per search. Dropped stale '4o' model name and unverified '100+ sources' figure; plan names (Go/Plus/Pro) from third-party pricing roundups, not the product page.\n\n[sweep 2026-10-15] Corrected the implication that image generation and file analysis require a paid plan; the public entry page offers both to signed-in users. Sources: https://chatgpt.com/",
    "slug": "chatgpt"
   },
@@ -231,7 +231,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] Removed fixed context-window and source-count claims; checked the official overview and Deep Research page. Sources: https://gemini.google.com/; https://gemini.google/overview/; https://gemini.google/overview/deep-research/",
    "slug": "gemini"
   },
@@ -365,7 +365,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Product is now branded 'Claude in Chrome' (GA 2026-08-26, all paid plans); canonical page moved from blog post to claude.com/chrome; 'workflow recording' claim not on product page, dropped. Consider renaming file/name to 'Claude in Chrome'.\n\n[sweep 2026-10-15] Updated the redirect destination and removed the implication that every browser step requires separate approval. Sources: https://claude.com/chrome",
    "slug": "claude-for-chrome"
   },
@@ -380,7 +380,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Product page blocks fetch; alive per search. Comet made free on all platforms March 2026 (agent credits limited on free tier) — access freemium still correct. 'Email Assistant (Max subscribers)' claim could not be re-verified against the page.\n\n[sweep 2026-10-15] The current product page lists Mac, Windows, iOS, and Android. Removed unconfirmed Email Assistant plan restrictions. Sources: https://www.perplexity.ai/comet",
    "slug": "comet"
   },
@@ -425,7 +425,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] Fetched labs.google/science and research.google ERA blog. 'Computational Discovery' built with AlphaEvolve+ERA; ERA Nature paper May 19 2026 and CDC-forecasting claim confirmed. Access via 'Express interest' / gradual trusted-tester rollout.\n[sweep 2026-09-11] Still 'Express interest' only (gate 2, usable this week, fails); Nature paper and CDC-forecasting claim reconfirmed. Keep candidate until self-serve access opens.\n\n[sweep 2026-10-15] The live Google Labs page still offers Express interest. Gate 2 fails; retained candidate. Removed the historical disease-forecasting result from the short product description. Sources: https://labs.google/science\n\n[sweep 2026-12-02] labs.google/science now leads with 'Co-Scientist Workbench' (Early Access Program, interest form) that brings the three experiments together; Computational Discovery still listed, access still Express interest. Gate 2 fails; kept candidate. Sources: https://labs.google/science",
    "slug": "alphaevolve-era"
   },
@@ -440,7 +440,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[core review 2026-10-15] Keep core as the delegated cited-report exemplar. Illinois explicitly includes Deep Research in its ChatGPT Edu license. Gemini also has strong feature-specific university provision; this is an editorial tie-break, not proof of higher adoption or better results. Connected-source access is not exclusive to competing services. Sources: https://webstore.illinois.edu/shop/product.aspx?zpid=7177; https://library.smu.edu.sg/topics-insights/lost-ai-search-maze-heres-your-guide-choosing-right-tool-updated-september-2026; https://help.openai.com/en/articles/10500283-deep-research-in-chatgpt",
    "slug": "chatgpt-deep-research"
   },
@@ -470,7 +470,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] description flagged: Fetched labs.google/science and blog.google I/O 2026 post: Co-Scientist Nature paper confirmed, but Stanford liver-fibrosis/Vorinostat result was published in Advanced Science, not Nature. Access via 'Express interest' waitlist. Google-branded (blog.google/labs.google), not DeepMind.\n[sweep 2026-09-11] Gate 2 fails: still 'Express interest' waitlist on labs.google/science (gradual rollout, no open access as of Sept 2026) — keep candidate. Description fix: Stanford vorinostat result is Advanced Science 2025, not Nature; Co-Scientist paper itself is in Nature (blog.google).\n\n[sweep 2026-10-15] The live Google Labs page still offers Express interest. Gate 2 fails; retained candidate. Simplified the description to current advertised capabilities. Sources: https://labs.google/science\n\n[sweep 2026-12-02] Name changed from 'Gemini Co-Scientist': that string does not appear on the page, which uses 'Co-Scientist', 'Co-Scientist Workbench' and 'Hypothesis Generation' (file slug unchanged). Description updated for the Co-Scientist Workbench Early Access Program. Kept candidate (gate 2): every entry point is still an interest form. Sources: https://labs.google/science",
    "slug": "gemini-co-scientist"
   },
@@ -515,7 +515,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Dropped unsupported '99% factual accuracy' figure; not on demo page or repo. Demo alive but repo activity last noted Jan 2025 — research prototype, watch for demo shutdown. storm-project.stanford.edu could not be fetched (network policy).\n\n[core review 2026-10-15] Keep core for interactive perspective exploration and knowledge curation, distinct from delegating a finished report. The project documents participant dialogue and an evolving mind map; Lib4RI included a hands-on STORM exercise in 2024, historical teaching evidence rather than current deployment scale. README news ends January 2025; retain the maintenance caveat. No research job was run; local setup may incur model/retrieval costs. Sources: https://raw.githubusercontent.com/stanford-oval/storm/main/README.md; https://www.lib4ri.ch/sites/default/files/media/documents/2024_11_ai_made_easy_web.pdf",
    "slug": "storm"
   },
@@ -575,7 +575,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Homepage now says 125M+ papers (pricing page still 138M); old '94-99% accuracy' replaced by page's 99.4% extraction figure; plan prices added from /pricing.\n\n[sweep 2026-10-15] Removed stale corpus/pricing figures and a case-study accuracy result that should not read as a universal extraction guarantee. Sources: https://elicit.com/",
    "slug": "elicit"
   },
@@ -590,7 +590,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] Fetched labs.google/science: Literature Insights listed, built with Gemini Notebook; tables, reports, slide decks, infographics confirmed. Access is 'Express interest' only — no open availability. Audio/video overviews not confirmed.\n[sweep 2026-09-11] Gate 2 fails: still 'Express interest' waitlist, gradual rollout — keep candidate. Audio/video overviews now confirmed on blog.google I/O post (previous caveat resolved). Description accurate.\n\n[sweep 2026-10-15] Live Google Labs page confirms literature search, extraction tables, and generated artifacts, but access is still Express interest. Gate 2 fails; retained candidate. Sources: https://labs.google/science\n\n[sweep 2026-12-02] Description rewritten to the page's feature list; removed 'custom searchable attributes', 'video overviews' and the research-gaps sentence (not on the page for this experiment). Kept candidate (gate 2): Express interest only. The page now opens with the Co-Scientist Workbench Early Access Program, which may absorb this experiment. Sources: https://labs.google/science",
    "slug": "literature-insights-gemini-for-science"
   },
@@ -635,7 +635,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] citation count updated 1.4B+ -> 1.6B+ (317M+ full-text articles) per scite.ai homepage.\n\n[sweep 2026-12-02] Description rewritten: 'classified by deep learning' was not found on the pages opened, and the full-text article count is no longer 317M+. Two reads of the homepage today disagree on the new count (335M+ rendered in a browser, 323M+ by plain fetch), so the count is dropped and '1.6B+ citations', confirmed by both reads, is kept. No free plan; 7-day free trial. Sources: https://scite.ai/",
    "slug": "scite"
   },
@@ -650,7 +650,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Paper count updated 225M+ -> 237M+ (homepage 237,954,876).\n\n[sweep 2026-10-15] The live corpus count has increased; removed the hard-coded count rather than presenting a continually changing total. Sources: https://www.semanticscholar.org/",
    "slug": "semantic-scholar"
   },
@@ -665,7 +665,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-12-02] Description cut from four sentences to two. Removed 'Particularly strong for humanities, arts and social sciences' (not on the page) and 'inline references' (supported only by a testimonial on the page). Sources: https://about.jstor.org/products/jstor-platform/features-and-tools/research-tool/",
    "slug": "jstor-ai-research-tool"
   },
@@ -695,7 +695,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] Fetched site: Springer Nature confirmed, still beta; new users must join waiting list, no pricing disclosed. Summaries, paper chat, figure descriptions with audio all confirmed on page.\n[sweep 2026-09-11] Still beta + waiting list, no pricing: fails gate 2 (usable this week). Keep candidate; re-check next sweep. New 'Manuscript Adviser' feature and publisher-agnostic scope now on page.\n\n[sweep 2026-10-15] The product explicitly requires new users to join the waiting list. Gate 2 still fails; retained candidate. Sources: https://natureresearchassistant.com/",
    "slug": "nature-research-assistant"
   },
@@ -710,7 +710,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Elsevier product page now titled 'Scopus with AI' (URL unchanged); '27,000+ journals' not on page, dropped. Consider renaming entry to 'Scopus with AI' (currently 'Scopus AI / AI Discovery').",
    "slug": "scopus-ai-ai-discovery"
   },
@@ -725,7 +725,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] Official product URL returned HTTP 403 in both direct and web fetches. An indexed official page remains discoverable, but live verification could not be completed; preserved the previous verification date. This is not a finding that the product is unavailable. Sources: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/\n\n[sweep 2026-12-02] Status needs-review -> active: the listed Clarivate page opened today (it returned 403 to scripts in October). Description updated from the page and the maintenance sentence removed. Sources: https://clarivate.com/academia-government/scientific-and-academic-research/research-discovery-and-referencing/web-of-science/web-of-science-research-assistant/",
    "slug": "web-of-science-research-assistant"
   },
@@ -755,7 +755,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] 'Free Zotero two-way sync' no longer accurate: official guide says the Zotero Importer is import-only with two-way sync in development. Pricing verified (Free / RR+ $10-12.50 per month). Provider legal name is Litmap Ltd.\n\n[sweep 2026-10-15] Removed changing corpus and subscription-price figures; the current product page confirms citation exploration and RR+ access. Sources: https://www.researchrabbit.ai/",
    "slug": "researchrabbit"
   },
@@ -770,7 +770,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Domain blocked for fetch; alive per official blog/forum search results (Zotero 8, Jan 2026). Description names no version, nothing to change.\n\n[sweep 2026-10-15] Removed specific third-party AI plugin claims that the official Zotero homepage does not establish. Sources: https://www.zotero.org/",
    "slug": "zotero"
   },
@@ -800,7 +800,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: transparent, simulatable machine-learning screening you can audit and run offline — the only open-source option with a validation/simulation framework Adoption: Europe PMC: 313 Methods-section mentions; site reports 638k+ installations; v2.0 released, actively maintained on GitHub Single-reviewer paradigm by default (Crowdscreen adds collaboration); local install required, which is a feature for GDPR but a hurdle for novices.\n\n[sweep 2026-12-02] Site now reports 903K+ installations; current release line is v3 (3.0.8, 2026-06-18, PyPI). Sources: https://pypi.org/project/asreview/",
    "slug": "asreview"
   },
@@ -815,7 +815,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Shiny app, free, no login seen. Lens.org aggregates PubMed, PMC, CrossRef, Microsoft Academic Graph, CORE. Matches report exactly.\n[sweep 2026-09-11] Shiny app at estech.shinyapps.io unreachable today (4 attempts, connect then hang — looks like a sleeping/over-quota shinyapps instance). GitHub repo alive but last commit 2025-03. Recheck in 1-2 weeks; if still down, set status needs-review in catalog and look for an OpenAlex-based successor.\n\n[sweep 2026-10-15] The Shiny application now loads its article-input, forward/backward search, and RIS-download interface. Resolved the September reachability flag. No citation search was submitted, and the page still says analysis/network features are being updated. Sources: https://estech.shinyapps.io/citationchaser/",
    "slug": "citationchaser"
   },
@@ -830,7 +830,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Adoption: Europe PMC: 22,854 Methods-section mentions — the most-cited SR platform; institutional licenses common; Cochrane partnership referenced on site No free tier beyond a 500-record trial; personal plan $339/year per review. Check whether the university already licenses it before recommending purchase.\n\n[sweep 2026-12-02] Provider wording updated to the site's own ('Owned by the Future Evidence Foundation, a non-profit'); the Terms page still names Veritas Health Innovation Ltd as operator, so this may be a relabel and no change of owner. Description: 'De-facto standard licensed by many university libraries' is a judgement the page does not state; replaced with the page's '500+ institutions'. Individuals can also buy a licence and there is a free trial; access kept institutional. Sources: https://www.covidence.org/; https://www.covidence.org/about-us-covidence/",
    "slug": "covidence"
   },
@@ -875,7 +875,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: living systematic reviews with auto-updating searches plus publishable interactive synthesis visualizations Adoption: Europe PMC: 204 Methods-section mentions; free tier and ~$20/user/month academic pricing confirmed on provider's blog Main site is JS-only (details verified via about.nested-knowledge.com docs). Free tier limits collaboration; Smart features' validation studies linked but not assessed here.",
    "slug": "nested-knowledge"
   },
@@ -980,7 +980,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Mobile-first commute-friendly literature feed — audio papers and translated summaries make it the 'podcast your feed' option Adoption: Listed in Bond University and University of Johannesburg libguides; 2.5M+ Android downloads, app updated May 2026 Prime tier ~$12/month unlocks audio/translation/unlimited use; free tier is real but upsell is persistent.\n\n[sweep 2026-12-02] '250M+' updated to '300M+': the page body and meta description now say 300M+ (only the title tag still says 250 M+). Sources: https://discovery.researcher.life/",
    "slug": "r-discovery"
   },
@@ -995,7 +995,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: An open academic-built personal recommender you train by voting on papers, spanning preprint servers plus ML/CV/NLP conference proceedings — with a conference planner nothing else offers Adoption: ACL 2025 system-demo paper (arXiv:2504.08385) reporting 23,000 registered and 8,000 monthly-active researchers; featured by Tübingen AI Center, which states developers plan to keep it free Corpus is ML/CS-centric though bio/med preprints are indexed; site is a JS app, details verified from the paper and Tübingen AI Center page.",
    "slug": "scholar-inbox"
   },
@@ -1025,7 +1025,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] description flagged: Both catalog URLs redirect to chatacademia.com; founder (Mushtaq Bilal) confirmed rebrand of Research Kick Chat to ChatAcademia. Description stale: old name, GPT-4o claim. Now $15-45/mo plans, free trial, 8+ databases, grant search.\n[sweep 2026-09-11] description rewritten to current ChatAcademia facts (300M+ papers, 8+ databases, $15-45/mo, 7-day trial); dropped stale GPT-4o / 1B+ / 2,000+ academics claims. Recommend renaming name field to 'ChatAcademia' (slug change is Michaela's call).\n\n[sweep 2026-10-15] Current product covers a broader research workflow. Removed the dated database counts and price range. Sources: https://www.chatacademia.com/",
    "slug": "research-kick"
   },
@@ -1070,7 +1070,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Grant count updated 85,000+ -> 140,000+; other numbers and pricing unchanged.\n\n[sweep 2026-10-15] Removed volatile database totals and the subscription price while preserving the verified workflow. Sources: https://grantedai.com/\n\n[sweep 2026-12-02] Description: 'compliance checks' replaced by 'funder IRS-status verification'; the page's compliance feature is a 4-source IRS check of funders and does not check the proposal. The vendor's own pages give two starting prices ($29 and $57 a month); the description carries none. Sources: https://grantedai.com/",
    "slug": "granted-ai"
   },
@@ -1115,7 +1115,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Machine-critiqued animal-experiment design producing reports that Wellcome encourages and NIH can request with grant applications Adoption: 16,000+ registered users since 2015; NC3Rs pages document Wellcome and NIH uptake of EDA reports in funding applications Automated critique is rule-based expert-system style, not generative LLM; include as AI-adjacent design assistant. Uniquely strong academic legitimacy for this area.",
    "slug": "nc3rs-experimental-design-assistant"
   },
@@ -1145,7 +1145,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: structured IRB protocol and consent-form authoring with compliance templates Adoption: Sold to IRBs and GME programs; BRANY is an established IRB/compliance services organization; site current (screenshots dated March 2026) Demo-only, no public pricing — hence candidate. US clinical-research centric; EU ethics-committee fit unverified.\n[sweep 2026-09-11] Still demo-only with no public pricing or self-serve trial — fails gate 2 (usable this week); gates 1, 3, 4, 5 pass. Keep candidate until a trial or institutional purchase path is verifiable.\n\n[sweep 2026-10-15] Current BRANY product page still routes new users to Schedule a Demo and does not publish self-serve pricing or trial access. Retained candidate under the existing usable-this-week gate. Sources: https://protocolbuilderpro.com/",
    "slug": "protocol-builder"
   },
@@ -1160,7 +1160,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: AI methodology review and synthetic piloting inside the survey platform academics already field studies from Adoption: Ubiquitous institutional licensing; Duke CTSI runs Qualtrics survey-design training (seen in search); support docs confirm Synthetic Panels is a shipped, documented feature Synthetic Panels gated to newer pricing plans plus purchased credits, US general population, English only; academic licenses may lack it. ExpertReview is broadly available. Verify campus entitlements.\n\n[sweep 2026-10-15] The current Synthetic Panels documentation limits the represented population to the United States. Removed the unsupported claim that most universities already license the relevant features. Sources: https://www.qualtrics.com/support/survey-platform/distributions-module/synthetic-panels/",
    "slug": "qualtrics-ai"
   },
@@ -1175,7 +1175,7 @@
    "status": "active",
    "tier": "extended",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Turnkey simulated qualitative interviews for early problem discovery and concept testing without recruitment Adoption: Publishes a /science validation section claiming 85-92% synthetic-organic parity; widely debated: NN/g article 'Synthetic Users: If, When, and How' explicitly warns against substituting for real users Controversial by design: NN/g documents sycophancy and uniformly positive feedback; defensible for hypothesis generation and piloting, not for validation claims. Free demo, no ongoing free tier confirmed.\n\n[sweep 2026-12-02] Description corrected: '$2-60 per interview' appears nowhere on the pages opened; the site now states $40 to $63 per typical interview and the pricing page says plans start at $12,500 per year. 'No-code' and 'in minutes' were not re-checked and are dropped. Flag (maintainer to review): Synthetic Users lists plans from $12,500 per year with demo-only access (no free trial or free tier), which makes gates 2 and 4 doubtful for an individual student. No status or tier change. Sources: https://www.syntheticusers.com/pricing",
    "slug": "synthetic-users"
   },
@@ -1183,15 +1183,15 @@
    "name": "ARGOS (OpenAIRE)",
    "category": "data-management-fair",
    "provider": "OpenAIRE",
-   "url": "https://argos.openaire.eu/portal/",
+   "url": "https://portal.argos.openaire.eu/",
    "description": "Creates data and software management plans from funder and institutional templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo. OpenAIRE service integrated with EOSC; free for individual researchers.",
    "access": "freemium",
    "domain": "general",
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
-   "notes": "[grok-gap-hunt 2026-08-18, independently verified] Subscriptions page confirms 0 EUR researcher tier (incl. Zenodo publishing) plus paid org tiers 1200/4200+/5000+ EUR-yr. Distinct from Scitility Argos retraction screener.",
+   "last_verified": "2026-12-18",
+   "notes": "[grok-gap-hunt 2026-08-18, independently verified] Subscriptions page confirms 0 EUR researcher tier (incl. Zenodo publishing) plus paid org tiers 1200/4200+/5000+ EUR-yr. Distinct from Scitility Argos retraction screener.\n\n[update 2026-12-18] URL: the old portal address 301-redirects to https://portal.argos.openaire.eu/; free researcher tier still includes publishing plans in Zenodo. Sources: https://portal.argos.openaire.eu/; https://portal.argos.openaire.eu/subscriptions.html",
    "slug": "argos-openaire"
   },
   {
@@ -1205,7 +1205,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Homepage confirms ELIXIR CZ, CTU Prague, OSS (GitHub/Docker Hub). Specific 'ELIXIR cloud + Czech instances' hosting not itemized on homepage; Codevence Solutions named as partner.",
    "slug": "data-stewardship-wizard"
   },
@@ -1220,7 +1220,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Homepage self-describes as web service to 'programatically assess' FAIRness, supporting the API claim; explicit API docs and pricing statement not on the fetched page. Source on GitHub.",
    "slug": "f-uji"
   },
@@ -1232,11 +1232,11 @@
    "description": "Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality.",
    "access": "free",
    "domain": "general",
-   "status": "active",
+   "status": "needs-review",
    "tier": "extended",
    "added": "2026-08",
    "last_verified": "2026-12-02",
-   "notes": "[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Minor: report's 'SPARQL/SHACL' and 'OLS, BioPortal' specifics not visible on the fetched homepage text; semantic-web validation against DataCite/OpenAIRE/Wikidata/LOV/Bioschemas confirmed. Free, source code MIT-licensed, IFB PIA2 11-INBS-0013 funding confirmed. Life-science provider but tool is domain-agnostic, hence domain: general.\n\n[sweep 2026-10-15] The public service timed out on two direct fetches. The official source repository remains reachable, so this is an unresolved hosted-service check, not a shutdown. Preserved the previous verification date. Sources: https://fair-checker.france-bioinformatique.fr/; https://github.com/IFB-ElixirFr/fair-checker\n\n[sweep 2026-12-02] Status needs-review -> active: the service is back online. A banner on the homepage reports a cyber attack on the Elixir-FR web server on 30 November 2026 that shut the service down. Only the homepage was loaded; no assessment was run. Second outage in two months (timeouts in October). Sources: https://fair-checker.france-bioinformatique.fr/",
+   "notes": "[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Minor: report's 'SPARQL/SHACL' and 'OLS, BioPortal' specifics not visible on the fetched homepage text; semantic-web validation against DataCite/OpenAIRE/Wikidata/LOV/Bioschemas confirmed. Free, source code MIT-licensed, IFB PIA2 11-INBS-0013 funding confirmed. Life-science provider but tool is domain-agnostic, hence domain: general.\n\n[sweep 2026-10-15] The public service timed out on two direct fetches. The official source repository remains reachable, so this is an unresolved hosted-service check, not a shutdown. Preserved the previous verification date. Sources: https://fair-checker.france-bioinformatique.fr/; https://github.com/IFB-ElixirFr/fair-checker\n\n[sweep 2026-12-02] Status needs-review -> active: the service is back online. A banner on the homepage reports a cyber attack on the Elixir-FR web server on 30 November 2026 that shut the service down. Only the homepage was loaded; no assessment was run. Second outage in two months (timeouts in October). Sources: https://fair-checker.france-bioinformatique.fr/\n\n[update 2026-12-18] Status active -> needs-review: the service returns HTTP 503 today. The team announced a planned offline period for the web interface and API, 'offline from 17 December 2026 to 4 January 2027', as a holiday security precaution after the 30 November attack. Repository active. Return to active once the service is back after 4 January 2027. Sources: https://fair-checker.france-bioinformatique.fr/; https://github.com/IFB-ElixirFr/FAIR-checker/discussions/287",
    "slug": "fair-checker"
   },
   {
@@ -1250,7 +1250,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Agent line-up on product page changed (Deep Research/Compose/Ask/Data Entry gone; Notebook Check, SQL Writer, Experiment Optimization listed); description rewritten from page. Models and free academic access confirmed.\n\n[sweep 2026-10-15] The live page confirms the notebook, import, structure-model, and free academic workflows. Shortened the existing 41-word description to meet the catalog limit. Sources: https://www.benchling.com/ai",
    "slug": "benchling-ai"
   },
@@ -1265,7 +1265,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] OpenAI help article renamed 'Data analysis with ChatGPT' (same article ID); '20 files' is the per-GPT limit, not per conversation, so dropped. Consider renaming entry to 'ChatGPT Data Analysis'. Figures from help-center search snippets; direct fetch blocked (403).\n\n[sweep 2026-10-15] The current official data-analysis article supports these capabilities but not the previous blanket file-size and daily-upload limits; removed those figures. Sources: https://help.openai.com/en/articles/8437071-data-analysis-with-chatgpt",
    "slug": "chatgpt-code-interpreter"
   },
@@ -1295,7 +1295,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] The current platform has expanded beyond data analysis. Removed the unverified 32GB limit, student discount, and automatic-test-selection promise. Sources: https://julius.ai/\n\n[sweep 2026-12-02] Scripted fetches hit a Cloudflare challenge. Opened https://julius.ai/ in a browser: the site is live and lists AI Data Analysis, a presentation maker, a report generator, connectors and a website builder. Plans and limits were not re-read, so last_verified is not updated.",
    "slug": "julius"
   },
@@ -1415,7 +1415,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] potato.ai fetched: first product 'The Optimizer' opening for early access with selected teams; beta request page; app at app.potatodemo.com. University list mostly matches; Harvard and Wiley RAG not confirmed on current page.\n[sweep 2026-09-11] Free Open Access plan now openly sign-uppable -> passes gate 2; real entity (Happy Potato, Inc., Seattle), privacy policy and pricing on site -> gate 4; alive. Recommend promote to active/extended, access freemium, domain life-sciences. Description rewritten: Stanford/MIT/Harvard list and Wiley RAG not on current site. Caveat: privacy policy allows Potato to use inputs/outputs to improve its own services.\n\n[sweep 2026-12-02] Status active -> candidate and access freemium -> waitlist (gate 2): the pricing page now offers the introductory tools 'free upon request' to select users (Request Access) and the paid tiers through 'Request Early Access'. The open sign-up recorded on 2026-09-11 is no longer what the page says. Description updated to match. Sources: https://www.potato.ai/pricing/",
    "slug": "potato"
   },
@@ -1430,7 +1430,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] URL/provider/access unchanged. Dropped 'Tool Search Tool reduces context by 37%' from description: figure is from the API platform docs, not supported on the Claude Code product page.",
    "slug": "claude-code"
   },
@@ -1460,7 +1460,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Dropped unsupported '46% of code' figure; 'up to 55%' still on page. New Max ($100/mo) tier and agent delegation to Claude/Codex agents added on page; access stays freemium.\n\n[sweep 2026-10-15] Removed a historical productivity benchmark and a lengthy IDE/model list; current official plan and student access confirmed. Sources: https://github.com/features/copilot",
    "slug": "github-copilot"
   },
@@ -1490,7 +1490,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] description flagged: Fetched cursor.com and /pricing: free Hobby tier, Pro $20/mo. SpaceX's $60B acquisition of Anysphere closed 2026-08-14 (CNBC, site itself) — the '$9.9B valuation' claim is now wrong.\n[sweep 2026-09-11] Product page blocked for fetch; existence, pricing and SpaceX acquisition (closed 2026-08-14) confirmed by search. Removed stale '$9.9B valuation' and unverifiable 'Cursor 2.0 / 8 parallel agents' figures from description. Provider 'Anysphere (SpaceX)' still correct.\n\n[sweep 2026-10-15] Removed the unverified monthly price and absolute extension-compatibility claim; current page emphasizes autonomous and parallel agents. Sources: https://cursor.com/\n\n[sweep 2026-12-02] Renamed in place: per the official announcement, Cursor became Grok Build on 30 November 2026, and cursor.com carries the banner 'Cursor is now Grok Build'. Name, provider and URL updated; the description now names the editor, terminal app and cloud agents and the unified Grok subscription (a free plan and paid plans, so access stays freemium). File name tools/cursor.yml kept. This entry and tools/grok.yml were deliberately kept separate; merging them is the maintainer's call. Sources: https://grok.com/news/cursor-is-now-grok-build; https://grok.com/product/build; https://grok.com/pricing",
    "slug": "cursor"
   },
@@ -1535,7 +1535,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: AI-conducted voice interviews — an avatar interviewer collects qualitative data autonomously, then the same platform analyzes it; no other vetted tool covers AI-led data collection Adoption: Formal software review by Christina Silver's CAQDAS Networking Project (University of Surrey, 2024, as AILYZE); site claims use at University of Texas, Cornell, University of Zambia Renamed from AILYZE (ailyze.com now 308-redirects to evidano.com). Claims GDPR/SOC2/HECVAT compliance; avatar interviews and transcription are paid add-ons. Company leadership not stated on site.",
    "slug": "evidano"
   },
@@ -1550,7 +1550,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: AI code suggestions embedded in the standard institutional coding workflow — keeps the audit trail and codebook of classic CAQDAS while accelerating first-pass coding Adoption: MAXQDA appears across university QDA libguides; multiple 2026 CAQDAS comparison articles cover AI Assist specifically Requires a MAXQDA license (~$440/yr individual; commonly site-licensed); AI Assist itself has free and premium tiers. ATLAS.ti and NVivo offer comparable AI - MAXQDA chosen as exemplar.\n\n[sweep 2026-10-15] Updated the canonical redirect destination; current page still documents code suggestions, summaries, and source-linked data chat. Sources: https://www.maxqda.com/ai-assist\n\n[sweep 2026-12-02] Description: 'EU-based processing' corrected to 'EU-based storage'; the page says encrypted data is stored in the EU. Sources: https://www.maxqda.com/products/ai-assist",
    "slug": "maxqda-ai-assist"
   },
@@ -1580,7 +1580,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: GDPR-safe transcription of sensitive interview data — nothing leaves the machine, with transcript conventions (pauses, overlap, disfluencies) built for qualitative social research Adoption: Recommended in Temple University and University of Notre Dame qualitative-research libguides; developed by a sociologist for qualitative research 1h audio takes 1-3h CPU processing (faster with NVIDIA GPU). Donations-funded open source.",
    "slug": "noscribe"
   },
@@ -1595,7 +1595,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Zero-cost, transparent AI-assisted qualitative coding — inspectable prompts plus a free EU academic LLM backend (Blablador) that stores no data; supports REFI-QDA exchange with commercial CAQDAS Adoption: Libguides at George Washington, University of Arizona, Temple, and University of Illinois; v4.0 released 2026 (actively maintained on GitHub) Desktop app, rougher UI than commercial CAQDAS; Blablador output quality below GPT-4 per its own docs. GitHub: https://github.com/ccbogel/QualCoder\n[sweep 2026-09-11] correction to 2026-08-18 note: 4.0 is a Beta pre-release; latest stable release is 3.8.2 (2026-02-26). Repo active (commit 2026-09-10). No field changes.\n\n[sweep 2026-10-15] Removed the dated model and backend-specific data-retention claim; current documentation exposes AI setup, coding, agent analysis, and prompt-library sections. Sources: https://qualcoder.org/",
    "slug": "qualcoder"
   },
@@ -1655,7 +1655,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Local, batch, no-cloud conversion of entire paper libraries to structured Markdown — data never leaves the machine Adoption: 38.8k GitHub stars, active commits; consistently top-ranked in 2026 open-source PDF-parser comparisons (vs MinerU, Docling) Code Apache 2.0; model weights non-commercial above $5M revenue. Hosted Datalab API exists for those who don't want to self-run. Needs Python + GPU for speed.\n\n[sweep 2026-12-02] 41.2k GitHub stars (2026-12-02); v2.x rewrite, latest release v2.2.0. Sources: https://github.com/datalab-to/marker",
    "slug": "marker"
   },
@@ -1670,7 +1670,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: STEM-specific OCR — equations, handwritten math, and chemical structures to compilable LaTeX; sole representative of the 'get this formula out of a PDF' task Adoption: Referenced as the OCR component in a 2026 arXiv paper (mathematical forum platform, arXiv 2606.12976); long-standing researcher testimonials on site Snip Pro from $4.99/mo; free tier exists but per-month snip limits not confirmed this session. API is pay-as-you-go. No libguide sighting confirmed.",
    "slug": "mathpix"
   },
@@ -1700,7 +1700,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Training a custom HTR model on one archive's specific handwriting, then batch-transcribing the collection — the standard platform for this in digital humanities Adoption: Dedicated LibGuide at Università Cattolica del Sacro Cuore (unicatt.libguides.com/OCR-HTR/transkribus); ubiquitous in DH projects; used as the HTR baseline in the Humphries et al. 2024 arXiv paper Credit system: free 50 credits/month (~50 pages); Scholar €99/year. EU cooperative, states GDPR compliance. Strong EU/students story.",
    "slug": "transkribus"
   },
@@ -1715,7 +1715,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Report labels access 'freemium'; no public paid tier or pricing page found this session (automeris.io/pricing is 404; docs and GitHub list no plans). README calls WPD free, donation-supported. 'Freemium' is UNVERIFIED. AI Assist free-tier availability COULD NOT be verified: not in docs, no pricing anywhere public. GitHub confirms AI Assist is closed-source Automeris cloud.\n\n[sweep 2026-10-15] Rendered the JavaScript page in a browser and confirmed the current v5 product. Removed the unverified exact version and license statement. Sources: https://automeris.io/",
    "slug": "webplotdigitizer"
   },
@@ -1730,7 +1730,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Antibody/reagent selection grounded in AI-decoded published figures — directly attacks the antibody reproducibility crisis; nothing else in the catalog covers reagent choice Adoption: re3data.org registry entry; the Node (Company of Biologists) writeup; academic sign-up link live on benchsci.com; Stanford and Harvard listed as users Company now leads with enterprise agentic platform EMET; academic antibody-search sign-up still linked but current UI/scope not testable without institutional login. Requires affiliation verification.\n[sweep 2026-09-11] Dropped '20M+ publications / 14M products' — homepage now says 38M+ publications, 16M antibodies (EMET platform figures, not academic-tier specific). Academic landing page 308-redirects to app.benchsci.com (ASCEND shell); free academic access still only supported by older blog/re3data sources, not testable without affiliated login — re-verify next sweep.\n\n[sweep 2026-10-15] Keep reagent and experimental-resource evidence as the entry’s distinct lab-bench task despite the broader EMET rebrand. Official pricing confirms limited free academic/nonprofit/government access. Category and tier remain unchanged. Sources: https://www.benchsci.com/; https://www.benchsci.com/pricing",
    "slug": "benchsci"
   },
@@ -1740,13 +1740,13 @@
    "provider": "Genemod",
    "url": "https://genemod.net/",
    "description": "ELN/LIMS/inventory platform with an embedded AI agent that drafts experiment write-ups, registers samples, and updates inventory records from a single instruction, every action audit-trailed; equipment and order management for academic departments.",
-   "access": "paid",
+   "access": "freemium",
    "domain": "life-sciences",
    "status": "candidate",
    "tier": "extended",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
-   "notes": "[discovery 2026-08-18] Unique use case: Conversational agent acting over lab inventory and sample records (the inventory/ordering AI slot), or null if judged too close to generic ELN AI Adoption: Capterra and FitGap listings; own academic-labs pricing packages Weakest vetting: genemod.net pages repeatedly failed direct fetch (oversized pages); AI-agent and pricing claims come from genemod.net snippets via search. ~$199/month, 14-day trial, annual contract; no confirmed permanent free tier.\n[sweep 2026-09-11] Still cannot fetch genemod.net directly. Alive, but Capterra now shows contact-for-pricing with no trial/free version; fails gate 4 (transparent pricing) and gate 2 is unverified. Keep candidate.\n\n[sweep 2026-10-15] Product, pricing, company, and privacy pages now fetch successfully, resolving the old fetch uncertainty. Pricing is a tailored quote after a demo; the linked public signup URL returns 404. Retained candidate because immediate access and transparent prices remain unresolved. Sources: https://genemod.net/; https://genemod.net/pricing; https://genemod.net/solutions/academia; https://app.genemod.net/signup; https://genemod.net/privacy-policy",
+   "last_verified": "2026-12-18",
+   "notes": "[discovery 2026-08-18] Unique use case: Conversational agent acting over lab inventory and sample records (the inventory/ordering AI slot), or null if judged too close to generic ELN AI Adoption: Capterra and FitGap listings; own academic-labs pricing packages Weakest vetting: genemod.net pages repeatedly failed direct fetch (oversized pages); AI-agent and pricing claims come from genemod.net snippets via search. ~$199/month, 14-day trial, annual contract; no confirmed permanent free tier.\n[sweep 2026-09-11] Still cannot fetch genemod.net directly. Alive, but Capterra now shows contact-for-pricing with no trial/free version; fails gate 4 (transparent pricing) and gate 2 is unverified. Keep candidate.\n\n[sweep 2026-10-15] Product, pricing, company, and privacy pages now fetch successfully, resolving the old fetch uncertainty. Pricing is a tailored quote after a demo; the linked public signup URL returns 404. Retained candidate because immediate access and transparent prices remain unresolved. Sources: https://genemod.net/; https://genemod.net/pricing; https://genemod.net/solutions/academia; https://app.genemod.net/signup; https://genemod.net/privacy-policy\n\n[update 2026-12-18] Access paid -> freemium: the pricing page now lists a Free plan ('Free includes all modules at base caps for 10 users'; shorter history, no data export); Business and Enterprise by quote, reduced academic pricing. Gate: keep candidate, leaning promote; criterion 2 hinges on whether the 'Sign up free' form works, which could not be seen without a JavaScript browser. Sources: https://genemod.net/pricing",
    "slug": "genemod"
   },
   {
@@ -1769,14 +1769,14 @@
    "category": "lab-bench-protocols",
    "provider": "Springer Nature",
    "url": "https://www.protocols.io/advanced-ai",
-   "description": "Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods.",
+   "description": "Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes discussion threads — inside the standard platform for publishing versioned, citable methods.",
    "access": "freemium",
    "domain": "general",
    "status": "active",
    "tier": "core",
    "added": "2026-08",
    "last_verified": "2026-12-02",
-   "notes": "[discovery 2026-08-18] Unique use case: AI-assisted authoring and troubleshooting of citable, versioned wet-lab protocols in the community-standard protocol repository (23,000+ public protocols) Adoption: Springer Nature press release 2025-12-17; Nature Protocols partnership page; librarian licensing page confirms free accounts plus institutional plans Homepage blocks WebFetch (403); could not confirm which tier gets which AI features — press release notes some areas require subscription. AI launch was Dec 2025, so features are new.\n\n[sweep 2026-12-02] URL moved from the Springer Nature press release of 17 December 2025 to the product page, which loads in a browser (a plain fetch returns a JavaScript shell). The description's capabilities are confirmed there. Sources: https://www.protocols.io/advanced-ai",
+   "notes": "[discovery 2026-08-18] Unique use case: AI-assisted authoring and troubleshooting of citable, versioned wet-lab protocols in the community-standard protocol repository (23,000+ public protocols) Adoption: Springer Nature press release 2025-12-17; Nature Protocols partnership page; librarian licensing page confirms free accounts plus institutional plans Homepage blocks WebFetch (403); could not confirm which tier gets which AI features — press release notes some areas require subscription. AI launch was Dec 2025, so features are new.\n\n[sweep 2026-12-02] URL moved from the Springer Nature press release of 17 December 2025 to the product page, which loads in a browser (a plain fetch returns a JavaScript shell). The description's capabilities are confirmed there. Sources: https://www.protocols.io/advanced-ai\n\n[update 2026-12-18] Description: 'summarizes reviewer feedback' -> 'summarizes discussion threads'; the product page's Discussion Summarizer condenses 'threaded comments'. Sources: https://www.protocols.io/advanced-ai",
    "slug": "protocols-io-ai"
   },
   {
@@ -1820,7 +1820,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] v6.3.12 (2026-07-30) confirmed on GitHub. Licensing docs confirm auto-granted academic accounts; commercial licenses via Bright Giant. All report claims held.",
    "slug": "sirius"
   },
@@ -1835,7 +1835,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] LICENSE: BSD-3-Clause, copyright HHMI (README also says GPL v3 - inconsistent). Models/dataset CC-BY-NC. v4.2.1.1 released 2026-06-14.",
    "slug": "cellpose"
   },
@@ -1850,7 +1850,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] GPL v2+ with linking exception. v1.4.2 released 2026-05-28, exactly as report states. EMBL/Kreshuk-lab affiliation confirmed on /about page.",
    "slug": "ilastik"
   },
@@ -1865,7 +1865,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: Report's 'StarDist / Cellpose inside the viewer' claim not confirmed on fetched pages (homepage and README do not mention these extensions); rest matches, v0.7.0 confirmed. GPLv3. v0.7.0 released 2026-03-02 (GitHub API). Wellcome Trust and CZI funding named in README.",
    "slug": "qupath"
   },
@@ -1880,7 +1880,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] LGPL-3.0. v3.0.1 released 2026-07-28. mlabofai.org/deeplabcut landing live; unpublished SuperAnimal models non-commercial, matching report.",
    "slug": "deeplabcut"
   },
@@ -1895,7 +1895,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] GPLv3+. Latest stable 6.0.14 released 2026-04-07 (GitLab API; 6.0.15a0 pre-release 2026-04-30). eLife 2026 paper DOI 10.7554/eLife.107602 linked on site.",
    "slug": "idtracker-ai"
   },
@@ -1925,7 +1925,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Both homepage and about page fetched 2026-08-18; k-/km-anonymity, on-premise operation, demo-only caveat all confirmed.\n[sweep 2026-09-11] access unknown -> free: features page states fully open source and free of charge for any use; homepage + REST API confirmed; k-/km-anonymity now only on docs/tutorial PDFs, not homepage. A 'Subscriptions' page exists (not fetched) — likely hosted/support tier.\n\n[sweep 2026-10-15] Removed the unconditional claim that using the software makes any dataset non-personal under GDPR. The product’s technical privacy guarantees do not by themselves establish that legal conclusion. Sources: https://amnesia.openaire.eu/\n\n[sweep 2026-12-02] Subscriptions page fetched: Standard EUR 0; Advanced EUR 500/month for SMEs (faster support, more training). Software itself remains free; access kept free. Sources: https://amnesia.openaire.eu/subscriptions.html",
    "slug": "amnesia"
   },
@@ -1970,7 +1970,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: None on price/trial/languages. Minor additions: Pro also offers cloud API and browser workspace beyond on-device mode; OSS CLI supports only EN/NL, not all six languages. $130/yr student tier and $330/yr standard confirmed on textwash.eu; GitHub repo confirmed GPL-3.0, offline, points to textwash.eu as commercial successor.\n[sweep 2026-09-11] access unknown -> freemium: vendor site itself offers Textwash Free (GPL-3.0 CLI, EN/NL) alongside paid Pro tiers.",
    "slug": "textwash"
   },
@@ -1985,7 +1985,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Dropped unsupported '73%' statistic from description; page now cites '200,000+ businesses' and case-study figures instead. Everything else unchanged.\n\n[core review 2026-10-15] Keep core for whole-document translation, a distinct task from editing or drafting in one language. Masaryk University provides an employee DeepL document-translation service with formatting preservation. Institutional provision supports this workflow, not a claim that every employee has access or that output needs no checking. Sources: https://it.muni.cz/en/services/portal-pro-zamestnance/deepl-translator",
    "slug": "deepl"
   },
@@ -2009,14 +2009,14 @@
    "category": "writing-translation",
    "provider": "FormatMyPaper",
    "url": "https://formatmypaper.com/",
-   "description": "Satirical website imitating an AI journal-formatting service. Its formatting button links to an advocacy page about preprints; it does not provide a usable formatting tool. Retained as a historical caution about checking product claims.",
+   "description": "Former satirical website imitating an AI journal-formatting service; it offered no usable formatting tool. The domain now redirects to an unrelated third-party site. Kept as a historical caution about checking product claims.",
    "access": "free",
    "domain": "general",
    "status": "deprecated",
    "tier": "extended",
    "added": "2026-02",
    "last_verified": "2026-10-15",
-   "notes": "Core as sole representative of the journal-reformatting use case (Michaela, 2026-08-18): no other tool in the catalog covers submission-requirements formatting.\n[sweep 2026-09-11] Epitaph: FormatMyPaper is a satire site by Ubadah Sabbagh (Oct 2025), not a product — no formatting happens, testimonials are fabricated. Fails gate 4 (real organization) and gate 3 (does nothing). Was core as sole journal-reformatting representative; that use case now has no representative — Michaela to decide on a replacement (e.g. SciSpace/Typeset journal templates, Overleaf journal templates) or drop the task.\n\n[sweep 2026-10-15] The live formatting button still links to the preprint advocacy page. Retained deprecated status and shortened the existing 42-word description. Sources: https://formatmypaper.com/; https://formatmypaper.com/prestige/",
+   "notes": "Core as sole representative of the journal-reformatting use case (Michaela, 2026-08-18): no other tool in the catalog covers submission-requirements formatting.\n[sweep 2026-09-11] Epitaph: FormatMyPaper is a satire site by Ubadah Sabbagh (Oct 2025), not a product — no formatting happens, testimonials are fabricated. Fails gate 4 (real organization) and gate 3 (does nothing). Was core as sole journal-reformatting representative; that use case now has no representative — Michaela to decide on a replacement (e.g. SciSpace/Typeset journal templates, Overleaf journal templates) or drop the task.\n\n[sweep 2026-10-15] The live formatting button still links to the preprint advocacy page. Retained deprecated status and shortened the existing 42-word description. Sources: https://formatmypaper.com/; https://formatmypaper.com/prestige/\n\n[update 2026-12-18] The satire site is gone: formatmypaper.com now serves only a JavaScript redirect stub, and the scripted link check ended on an unrelated ad/tracking host. Not followed further. Deprecation stands. Sources: https://formatmypaper.com/",
    "slug": "formatmypaper"
   },
   {
@@ -2030,7 +2030,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] Removed the unverified plagiarism-corpus size and academic-training claim. Sources: https://www.grammarly.com/\n\n[core review 2026-10-15] Keep core for ongoing language correction across everyday research communication, rather than manuscript generation. Michigan maintains a group license but disables AI functionality; CU Denver offers real-time communication support. Counterevidence: Iowa State ended its contract on 19 July 2026 because other writing tools reduced its value. Moderate-confidence retention; Paperpal also overlaps in editing. Sources: https://software.umich.edu/titles/grammarly; https://www.ucdenver.edu/offices/office-of-information-technology/news-initiatives/office-of-information-technology-denver-news-grammarly-now-available-in-software-store; https://grammarly.engl.iastate.edu/",
    "slug": "grammarly"
   },
@@ -2045,7 +2045,7 @@
    "status": "active",
    "tier": "extended",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Citation-style count updated 1,700+ -> 10,000+; added source-grounding and export capabilities now on page. Still freemium, provider Jenni AI.\n\n[core review 2026-10-15] Move to extended with Michaela's approval: source-aware drafting and citations now overlap Paperpal, which additionally represents publisher-recommended preflight. The American University of Sharjah explicitly recommends Jenni for academic autocomplete and citations, so academic use is acknowledged. Preserve its inline drafting and LaTeX export as useful alternative features; reference imports do not imply live Zotero/Mendeley field synchronization after export. Sources: https://aihub.aus.edu/research-with-ai/; https://paperpal.com/tools/reference-manager; https://docs.jenni.ai/docs/export-and-import/exporting/\n\n[sweep 2026-12-02] Provider updated: Digital Science announced the acquisition of Jenni AI on 29 October 2026. Jenni continues as a standalone product under its own name with the same team, pricing and subscription plans, so status stays active. jenni.ai itself does not mention the acquisition. Sources: https://www.digital-science.com/press-releases/digital-science-acquires-jenni-ai/",
    "slug": "jenni"
   },
@@ -2075,7 +2075,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] The current page describes language models trained on millions of articles, not the old claim of 250M training papers. Removed that unsupported training-data claim. Sources: https://paperpal.com/\n\n[core review 2026-10-15] Keep core for source-supported manuscript preparation and submission preflight. Cambridge's Nationalities Papers explicitly recommends Paperpal Preflight; this supports that workflow, not adoption of every newer writing feature. Current library-grounded drafting and predictive writing overlap Jenni. This is not a head-to-head quality test; preflight checking does not fill the automatic journal-reformatting gap. Sources: https://www.cambridge.org/core/journals/nationalities-papers/information/author-instructions/submitting-your-materials; https://paperpal.com/tools/reference-manager; https://support.paperpal.com/support/solutions/articles/3000126445-what-all-can-paperpal-be-used-for-",
    "slug": "paperpal"
   },
@@ -2105,7 +2105,7 @@
    "status": "active",
    "tier": "extended",
    "added": "2026-02",
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-12-02] Description rewritten capability-first. Google Slides is not listed on the integrations page (it appears only as a comparison page); Slack, Dropbox and Google Drive are. The student offer is a free annual Pro subscription for a verified .edu address, 12 months, new student subscribers only. The sweep marked the entry partly verified, so last_verified is not updated. Sources: https://www.beautiful.ai/integrations",
    "slug": "beautiful-ai"
   },
@@ -2150,7 +2150,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Dropped '5M+ users' (press-only, not on product page); 500 weekly credits still on pricing page; added Napkin Slides.\n\n[sweep 2026-10-15] The official FAQ confirms weekly credits but not the old fixed quota/prices in the inspected content; removed those figures. Sources: https://www.napkin.ai/",
    "slug": "napkin"
   },
@@ -2165,7 +2165,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-09-11] Icon count updated 40,000+ -> 50,000+; '600 DPI' not found on features or pricing page, dropped (kept 'high-resolution'). Pricing page verified: free tier 3 figures, publication rights from $35/mo academic. Still freemium.\n\n[sweep 2026-10-15] Updated to include the current Leo offering and removed unsupported exact library counts and monthly publication price. Sources: https://www.biorender.com/",
    "slug": "biorender"
   },
@@ -2180,23 +2180,23 @@
    "status": "active",
    "tier": "extended",
    "added": "2026-02",
-   "last_verified": "2026-10-15",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-08-18] description flagged: Announcement page exists (openai.com blocks fetch; confirmed via search). Superseded: ChatGPT Images 2.0 / GPT Image 2 replaced 4o image gen as ChatGPT's image model on 2026-04-21. Entry should be updated.\n[sweep 2026-09-11] 4o image gen superseded twice: ChatGPT Images 2.0 (2026-04-21) then Images 2.5 (2026-09-08). Recommend renaming entry/slug to 'ChatGPT Images (gpt-image-2.5)', new URL, drop the 87%/62% convincingness figures (from the 2025 4o post, not on any current page). Resolves needs-review.\n\n[sweep 2026-12-02] Superseded again: OpenAI's post 'Introducing Images 2.6' (4 November 2026) follows the Images 2.5 post this entry pointed to. Name, URL and description moved to Images 2.6; removed 'accurate text rendering', 'Instant mode' and the explicit free-tier wording, which are on neither page. Free-tier availability was not confirmed from an OpenAI page today ('all subscription tiers' is the only wording), so access: freemium rests on earlier sweeps and last_verified is not updated. Maintainer call: point the entry at a stable page instead of each launch post. Sources: https://openai.com/index/introducing-images-2-6/",
    "slug": "4o-image-generation"
   },
   {
-   "name": "Nano Banana Pro (Gemini)",
+   "name": "Nano Banana 3 (Gemini)",
    "category": "scientific-image-generation",
    "provider": "Google DeepMind",
-   "url": "https://deepmind.google/models/gemini-image/pro/",
-   "description": "Generate and edit images with legible text in many languages at 1K, 2K or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics. SynthID watermarked; in the Gemini app it requires a paid Google AI plan.",
-   "access": "paid",
+   "url": "https://deepmind.google/models/nano-banana/nano-banana-3/",
+   "description": "Generate and edit images with legible, translatable text, object-level edits and layers, using Gemini's real-world knowledge for readable diagrams and labels. Native 1K/2K output with upscaling to 4K or 8K; SynthID watermarked; Gemini app limits depend on plan.",
+   "access": "freemium",
    "domain": "general",
    "status": "active",
    "tier": "extended",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
-   "notes": "[sweep 2026-09-11] Page alive, claims supported. access paid -> freemium: reachable via the free Gemini app with a limited daily quota (third-party guides; DeepMind page lists Gemini-app availability without pricing). Note Nano Banana 2 / 2 Lite now exist; Pro remains the current high-fidelity model page.\n\n[sweep 2026-12-02] Description: removed 'State-of-the-art' (marketing adjective) and 'real-time Google Search integration' (not on the DeepMind page). Gemini app page: free tier uses Nano Banana 2; Nano Banana Pro is reached via \"Redo with Pro\" on Google AI Plus/Pro/Ultra. Keep access: paid. Nano Banana 2.1 is now Google's top image model in the app. Sources: https://deepmind.google/models/gemini-image/pro/; https://gemini.google/overview/image-generation/?hl=en",
+   "last_verified": "2026-12-18",
+   "notes": "[sweep 2026-09-11] Page alive, claims supported. access paid -> freemium: reachable via the free Gemini app with a limited daily quota (third-party guides; DeepMind page lists Gemini-app availability without pricing). Note Nano Banana 2 / 2 Lite now exist; Pro remains the current high-fidelity model page.\n\n[sweep 2026-12-02] Description: removed 'State-of-the-art' (marketing adjective) and 'real-time Google Search integration' (not on the DeepMind page). Gemini app page: free tier uses Nano Banana 2; Nano Banana Pro is reached via \"Redo with Pro\" on Google AI Plus/Pro/Ultra. Keep access: paid. Nano Banana 2.1 is now Google's top image model in the app. Sources: https://deepmind.google/models/gemini-image/pro/; https://gemini.google/overview/image-generation/?hl=en\n\n[update 2026-12-18] Updated in place to the successor model (file slug unchanged): the Nano Banana Pro page now redirects to Nano Banana 3 (launched 8 December 2026), and none of the Google pages opened mention Pro. Access paid -> freemium: 'All Gemini users 18 and older have access to Nano Banana 3', with limits by plan. Google's pages differ on output sizes; the description follows the launch post. Sources: https://deepmind.google/models/nano-banana/nano-banana-3/; https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/; https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/",
    "slug": "nano-banana-pro-gemini"
   },
   {
@@ -2210,8 +2210,8 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-12",
-   "last_verified": null,
-   "notes": "[captured 2026-12-02] Suggested in issue #8. Site read on 2026-12-02: editable vector graphical abstracts in 7 layouts (\"No AI-generated images\"), a PRISMA flow diagram generator, free use with a watermark, Researcher plan $12 per month. The domain was registered on 26 November 2026, so there is no track record yet. To be vetted at the next sweep.",
+   "last_verified": "2026-12-18",
+   "notes": "[captured 2026-12-02] Suggested in issue #8. Site read on 2026-12-02: editable vector graphical abstracts in 7 layouts (\"No AI-generated images\"), a PRISMA flow diagram generator, free use with a watermark, Researcher plan $12 per month. The domain was registered on 26 November 2026, so there is no track record yet. To be vetted at the next sweep.\n\n[update 2026-12-18] Vetted against the gate: keep candidate (criterion 4). Description confirmed (7 layouts; SVG, PDF, PNG and PowerPoint export; PRISMA generator); pricing is public ($12 Researcher, $29 Lab) and a privacy policy exists. The operator, 'Zebra Nine Studio Inc., Canada', names no person or address and no outside record of it was found; the privacy policy sends abstracts to an unnamed AI text provider; the terms name no governing law. The site is weeks old. Sources: https://sciloom.si/about; https://sciloom.si/privacy-policy; https://sciloom.si/terms-of-service; https://sciloom.si/pricing",
    "slug": "sciloom"
   },
   {
@@ -2219,14 +2219,14 @@
    "category": "latex-academic-language",
    "provider": "OpenAI",
    "url": "https://prism.openai.com/",
-   "description": "Write and collaborate on scientific documents in a browser-based LaTeX workspace with integrated AI. Supports document-level editing, equations, references, and shared projects; available free with a personal ChatGPT account.",
+   "description": "Browser-based LaTeX workspace with integrated AI for writing and collaborating on scientific documents. Taken offline by OpenAI in December 2026; users can request a copy of their projects and continue in Codex.",
    "access": "free",
    "domain": "general",
-   "status": "active",
-   "tier": "core",
+   "status": "deprecated",
+   "tier": "extended",
    "added": "2026-08",
    "last_verified": "2026-12-02",
-   "notes": "[discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor free with any ChatGPT account — the whole-document AI context (not per-sentence) plus built-in arXiv literature agent Adoption: HKUST Library news page recommending it to academic writers (fetched); Engadget and The Decoder launch coverage seen in search; app live at prism.openai.com (fetched, sign-in shell) Built on acquired Crixet platform. Cloud-only; HKUST cautions on uploading unpublished/sensitive work and possible future paywalling of advanced features. openai.com/prism blocks bot fetching (403).\n\n[sweep 2026-10-15] Official launch page and live application confirm the workspace. Removed the fixed underlying-model claim. Sources: https://prism.openai.com/; https://openai.com/index/introducing-prism/\n\n[sweep 2026-12-02] OpenAI's launch page states Prism will shut down on January 1, 2027 and asks users to export their Prism projects before then; the app carries the same notice. Status and tier kept (active, core) by the maintainer's decision; retire the entry on that date. Description unchanged. Sources: https://openai.com/index/introducing-prism/",
+   "notes": "[discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor free with any ChatGPT account — the whole-document AI context (not per-sentence) plus built-in arXiv literature agent Adoption: HKUST Library news page recommending it to academic writers (fetched); Engadget and The Decoder launch coverage seen in search; app live at prism.openai.com (fetched, sign-in shell) Built on acquired Crixet platform. Cloud-only; HKUST cautions on uploading unpublished/sensitive work and possible future paywalling of advanced features. openai.com/prism blocks bot fetching (403).\n\n[sweep 2026-10-15] Official launch page and live application confirm the workspace. Removed the fixed underlying-model claim. Sources: https://prism.openai.com/; https://openai.com/index/introducing-prism/\n\n[sweep 2026-12-02] OpenAI's launch page states Prism will shut down on January 1, 2027 and asks users to export their Prism projects before then; the app carries the same notice. Status and tier kept (active, core) by the maintainer's decision; retire the entry on that date. Description unchanged. Sources: https://openai.com/index/introducing-prism/\n\n[update 2026-12-18] prism.openai.com now redirects to OpenAI's 'Prism to Codex migration guide', which says 'Prism is offline. Request your projects by January 1, 2027.' OpenAI deletes Prism data by 1 February 2027 and names Codex as the place to continue. Entry retired on 18 December 2026 (deprecated, moved to extended) because the app is already offline, ahead of the announced 1 January 2027 shutdown. Sources: https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide; https://openai.com/index/introducing-prism/",
    "slug": "openai-prism"
   },
   {
@@ -2240,7 +2240,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: LaTeX error diagnosis and repair inside the editor 20M+ researchers already write in — no copy-pasting code into a chatbot Adoption: Official overleaf.com/about/ai-features page (fetched); docs.overleaf.com AI-features pages; Overleaf blog 'Overleaf AI now a part of Overleaf plans' (July 2026); Overleaf itself appears across university libguides (e.g. Bristol) Since July 2026 included in all plans with daily caps (quota resets ~72h); paid plans raise allowances. Error assist uses OpenAI as third party.\n\n[sweep 2026-12-02] Name changed from 'Overleaf AI Assist': the features page uses 'Overleaf AI' throughout and never 'AI Assist' ('AI Assistant' is now one sub-feature on paid plans). File slug unchanged. Sources: https://www.overleaf.com/about/ai-features",
    "slug": "overleaf-ai-assist"
   },
@@ -2285,7 +2285,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Sentence-level feedback calibrated to published-paper conventions rather than general English; corrections applied directly within LaTeX source code Adoption: Multiple university libguides fetched via search: Montclair State, CSIR (South Africa), Nazarbayev University; integrated natively into Overleaf Premium ~$150/yr (June 2026 listing). Writefull Cite (flags sentences needing a citation) is institution-license only. States texts are not stored or used for training.",
    "slug": "writefull"
   },
@@ -2330,7 +2330,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] Current page presents PubShield as a distinct institutional hub with broader checks, rather than only a paired image/plagiarism product. Sources: https://www.proofig.com/pubshield/",
    "slug": "proofig-pubshield"
   },
@@ -2339,14 +2339,14 @@
    "category": "ai-manuscript-review-disclosure",
    "provider": "Prophy",
    "url": "https://www.prophy.ai/",
-   "description": "Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; Referee Finder is demo-led with no listed price, though personal accounts can be registered (scope not tested).",
+   "description": "Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; access is by demo request, with no listed price.",
    "access": "unknown",
    "domain": "general",
    "status": "needs-review",
    "tier": "core",
    "added": "2026-05",
-   "last_verified": "2026-12-02",
-   "notes": "[sweep 2026-08-18] prophy.science 301s to prophy.ai, which bot-blocks fetchers (403). blog.prophy.ai and search confirm Referee Finder for publishers/funders, ~96M profiles, Editorial Manager integration. Pricing/access not visible anywhere fetched.\n[sweep 2026-09-11] Alive, URL/provider correct, numbers now 101M+ profiles / 196M+ papers. Open question for Michaela: site offers only 'Request a demo' (B2B for publishers/funders), so gate 2 (usable this week) looks failed for a student — decide whether it stays active/core as the editor-side exemplar with access left 'unknown', or moves to candidate. Not resolvable by fetching.\n\n[sweep 2026-10-15] The live page is confirmed, but still offers Request a demo. Retained the existing needs-review status and core tier for Michaela’s editorial-side inclusion decision. Removed changing corpus counts; successful page verification is recorded despite the unresolved admission decision. Sources: https://www.prophy.ai/\n\n[sweep 2026-12-02] Description: the site has an open registration form for a personal Prophy account next to the demo-led Referee Finder; what a personal account can do was not tested (no account created). Kept needs-review: gate 2 stays unresolved until someone registers and confirms that Referee Finder is usable from a personal account. Sources: https://www.prophy.ai/accounts/register/",
+   "last_verified": "2026-12-18",
+   "notes": "[sweep 2026-08-18] prophy.science 301s to prophy.ai, which bot-blocks fetchers (403). blog.prophy.ai and search confirm Referee Finder for publishers/funders, ~96M profiles, Editorial Manager integration. Pricing/access not visible anywhere fetched.\n[sweep 2026-09-11] Alive, URL/provider correct, numbers now 101M+ profiles / 196M+ papers. Open question for Michaela: site offers only 'Request a demo' (B2B for publishers/funders), so gate 2 (usable this week) looks failed for a student — decide whether it stays active/core as the editor-side exemplar with access left 'unknown', or moves to candidate. Not resolvable by fetching.\n\n[sweep 2026-10-15] The live page is confirmed, but still offers Request a demo. Retained the existing needs-review status and core tier for Michaela’s editorial-side inclusion decision. Removed changing corpus counts; successful page verification is recorded despite the unresolved admission decision. Sources: https://www.prophy.ai/\n\n[sweep 2026-12-02] Description: the site has an open registration form for a personal Prophy account next to the demo-led Referee Finder; what a personal account can do was not tested (no account created). Kept needs-review: gate 2 stays unresolved until someone registers and confirms that Referee Finder is usable from a personal account. Sources: https://www.prophy.ai/accounts/register/\n\n[update 2026-12-18] Description: the personal-account clause is dropped because the registration page cited on 2 Dec (/accounts/register/) now returns 404 and the login page has no sign-up link; Referee Finder remains 'Request a demo' only. Gate: the check recommends candidate (criterion 2); Prophy holds a core slot, so status and slot are the maintainer's call. Sources: https://www.prophy.ai/accounts/register/; https://www.prophy.ai/referee-finder/",
    "slug": "prophy"
   },
   {
@@ -2435,7 +2435,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Automated rigor-and-reporting audit of your own methods section before submission — no other tool scores RRID identifiability and NIH rigor criteria Adoption: Integrated into FASEB journal submission workflow (Newswise/FASEB announcements); basis of the published Rigor and Transparency Index (iScience 2020, PMC7644557) Anita Bandrowski (RRID initiative) is CEO — credible lineage. Score reflects reporting completeness, not actual experimental quality.\n\n[sweep 2026-10-15] Restored the specific reporting checks that distinguish SciScore from general manuscript reviewers. The author route sells report credits; the old ten-free-reports claim was removed. Its score concerns reporting completeness, not proof of experimental quality. Sources: https://sciscore.com/; https://sciscore.asedasciences.com/; https://sciscore.asedasciences.com/pricing",
    "slug": "sciscore"
   },
@@ -2450,7 +2450,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-02",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[sweep 2026-10-15] The submission interface is live. Removed correlation figures not established on the fetched product page. Sources: https://paperreview.ai/",
    "slug": "stanford-agentic-reviewer"
   },
@@ -2465,7 +2465,7 @@
    "status": "candidate",
    "tier": "extended",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Semantic citation verification — whether the cited paper supports the claim, not merely whether the reference exists (scite shows citation context but does not classify your own manuscript's claims) Adoption: University-built (Sydney Informatics Hub, NCI/NVIDIA-supported CodeFest); model weights and training data published for download Early access — web app via registration/email only. Classification accuracy not independently benchmarked. CC BY-NC 4.0.\n[sweep 2026-09-11] Alive, unchanged. Still early-access via registration/email only, so fails gate 2 (usable this week). Keep candidate; page brands it 'AI Reference Checker'.\n\n[sweep 2026-10-15] The official page brands the tool AI Reference Checker. Early-adopter access still requires contact/registration; downloadable research assets are available, but general hosted access is not verified. Retained candidate. Sources: https://sydney-informatics-hub.github.io/RefCheckAI/",
    "slug": "refcheckai"
   },
@@ -2480,7 +2480,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: retraction-risk screening of references plus proactive retraction-cascade alerts Adoption: Oncotarget lists Argos on its scientific-integrity process page; Duke Medical Center Library blog covers it among retraction-identification tools Free account 'for the entire scientific community'; institutional tier priced on request. Public benefit corporation. 2025 statistics on site.\n\n[sweep 2026-10-15] Removed the unverified corpus size and broad daily-risk-score claim. Sources: https://www.scitility.com/",
    "slug": "argos"
   },
@@ -2510,7 +2510,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: AI-text detection with the only independently evaluated sub-0.5% false-positive rate — usable for editorial screening where accusation stakes are high Adoption: arXiv technical report 2402.14873; a 2025 University of Chicago evaluation (seen via search + vendor third-party-evals page) found it the only detector meeting an FPR<=0.005 policy cap All AI-text detection is probabilistic — never sole evidence against an author. Headline accuracy figures are vendor-reported; one independent academic eval, which I saw summarized, not in full.\n[sweep 2026-09-11] Provider corrected to 'Pangram Labs' as named on site; all description numbers still supported.\n\n[sweep 2026-12-02] Description: 'per-sentence' corrected to 'per-segment'; the page's granularity is 'AI Segment Analysis'. Sources: https://www.pangram.com/",
    "slug": "pangram"
   },
@@ -2525,7 +2525,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: The only public tool for checking whether a specific published paper is flagged for tortured phrases, mass-produced text, or reliance on retracted work — post-publication integrity screening for readers, not publishers Adoption: Peer-reviewed description (arXiv 2210.04895); coverage in The Conversation, Science, TechXplore; coverage credits it with contributing to 1000+ retractions Landing URL redirects to an Oracle APEX app (dbrech.irit.fr/pls/apex/f?p=9999) — data verified fresh, last update 2026-08-13. Academic side project, not a company.\n[sweep 2026-09-11] Landing redirect chain still works; APEX app alive, data last updated 2026-08-13. '130M+ papers' figure not shown on the page — dropped per anti-fabrication rule; added Seek & Blastn detector.",
    "slug": "problematic-paper-screener"
   },
@@ -2537,11 +2537,11 @@
    "description": "Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom.",
    "access": "free",
    "domain": "general",
-   "status": "active",
+   "status": "needs-review",
    "tier": "core",
    "added": "2026-08",
    "last_verified": "2026-12-02",
-   "notes": "[discovery 2026-08-18] Unique use case: recomputation-based consistency check of reported statistics — a spellchecker for stats Adoption: Used in the review workflow of Psychological Science and Journal of Experimental Social Psychology; R package on CRAN; own Wikipedia entry Rule-based automation, not an LLM — flag if catalog is strictly 'AI'. Requires APA-formatted stats; misses tables. v1.5.0 (2024). Files not stored.",
+   "notes": "[discovery 2026-08-18] Unique use case: recomputation-based consistency check of reported statistics — a spellchecker for stats Adoption: Used in the review workflow of Psychological Science and Journal of Experimental Social Psychology; R package on CRAN; own Wikipedia entry Rule-based automation, not an LLM — flag if catalog is strictly 'AI'. Requires APA-formatted stats; misses tables. v1.5.0 (2024). Files not stored.\n\n[update 2026-12-18] Status active -> needs-review: https://statcheck.io/ returns HTTP 404 ('404 page not found') on every path today (it was OK on 2 Dec). The tool itself is alive: the authors' own instance https://michelenuijten.shinyapps.io/statcheck-web/ works and confirms the description, and CRAN has v1.6.1 (2026-10-26). Every official source (CRAN, GitHub README, mbnuijten.com) still names statcheck.io, so the url is unchanged; re-check next sweep. Sources: https://statcheck.io/; https://michelenuijten.shinyapps.io/statcheck-web/; https://cran.r-project.org/package=statcheck",
    "slug": "statcheck"
   },
   {
@@ -2555,7 +2555,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: manuscript-driven open-access journal selection (no journal-selection tool in catalog) Adoption: SLUB Dresden library service page; DOAJ blog feature dated 2026-07-08 confirming monthly data updates; institutions can host custom instances Open source, German library-run, privacy-friendly — strong EU/GDPR fit. Landing page is a JS app; capability details verified via DOAJ/TIB pages.",
    "slug": "b-son"
   },
@@ -2563,15 +2563,15 @@
    "name": "ChatSlide",
    "category": "conference-prep",
    "provider": "ChatSlide AI",
-   "url": "https://www.chatslide.ai/guides/research-poster-presentation-ai-guide",
-   "description": "Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx.",
+   "url": "https://chatslide.ai/research",
+   "description": "Builds slides and poster content from a manuscript or abstract, with built-in PubMed, Semantic Scholar and ClinicalTrials.gov citation search; exports editable PowerPoint or PDF. Print-size poster export is not yet offered.",
    "access": "freemium",
    "domain": "general",
-   "status": "needs-review",
+   "status": "active",
    "tier": "extended",
    "added": "2026-08",
-   "last_verified": "2026-10-15",
-   "notes": "[discovery 2026-08-18] Unique use case: No-code hosted paper-to-poster with print-size and editable-pptx export (the accessible counterpart to Paper2Poster) Adoption: Self-reported use at 750+ universities — unverified externally Free tier is 100 signup credits; paid from $99/yr. States GDPR compliance and has a privacy policy. Small SF startup; adoption claims are its own.\n\n[sweep 2026-12-02] Status active -> needs-review. The listed guide still describes A0 / 36 x 48 in poster output, but ChatSlide's own research page says print-ready A0 and A1 poster export and poster layouts are 'on the roadmap'. The entry's claim cannot be confirmed without generating a poster; maintainer to test. Description unchanged; last_verified not updated. The EDU40 discount on the same page is '.edu only'. Sources: https://chatslide.ai/research",
+   "last_verified": "2026-12-18",
+   "notes": "[discovery 2026-08-18] Unique use case: No-code hosted paper-to-poster with print-size and editable-pptx export (the accessible counterpart to Paper2Poster) Adoption: Self-reported use at 750+ universities — unverified externally Free tier is 100 signup credits; paid from $99/yr. States GDPR compliance and has a privacy policy. Small SF startup; adoption claims are its own.\n\n[sweep 2026-12-02] Status active -> needs-review. The listed guide still describes A0 / 36 x 48 in poster output, but ChatSlide's own research page says print-ready A0 and A1 poster export and poster layouts are 'on the roadmap'. The entry's claim cannot be confirmed without generating a poster; maintainer to test. Description unchanged; last_verified not updated. The EDU40 discount on the same page is '.edu only'. Sources: https://chatslide.ai/research\n\n[update 2026-12-18] Status needs-review -> active, url and description changed: the print-size poster claim is dropped because ChatSlide's own research page says it 'does not yet emit print-ready A0, A1, or conference-specific poster sizes'; the url moves from the poster guide (which still claims A0 output) to that research page. Free start and published paid plans confirmed; privacy policy present. Sources: https://chatslide.ai/research; https://www.chatslide.ai/pricing",
    "slug": "chatslide"
   },
   {
@@ -2585,7 +2585,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Fully automated paper-PDF-to-editable-pptx poster generation, open source and locally runnable Adoption: Accepted to NeurIPS 2025 Datasets & Benchmarks track; 3.9k GitHub stars; independent blog coverage (BrightCoding, Dec 2025) MIT license; needs an OpenAI API key or local vLLM models plus LibreOffice/poppler — technical setup, not point-and-click.\n\n[sweep 2026-12-02] 4.1k GitHub stars (2026-12-02). Sources: https://github.com/Paper2Poster/Paper2Poster",
    "slug": "paper2poster"
   },
@@ -2600,7 +2600,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Automatic pre-recorded conference-talk video generation from a paper — relevant for virtual conferences requiring submitted videos Adoption: NeurIPS 2025 SEA workshop acceptance; 2.4k GitHub stars MIT license but demanding: LaTeX sources as input, Gemini/OpenAI keys, ~48GB-VRAM GPU for talking head (lighter slides-only mode exists). Research-grade, not turnkey.\n[sweep 2026-09-11] vetted: alive (last commit 2026-03-05) but fails gate 2 (usable this week): needs LaTeX sources, two paid API keys and a 48GB GPU with no hosted demo; research artifact rather than a tool students can run. Keep candidate; revisit if a hosted service appears.\n\n[sweep 2026-10-15] Editorial re-vetting corrects the earlier hosted-only admission assumption. The public NUS/Show Lab repository and MIT license provide an installable research-software route, with API or local models and a mode omitting the talking head; documentation recommends a 48GB GPU. This meets the same specialist-software access standard used for Paper2Poster. The distinct task is a full prerecorded conference talk, rather than a poster or rehearsal feedback. It is the sole representative of that task and becomes core under the catalog rule; Conference Prep rises from two to three core tools, with no displacement. No end-to-end generation was run. Model-service costs and data handling depend on the chosen backend. Sources: https://github.com/showlab/Paper2Video; https://raw.githubusercontent.com/showlab/Paper2Video/main/LICENSE; https://github.com/Paper2Poster/Paper2Poster",
    "slug": "paper2video"
   },
@@ -2645,7 +2645,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Quantified delivery feedback across repeated rehearsals of the same conference talk, plus simulated Q&A Adoption: Recommended on University of Hawai'i–West O'ahu official Distance Learning student-resources page (fetched); UW career-center resource page seen in search results Free tier is only 5 lifetime sessions; Pro $8/mo billed annually. Paid Advanced tier needed to exclude data from AI training.\n\n[sweep 2026-12-02] Description corrected: 'webcam', 'uploaded video' and 'eye contact' are not on the page today; the wording now follows the public-speaking use-case page and the Starter plan limit. Flag (maintainer to review): Yoodli's homepage now centres on enterprise sales role-plays ('AI Roleplays for Sales Training, Onboarding and L&D'); the individual public-speaking page and the free Starter plan are still live. No status or tier change. Sources: https://yoodli.ai/use-cases/public-speaking",
    "slug": "yoodli"
   },
@@ -2660,14 +2660,14 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Accessibility-adapted consumption of research papers (dyslexia, ADHD, visual impairment) Adoption: Site claims 40,000+ users from institutions; Berkeley SkyDeck-backed; iOS/Android app-store listings 7-day free trial then $20/mo or ~$109/yr. Listed awards/updates cluster in 2023; 2026 activity not directly confirmed.",
    "slug": "audemic-scholar"
   },
   {
    "name": "Cassyni",
    "category": "communication-accessibility",
-   "provider": "Cassyni (founders of Mendeley, Publons, Kopernio)",
+   "provider": "Cassyni Limited",
    "url": "https://cassyni.com/",
    "description": "Runs and records research seminars, then AI-enhances them: transcripts, slide extraction, semantic chapters, resolved references to cited papers, and a DOI per talk — turning seminars into citable, searchable scholarly objects researchers can browse.",
    "access": "freemium",
@@ -2676,7 +2676,7 @@
    "tier": "core",
    "added": "2026-08",
    "last_verified": "2026-10-15",
-   "notes": "[discovery 2026-08-18] Unique use case: publishing and discovering research talks as DOI-citable parts of the scholarly record Adoption: Imperial College London Graduate School runs a Cassyni seminar program for PhD students; partnerships with Frontiers, Springer Nature, Elsevier, Royal Society (2023-2025 press) Attending/browsing seminars free; hosting a series is institutional/publisher-paid. Landing page is minimal; capabilities verified via press and Imperial pages.",
+   "notes": "[discovery 2026-08-18] Unique use case: publishing and discovering research talks as DOI-citable parts of the scholarly record Adoption: Imperial College London Graduate School runs a Cassyni seminar program for PhD students; partnerships with Frontiers, Springer Nature, Elsevier, Royal Society (2023-2025 press) Attending/browsing seminars free; hosting a series is institutional/publisher-paid. Landing page is minimal; capabilities verified via press and Imperial pages.\n\n[update 2026-12-18] Provider: the site footer names Cassyni Limited and the About page names founders of Publons and Kopernio; Mendeley is not mentioned. The founder list is left out of the provider field. The site is JavaScript-only; text was read from its own scripts on cassyni.com. 'Semantic chapters' was not found as page text (not contradicted). New pilot: authors turn a paper into a citable video seminar. Sources: https://cassyni.com/",
    "slug": "cassyni"
   },
   {
@@ -2720,7 +2720,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Full-text listening to academic PDFs with citation/footnote skipping and section-level navigation Adoption: Site claims 50,000+ users; iOS/Android app-store presence; frequently compared in academic TTS roundups; no libguide sighting $12.99/mo or $39/yr promo; no free tier on pricing page (third-party listing mentions 1-week trial). GDPR posture unverified.\n\n[sweep 2026-12-02] Speed corrected from 'up to 4x' to 'up to 3x': the page heading says 'Listen at 3x speed' (the speed menu shown tops out at 2.5x) and 4x appears nowhere. The yearly price is now $59. Sources: https://www.listening.com/",
    "slug": "listening"
   },
@@ -2750,7 +2750,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Producing a publishable, edited outreach podcast episode from a paper (vs. NotebookLM's non-editable private overviews) General podcast studio with a dedicated research-paper workflow; free 150 credits, Creator $25/mo. Academic adoption unverified.\n\n[sweep 2026-12-02] Description corrected: 'WAV' export, voice cloning and word-by-word editing are not on the tool page; added the page's comment-and-approve step and the 150 free credits from the pricing page. Sources: https://www.wondercraft.ai/tools/research-paper-to-podcast-generator",
    "slug": "wondercraft"
   },
@@ -2825,7 +2825,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[discovery 2026-08-18] Unique use case: Free, open-source semantic prior-art search an academic can run before submitting an invention disclosure; API is explicitly pitched at university tech transfer offices Adoption: Unified Patents support article describes it; site has a 'For University Tech Transfer Offices' page; active GitHub org (pqaidevteam); 2025-2026 dated content Coverage is USPTO/EPO + DOAJ, not all jurisdictions; results are a first-pass screen, not a professional novelty search.\n[sweep 2026-09-11] Site now lists API access as paid (tiered); web search still free. Description adjusted; MIT license not re-checked this sweep.\n\n[sweep 2026-12-02] access free -> freemium: the pricing page lists a Free plan (up to 20 results per query, no API), PQAI+ and paid API tiers. Provider wording follows the site's 'An initiative by' block (AT&T, GLIPA, InspireIP, GreyB); glipa.org is titled 'Global IP Alliance' (the entry said 'Georgia IP Alliance'), and 'nonprofit' was not seen on the pages opened. Description shortened to stay within 40 words ('deep-learning' dropped). Sources: https://projectpq.ai/; https://projectpq.ai/pricing/",
    "slug": "pqai"
   },
@@ -2855,7 +2855,7 @@
    "status": "active",
    "tier": "core",
    "added": "2026-08",
-   "last_verified": "2026-12-02",
+   "last_verified": "2026-12-18",
    "notes": "[grok-gap-hunt 2026-08-18, independently verified] Free + Overton confirmed on fetched sagepub.com press release (2023-12-07) and Feb 2026 blog; product homepage is JS-thin and names only Sage. 26,000+ users claimed.\n\n[sweep 2026-10-15] Rendered the JavaScript page and confirmed free access, impact exports, and opportunity matching. Removed the unsupported monthly matching quota. Sources: https://policyprofiles.sagepub.com/",
    "slug": "sage-policy-profiles"
   }

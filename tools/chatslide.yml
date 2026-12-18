@@ -1,16 +1,16 @@
 name: ChatSlide
 category: conference-prep
 provider: ChatSlide AI
-url: https://www.chatslide.ai/guides/research-poster-presentation-ai-guide
-description: Upload a paper or paste an abstract; generates a single-page academic
-  poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and
-  PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx.
+url: https://chatslide.ai/research
+description: Builds slides and poster content from a manuscript or abstract, with
+  built-in PubMed, Semantic Scholar and ClinicalTrials.gov citation search; exports
+  editable PowerPoint or PDF. Print-size poster export is not yet offered.
 access: freemium
 domain: general
-status: needs-review
+status: active
 tier: extended
 added: 2026-08
-last_verified: '2026-10-15'
+last_verified: '2026-12-18'
 notes: '[discovery 2026-08-18] Unique use case: No-code hosted paper-to-poster with
   print-size and editable-pptx export (the accessible counterpart to Paper2Poster)
   Adoption: Self-reported use at 750+ universities — unverified externally Free tier
@@ -23,4 +23,12 @@ notes: '[discovery 2026-08-18] Unique use case: No-code hosted paper-to-poster w
   A0 and A1 poster export and poster layouts are ''on the roadmap''. The entry''s
   claim cannot be confirmed without generating a poster; maintainer to test. Description
   unchanged; last_verified not updated. The EDU40 discount on the same page is ''.edu
-  only''. Sources: https://chatslide.ai/research'
+  only''. Sources: https://chatslide.ai/research
+
+
+  [update 2026-12-18] Status needs-review -> active, url and description changed:
+  the print-size poster claim is dropped because ChatSlide''s own research page says
+  it ''does not yet emit print-ready A0, A1, or conference-specific poster sizes'';
+  the url moves from the poster guide (which still claims A0 output) to that research
+  page. Free start and published paid plans confirmed; privacy policy present. Sources:
+  https://chatslide.ai/research; https://www.chatslide.ai/pricing'

@@ -5,11 +5,12 @@ for my courses and workshops on AI in science, which makes it opinionated on
 purpose: for each research task you get a handful of tools people really use,
 not everything that exists.
 
-Right now: 160 tools across 35 task areas. Latest successful public-source check: 2 December 2026.
+Right now: 159 tools across 35 task areas. Latest successful public-source check: 18 December 2026.
 Individual verification dates vary; flagged entries still need review.
 
-This space moves fast. Tools rename, merge and die constantly, so if something
-you need is missing, check back in a week or open an issue. For real depth in
+This space moves fast. Tools rename, merge and die constantly, so if an entry is
+wrong or out of date, or a research task is missing from the map, open an issue.
+For real depth in
 three areas (biological foundation models, autonomous science agents,
 privacy-first coding and data tools) I keep separate indexes at
 [michalie.github.io](https://michalie.github.io/).
@@ -33,7 +34,7 @@ Tasks grouped by research stage:
 - **Discover & Learn** · [AI-Powered Search Engines](#ai-powered-search-engines) (1) · [Deep Research Agents](#deep-research-agents) (5) · [Literature Discovery & Analysis](#literature-discovery--analysis) (8) · [Publisher & Database AI Assistants](#publisher--database-ai-assistants) (4) · [Citation Networks & Reference Management](#citation-networks--reference-management) (3) · [Grounded Knowledge & Specialized Databases](#grounded-knowledge--specialized-databases) (1) · [Systematic Review & Evidence Synthesis](#systematic-review--evidence-synthesis) (10) · [Staying Current](#staying-current) (5)
 - **Plan & Design** · [Ideation & Grant Funding](#ideation--grant-funding) (5) · [Survey & Experiment Design](#survey--experiment-design) (4) · [Data Management & FAIR](#data-management--fair) (4)
 - **Collect & Analyze** · [Data Analysis](#data-analysis) (4) · [Autonomous Research Agents](#autonomous-research-agents) (6) · [Code Assistants](#code-assistants) (5) · [Transcription & Qualitative Analysis](#transcription--qualitative-analysis) (8) · [OCR & Document Digitization](#ocr--document-digitization) (6) · [Lab Bench & Protocols](#lab-bench--protocols) (4) · [Instrument Data Interpretation](#instrument-data-interpretation) (2) · [Bioimage Analysis](#bioimage-analysis) (3) · [Behavioral Video Analysis](#behavioral-video-analysis) (3) · [De-identification & Data Sharing](#de-identification--data-sharing) (4)
-- **Write & Illustrate** · [Writing & Translation](#writing--translation) (6) · [Visual & Presentation Creation](#visual--presentation-creation) (4) · [Scientific Image Generation](#scientific-image-generation) (3) · [LaTeX & Academic Language](#latex--academic-language) (5)
+- **Write & Illustrate** · [Writing & Translation](#writing--translation) (6) · [Visual & Presentation Creation](#visual--presentation-creation) (4) · [Scientific Image Generation](#scientific-image-generation) (3) · [LaTeX & Academic Language](#latex--academic-language) (4)
 - **Review & Publish** · [AI Manuscript Review & Disclosure](#ai-manuscript-review--disclosure) (10) · [Integrity Screening & Forensics](#integrity-screening--forensics) (5) · [Journal Selection & Publishing](#journal-selection--publishing) (1)
 - **Share & Impact** · [Conference Prep — Posters & Talk Practice](#conference-prep--posters--talk-practice) (6) · [Research Communication & Accessibility](#research-communication--accessibility) (6) · [Patents & Tech Transfer](#patents--tech-transfer) (6) · [Impact & Policy Tracking](#impact--policy-tracking) (1)
 
@@ -262,7 +263,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [ARGOS (OpenAIRE)](https://argos.openaire.eu/portal/) | OpenAIRE | Freemium | Creates data and software management plans from funder and institutional templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo. OpenAIRE service integrated with EOSC; free for individual researchers. |
+| [ARGOS (OpenAIRE)](https://portal.argos.openaire.eu/) | OpenAIRE | Freemium | Creates data and software management plans from funder and institutional templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo. OpenAIRE service integrated with EOSC; free for individual researchers. |
 | [Data Stewardship Wizard](https://ds-wizard.org/) | ELIXIR CZ / Czech Technical University in Prague | Free | Builds collaborative, machine-actionable data management plans via guided knowledge-model questionnaires, with FAIR guidance, versioning, and funder-compliant exports including Horizon Europe. Open-source ELIXIR Recommended Interoperability Resource. |
 | [F-UJI](https://www.f-uji.net/) | PANGAEA (Devaraju & Huber), developed under FAIRsFAIR (H2020 grant 831558) | Free | Scores a published dataset's FAIRness from its identifier, programmatically evaluating the actual harvested metadata against the FAIRsFAIR data object assessment metrics, via web interface and web service. |
 
@@ -270,7 +271,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) | Institut Français de Bioinformatique (IFB) / ELIXIR France | Free | Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality. |
+| [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) \* | Institut Français de Bioinformatique (IFB) / ELIXIR France | Free | Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality. |
 
 </details>
 
@@ -387,7 +388,7 @@ Tasks grouped by research stage:
 |---|---|---|---|
 | [BenchSci / EMET](https://www.benchsci.com/) | BenchSci (Toronto) | Free | Find evidence about antibodies, reagents, and experimental models in BenchSci’s EMET workspace to inform laboratory resource selection. Limited access is free for academic, nonprofit, and government researchers. |
 | [OpentronsAI](https://opentrons.com/ai) | Opentrons | Free | Generates executable, inspectable Python protocols for Opentrons liquid-handling robots from a natural-language description of the experiment, with in-chat simulation, verification, and deck-map visualization. Sign-up works even without owning a robot. |
-| [protocols.io AI](https://www.protocols.io/advanced-ai) | Springer Nature | Freemium | Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods. |
+| [protocols.io AI](https://www.protocols.io/advanced-ai) | Springer Nature | Freemium | Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes discussion threads — inside the standard platform for publishing versioned, citable methods. |
 
 <details><summary>More tools for this task (1)</summary>
 
@@ -509,7 +510,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [ChatGPT Images (Images 2.6)](https://openai.com/index/introducing-images-2-6/) | OpenAI | Freemium | ChatGPT's image generation (Images 2.6, released 2026-11-04): generates images, edits them over several rounds, and creates animated GIFs. Available in ChatGPT and Codex on all subscription tiers, and through the API. |
-| [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) | Google DeepMind | Paid | Generate and edit images with legible text in many languages at 1K, 2K or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics. SynthID watermarked; in the Gemini app it requires a paid Google AI plan. |
+| [Nano Banana 3 (Gemini)](https://deepmind.google/models/nano-banana/nano-banana-3/) | Google DeepMind | Freemium | Generate and edit images with legible, translatable text, object-level edits and layers, using Gemini's real-world knowledge for readable diagrams and labels. Native 1K/2K output with upscaling to 4K or 8K; SynthID watermarked; Gemini app limits depend on plan. |
 
 </details>
 
@@ -519,7 +520,6 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [OpenAI Prism](https://prism.openai.com/) | OpenAI | Free | Write and collaborate on scientific documents in a browser-based LaTeX workspace with integrated AI. Supports document-level editing, equations, references, and shared projects; available free with a personal ChatGPT account. |
 | [Overleaf AI](https://www.overleaf.com/about/ai-features) | Overleaf (Digital Science) | Freemium | AI built into the standard collaborative LaTeX editor: explains and fixes LaTeX compile errors, generates tables and equations from images or prompts (TeXGPT), and gives Writefull-powered language feedback trained on published papers. Free daily allowances on all plans. |
 | [Writefull](https://www.writefull.com/) | Digital Science (sister company of Overleaf) | Freemium | Language feedback for scientific text from models trained on millions of published journal articles, delivered inside Overleaf (edits in LaTeX source), Word, or a standalone Revise uploader. Adds paraphrasing, abstract/title generation, and TeXGPT table/equation code generation. |
 
@@ -540,7 +540,7 @@ Tasks grouped by research stage:
 |---|---|---|---|
 | [Enago AI Disclosure](https://www.enago.com/ai-disclosure-statement-generator/) | Enago | Free | Generate an AI Disclosure Statement for your manuscript that you can use while submitting your manuscript to a publisher. |
 | [Proofig + PubShield](https://www.proofig.com/pubshield/) | Proofig AI / Turnitin | Institutional | Screen manuscripts through PubShield’s institutional quality-assurance workflow, combining Proofig image-integrity checks with text-similarity screening and additional manuscript checks. Helps authors and institutions identify issues before journal submission. |
-| [Prophy](https://www.prophy.ai/) \* | Prophy | — | Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; Referee Finder is demo-led with no listed price, though personal accounts can be registered (scope not tested). |
+| [Prophy](https://www.prophy.ai/) \* | Prophy | — | Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; access is by demo request, with no listed price. |
 | [RegCheck](https://regcheck.app/) | Psychology of Digitalisation group, University of Bern (SNSF-funded) | Free | Upload a preregistration (or ClinicalTrials.gov link) plus the final paper; an LLM compares them dimension-by-dimension and flags deviations, quoting verbatim text from both documents so every judgement is checkable. Free, with API. |
 | [SciScore](https://sciscore.com/) | SciCrunch, Inc. | Paid | Check a manuscript’s methods for reported blinding, randomization, power analysis, and research-resource identifiers (RRIDs), then review missing items against reporting guidelines. Paid author reports are available through Aseda Sciences; the score assesses reporting completeness. |
 | [Stanford Agentic Reviewer](https://paperreview.ai/) | Stanford ML Group | Free | Submit a research paper to Stanford Agentic Reviewer for AI-generated review feedback. The interface supports venue context and returns suggestions for revision; researchers should evaluate the feedback themselves. |
@@ -565,7 +565,7 @@ Tasks grouped by research stage:
 | [Argos](https://www.scitility.com/) | Scitility PBC | Freemium | Check references for retractions and other integrity concerns, monitor citation-related risks, and investigate flagged publications. Scitility provides interfaces and API access for researchers and organizations. |
 | [Pangram](https://www.pangram.com/) | Pangram Labs (Brooklyn, NY, founded 2023) | Freemium | Classifies text as human- or AI-written with per-document and per-segment results via web dashboard and API; 20 free checks daily. Reports a 1-in-10,000 false-positive rate, with an independent University of Chicago evaluation. |
 | [Problematic Paper Screener](https://www.irit.fr/~Guillaume.Cabanac/problematic-paper-screener) | Guillaume Cabanac, IRIT / Universite de Toulouse (with Labbe & Magazinov) | Free | Browsable dashboard screening the literature with detectors for tortured phrases, SCIgen/Mathgen text, citejacking, Seek & Blastn nucleotide errors, problematic cell lines, and retracted or concerning references. Check a DOI before citing it, or trawl your field for flagged papers. |
-| [statcheck](https://statcheck.io/) | Michele Nuijten & Sacha Epskamp (Tilburg University) | Free | Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom. |
+| [statcheck](https://statcheck.io/) \* | Michele Nuijten & Sacha Epskamp (Tilburg University) | Free | Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom. |
 
 <details><summary>More tools for this task (1)</summary>
 
@@ -597,7 +597,7 @@ Tasks grouped by research stage:
 
 | Tool | Provider | Access | Description |
 |---|---|---|---|
-| [ChatSlide](https://www.chatslide.ai/guides/research-poster-presentation-ai-guide) \* | ChatSlide AI | Freemium | Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx. |
+| [ChatSlide](https://chatslide.ai/research) | ChatSlide AI | Freemium | Builds slides and poster content from a manuscript or abstract, with built-in PubMed, Semantic Scholar and ClinicalTrials.gov citation search; exports editable PowerPoint or PDF. Print-size poster export is not yet offered. |
 | [PowerPoint Speaker Coach](https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach) | Microsoft | Free | Rehearse a talk against your actual slide deck inside PowerPoint (web, Windows, Mac, mobile); flags pacing, pitch, filler words, monotone delivery, and reading text off slides, then produces a rehearsal report with statistics. |
 | [VirtualSpeech](https://virtualspeech.com/platform/public-speaking) | VirtualSpeech Ltd | Paid | Practice presentations in simulated settings using your slides, then receive feedback on content and delivery and answer AI-generated audience questions. Browser and VR options support individual or organizational training. |
 
@@ -610,7 +610,7 @@ Tasks grouped by research stage:
 | Tool | Provider | Access | Description |
 |---|---|---|---|
 | [Audemic Scholar](https://audemic.io/) | Audemic | Paid | Reads uploaded or reference-manager-imported papers aloud with synchronized text highlighting; reorder sections, capture highlights and notes. Dyslexia-friendly fonts, background color options, and adjustable pacing support researchers with dyslexia, ADHD, or visual impairment. |
-| [Cassyni](https://cassyni.com/) | Cassyni (founders of Mendeley, Publons, Kopernio) | Freemium | Runs and records research seminars, then AI-enhances them: transcripts, slide extraction, semantic chapters, resolved references to cited papers, and a DOI per talk — turning seminars into citable, searchable scholarly objects researchers can browse. |
+| [Cassyni](https://cassyni.com/) | Cassyni Limited | Freemium | Runs and records research seminars, then AI-enhances them: transcripts, slide extraction, semantic chapters, resolved references to cited papers, and a DOI per talk — turning seminars into citable, searchable scholarly objects researchers can browse. |
 | [Kudos](https://www.growkudos.com/) | Kudos Innovations Ltd | Freemium | Researcher creates a free showcase page explaining a publication in plain language; Kudos's AI service drafts the summary and a paid campaign promotes it via email, social media, and themed showcases, with tracked views, Altmetric scores, and citations. |
 | [Listening](https://www.listening.com/) | Listening (listening.com) | Paid | Converts paper PDFs into natural-sounding audio that automatically skips citations, references, and footnotes; listen by section (abstract, results) at up to 3x speed. Mobile apps and Chrome extension for consuming a reading backlog while commuting. |
 | [Wondercraft](https://www.wondercraft.ai/tools/research-paper-to-podcast-generator) | Wondercraft Limited | Freemium | Turns a pasted paper URL, text, or upload into a conversational podcast episode: edit the script, choose voices, invite co-authors to comment and approve, then download or share on Spotify and Apple Podcasts. Free plan includes 150 credits. |
@@ -699,10 +699,14 @@ Noticed but not properly vetted yet — waitlisted, too young, or missing a priv
 [sweep 2026-09-11] Still cannot fetch genemod.net directly. Alive, but Capterra now shows contact-for-pricing with no trial/free version; fails gate 4 (transparent pricing) and gate 2 is unverified. Keep candidate.
 
 [sweep 2026-10-15] Product, pricing, company, and privacy pages now fetch successfully, resolving the old fetch uncertainty. Pricing is a tailored quote after a demo; the linked public signup URL returns 404. Retained candidate because immediate access and transparent prices remain unresolved. Sources: https://genemod.net/; https://genemod.net/pricing; https://genemod.net/solutions/academia; https://app.genemod.net/signup; https://genemod.net/privacy-policy
+
+[update 2026-12-18] Access paid -> freemium: the pricing page now lists a Free plan ('Free includes all modules at base caps for 10 users'; shorter history, no data export); Business and Enterprise by quote, reduced academic pricing. Gate: keep candidate, leaning promote; criterion 2 hinges on whether the 'Sign up free' form works, which could not be seen without a JavaScript browser. Sources: https://genemod.net/pricing
 - [Paper Pivot](https://paperpivot.com/) — [capture 2026-09-11] Fetched paperpivot.com: landing page + terms of service only; "currently in development", waitlist signup, no company name, /pricing and /privacy 404 (privacy-policy link exists on the landing page, not checked). Closest thing to a dedicated journal-reformatting tool after FormatMyPaper turned out to be satire. Fails gate 2 (usable this week) and gate 4 (no named organisation) today; re-vet at next sweep. CheckMyManuscript ($5/manuscript, 95 compliance checks, anonymous operator) rejected as a checker, not a reformatter.
 
 [sweep 2026-10-15] Fetched the previously unchecked privacy policy: it covers waitlist email collection. Terms explicitly say no product is sold. Gate 2 fails; organization identity remains unclear, so candidate status is retained. Sources: https://paperpivot.com/; https://paperpivot.com/privacy-policy; https://paperpivot.com/terms-of-service
 - [Sciloom](https://sciloom.si/) — [captured 2026-12-02] Suggested in issue #8. Site read on 2026-12-02: editable vector graphical abstracts in 7 layouts ("No AI-generated images"), a PRISMA flow diagram generator, free use with a watermark, Researcher plan $12 per month. The domain was registered on 26 November 2026, so there is no track record yet. To be vetted at the next sweep.
+
+[update 2026-12-18] Vetted against the gate: keep candidate (criterion 4). Description confirmed (7 layouts; SVG, PDF, PNG and PowerPoint export; PRISMA generator); pricing is public ($12 Researcher, $29 Lab) and a privacy policy exists. The operator, 'Zebra Nine Studio Inc., Canada', names no person or address and no outside record of it was found; the privacy policy sends abstracts to an unnamed AI text provider; the terms name no governing law. The site is weeks old. Sources: https://sciloom.si/about; https://sciloom.si/privacy-policy; https://sciloom.si/terms-of-service; https://sciloom.si/pricing
 - [RefereeBio](https://refereebio.com/) — [grok-gap-hunt 2026-08-18, independently verified] All section-10 claims confirmed on homepage (free Starter month: 3 reviews/3 revision checks/3 edits, no card; AI-provider clause). No legal entity or team named; keep candidate.
 [sweep 2026-09-11] Still no legal entity, founders, address or jurisdiction on /about, /legal or /security; self-described 'early access'. Fails gate 4 (recommendable to students). Keep candidate.
 
@@ -740,12 +744,23 @@ Kept for the record.
 
 [sweep 2026-10-15] The live formatting button still links to the preprint advocacy page. Retained deprecated status and shortened the existing 42-word description. Sources: https://formatmypaper.com/; https://formatmypaper.com/prestige/
 
+[update 2026-12-18] The satire site is gone: formatmypaper.com now serves only a JavaScript redirect stub, and the scripted link check ended on an unrelated ad/tracking host. Not followed further. Deprecation stands. Sources: https://formatmypaper.com/
+- **OpenAI Prism** (deprecated) — [discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor free with any ChatGPT account — the whole-document AI context (not per-sentence) plus built-in arXiv literature agent Adoption: HKUST Library news page recommending it to academic writers (fetched); Engadget and The Decoder launch coverage seen in search; app live at prism.openai.com (fetched, sign-in shell) Built on acquired Crixet platform. Cloud-only; HKUST cautions on uploading unpublished/sensitive work and possible future paywalling of advanced features. openai.com/prism blocks bot fetching (403).
+
+[sweep 2026-10-15] Official launch page and live application confirm the workspace. Removed the fixed underlying-model claim. Sources: https://prism.openai.com/; https://openai.com/index/introducing-prism/
+
+[sweep 2026-12-02] OpenAI's launch page states Prism will shut down on January 1, 2027 and asks users to export their Prism projects before then; the app carries the same notice. Status and tier kept (active, core) by the maintainer's decision; retire the entry on that date. Description unchanged. Sources: https://openai.com/index/introducing-prism/
+
+[update 2026-12-18] prism.openai.com now redirects to OpenAI's 'Prism to Codex migration guide', which says 'Prism is offline. Request your projects by January 1, 2027.' OpenAI deletes Prism data by 1 February 2027 and names Codex as the place to continue. Entry retired on 18 December 2026 (deprecated, moved to extended) because the app is already offline, ahead of the announced 1 January 2027 shutdown. Sources: https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide; https://openai.com/index/introducing-prism/
+
 ---
 
 \* = flagged for re-verification.
 
-Corrections and suggestions are welcome as issues or PRs. The maintenance rules
-live in [AGENTS.md](AGENTS.md); every entry needs a working URL and has to pass
+Corrections are welcome as issues or PRs. The catalog maps the range of research
+tasks with a few examples for each and does not try to list every tool. Requests
+from providers to add their own product are closed without a reply. The maintenance
+rules live in [AGENTS.md](AGENTS.md); every entry needs a working URL and has to pass
 `scripts/validate.py`. This README is generated from [`tools/`](tools/) by
 `scripts/build.py` — edit the YAML, not this file.
 

@@ -9,8 +9,17 @@ domain: general
 status: candidate
 tier: extended
 added: 2026-12
-last_verified: null
+last_verified: '2026-12-18'
 notes: '[captured 2026-12-02] Suggested in issue #8. Site read on 2026-12-02: editable vector
   graphical abstracts in 7 layouts ("No AI-generated images"), a PRISMA flow diagram generator,
   free use with a watermark, Researcher plan $12 per month. The domain was registered on
-  26 November 2026, so there is no track record yet. To be vetted at the next sweep.'
+  26 November 2026, so there is no track record yet. To be vetted at the next sweep.
+
+
+  [update 2026-12-18] Vetted against the gate: keep candidate (criterion 4). Description
+  confirmed (7 layouts; SVG, PDF, PNG and PowerPoint export; PRISMA generator); pricing
+  is public ($12 Researcher, $29 Lab) and a privacy policy exists. The operator, ''Zebra
+  Nine Studio Inc., Canada'', names no person or address and no outside record of it was
+  found; the privacy policy sends abstracts to an unnamed AI text provider; the terms name
+  no governing law. The site is weeks old. Sources: https://sciloom.si/about; https://sciloom.si/privacy-policy;
+  https://sciloom.si/terms-of-service; https://sciloom.si/pricing'

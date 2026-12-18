@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-02
-last_verified: '2026-10-15'
+last_verified: '2026-12-18'
 notes: '[sweep 2026-10-15] The current platform has expanded beyond data analysis. Removed
   the unverified 32GB limit, student discount, and automatic-test-selection promise. Sources:
   https://julius.ai/

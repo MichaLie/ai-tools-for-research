@@ -1,0 +1,26 @@
+name: Correction or missing task
+description: Report a dead link, a wrong or outdated entry, or a research task the map does not cover.
+title: "Correction: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This catalog maps research tasks with a few example tools for each. Use this form to report a dead link, a wrong or outdated entry, or a research task the map does not cover. Requests from providers to add their own product are closed without a reply.
+  - type: input
+    id: entry
+    attributes:
+      label: Entry or task
+      description: The tool as it is named in the list, or the research task that is missing.
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What is wrong or missing
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A public page that shows it (optional).

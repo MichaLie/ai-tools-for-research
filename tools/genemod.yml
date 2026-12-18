@@ -5,12 +5,12 @@ url: https://genemod.net/
 description: ELN/LIMS/inventory platform with an embedded AI agent that drafts experiment
   write-ups, registers samples, and updates inventory records from a single instruction, every
   action audit-trailed; equipment and order management for academic departments.
-access: paid
+access: freemium
 domain: life-sciences
 status: candidate
 tier: extended
 added: 2026-08
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 notes: '[discovery 2026-08-18] Unique use case: Conversational agent acting over lab inventory
   and sample records (the inventory/ordering AI slot), or null if judged too close to generic
   ELN AI Adoption: Capterra and FitGap listings; own academic-labs pricing packages Weakest
@@ -27,4 +27,11 @@ notes: '[discovery 2026-08-18] Unique use case: Conversational agent acting over
   resolving the old fetch uncertainty. Pricing is a tailored quote after a demo; the linked
   public signup URL returns 404. Retained candidate because immediate access and transparent
   prices remain unresolved. Sources: https://genemod.net/; https://genemod.net/pricing; https://genemod.net/solutions/academia;
-  https://app.genemod.net/signup; https://genemod.net/privacy-policy'
+  https://app.genemod.net/signup; https://genemod.net/privacy-policy
+
+
+  [update 2026-12-18] Access paid -> freemium: the pricing page now lists a Free plan (''Free
+  includes all modules at base caps for 10 users''; shorter history, no data export); Business
+  and Enterprise by quote, reduced academic pricing. Gate: keep candidate, leaning promote;
+  criterion 2 hinges on whether the ''Sign up free'' form works, which could not be seen without
+  a JavaScript browser. Sources: https://genemod.net/pricing'

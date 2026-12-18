@@ -2,9 +2,9 @@ name: FormatMyPaper
 category: writing-translation
 provider: FormatMyPaper
 url: https://formatmypaper.com/
-description: Satirical website imitating an AI journal-formatting service. Its formatting
-  button links to an advocacy page about preprints; it does not provide a usable formatting
-  tool. Retained as a historical caution about checking product claims.
+description: Former satirical website imitating an AI journal-formatting service;
+  it offered no usable formatting tool. The domain now redirects to an unrelated third-party
+  site. Kept as a historical caution about checking product claims.
 access: free
 domain: general
 status: deprecated
@@ -23,4 +23,9 @@ notes: 'Core as sole representative of the journal-reformatting use case (Michae
 
   [sweep 2026-10-15] The live formatting button still links to the preprint advocacy page.
   Retained deprecated status and shortened the existing 42-word description. Sources: https://formatmypaper.com/;
-  https://formatmypaper.com/prestige/'
+  https://formatmypaper.com/prestige/
+
+
+  [update 2026-12-18] The satire site is gone: formatmypaper.com now serves only a JavaScript
+  redirect stub, and the scripted link check ended on an unrelated ad/tracking host. Not followed
+  further. Deprecation stands. Sources: https://formatmypaper.com/'

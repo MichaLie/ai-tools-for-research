@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 notes: '[grok-gap-hunt 2026-08-18, independently verified] Both homepage and about page fetched
   2026-08-18; k-/km-anonymity, on-premise operation, demo-only caveat all confirmed.
 

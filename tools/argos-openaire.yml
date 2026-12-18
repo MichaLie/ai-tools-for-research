@@ -1,7 +1,7 @@
 name: ARGOS (OpenAIRE)
 category: data-management-fair
 provider: OpenAIRE
-url: https://argos.openaire.eu/portal/
+url: https://portal.argos.openaire.eu/
 description: Creates data and software management plans from funder and institutional
   templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo.
   OpenAIRE service integrated with EOSC; free for individual researchers.
@@ -10,7 +10,12 @@ domain: general
 status: active
 tier: core
 added: 2026-08
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 notes: '[grok-gap-hunt 2026-08-18, independently verified] Subscriptions page confirms
   0 EUR researcher tier (incl. Zenodo publishing) plus paid org tiers 1200/4200+/5000+
-  EUR-yr. Distinct from Scitility Argos retraction screener.'
+  EUR-yr. Distinct from Scitility Argos retraction screener.
+
+
+  [update 2026-12-18] URL: the old portal address 301-redirects to https://portal.argos.openaire.eu/;
+  free researcher tier still includes publishing plans in Zenodo. Sources: https://portal.argos.openaire.eu/;
+  https://portal.argos.openaire.eu/subscriptions.html'

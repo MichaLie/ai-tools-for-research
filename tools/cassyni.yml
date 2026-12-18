@@ -1,6 +1,6 @@
 name: Cassyni
 category: communication-accessibility
-provider: Cassyni (founders of Mendeley, Publons, Kopernio)
+provider: Cassyni Limited
 url: https://cassyni.com/
 description: 'Runs and records research seminars, then AI-enhances them: transcripts,
   slide extraction, semantic chapters, resolved references to cited papers, and a
@@ -17,4 +17,11 @@ notes: '[discovery 2026-08-18] Unique use case: publishing and discovering resea
   Graduate School runs a Cassyni seminar program for PhD students; partnerships with
   Frontiers, Springer Nature, Elsevier, Royal Society (2023-2025 press) Attending/browsing
   seminars free; hosting a series is institutional/publisher-paid. Landing page is
-  minimal; capabilities verified via press and Imperial pages.'
+  minimal; capabilities verified via press and Imperial pages.
+
+
+  [update 2026-12-18] Provider: the site footer names Cassyni Limited and the About
+  page names founders of Publons and Kopernio; Mendeley is not mentioned. The
+  founder list is left out of the provider field. The site is JavaScript-only; text was read from its own scripts on cassyni.com.
+  ''Semantic chapters'' was not found as page text (not contradicted). New pilot:
+  authors turn a paper into a citable video seminar. Sources: https://cassyni.com/'

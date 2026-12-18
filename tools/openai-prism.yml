@@ -2,13 +2,13 @@ name: OpenAI Prism
 category: latex-academic-language
 provider: OpenAI
 url: https://prism.openai.com/
-description: Write and collaborate on scientific documents in a browser-based LaTeX workspace
-  with integrated AI. Supports document-level editing, equations, references, and shared projects;
-  available free with a personal ChatGPT account.
+description: Browser-based LaTeX workspace with integrated AI for writing and collaborating
+  on scientific documents. Taken offline by OpenAI in December 2026; users can request a copy
+  of their projects and continue in Codex.
 access: free
 domain: general
-status: active
-tier: core
+status: deprecated
+tier: extended
 added: 2026-08
 last_verified: '2026-12-02'
 notes: '[discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor free with any
@@ -27,4 +27,12 @@ notes: '[discovery 2026-08-18] Unique use case: A full AI-first LaTeX editor fre
   [sweep 2026-12-02] OpenAI''s launch page states Prism will shut down on January 1, 2027
   and asks users to export their Prism projects before then; the app carries the same notice.
   Status and tier kept (active, core) by the maintainer''s decision; retire the entry on that
-  date. Description unchanged. Sources: https://openai.com/index/introducing-prism/'
+  date. Description unchanged. Sources: https://openai.com/index/introducing-prism/
+
+
+  [update 2026-12-18] prism.openai.com now redirects to OpenAI''s ''Prism to Codex migration
+  guide'', which says ''Prism is offline. Request your projects by January 1, 2027.'' OpenAI
+  deletes Prism data by 1 February 2027 and names Codex as the place to continue. Entry retired
+  on 18 December 2026 (deprecated, moved to extended) because the app is already offline, ahead
+  of the announced 1 January 2027 shutdown. Sources: https://help.openai.com/en/articles/20001615-prism-to-codex-migration-guide;
+  https://openai.com/index/introducing-prism/'

@@ -10,7 +10,7 @@ domain: general
 status: active
 tier: core
 added: 2026-05
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 notes: '[sweep 2026-10-15] Official product URL returned HTTP 403 in both direct and web fetches.
   An indexed official page remains discoverable, but live verification could not be completed;
   preserved the previous verification date. This is not a finding that the product is unavailable.

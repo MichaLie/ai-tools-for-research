@@ -4,8 +4,8 @@ provider: Springer Nature
 url: https://www.protocols.io/advanced-ai
 description: Drafts structured protocols from prompts or Word/PDF uploads, suggests
   error-reduction and troubleshooting fixes, translates private protocols across 36
-  languages, and summarizes reviewer feedback — inside the standard platform for publishing
-  versioned, citable methods.
+  languages, and summarizes discussion threads — inside the standard platform for
+  publishing versioned, citable methods.
 access: freemium
 domain: general
 status: active
@@ -23,4 +23,9 @@ notes: '[discovery 2026-08-18] Unique use case: AI-assisted authoring and troubl
 
   [sweep 2026-12-02] URL moved from the Springer Nature press release of 17 December
   2025 to the product page, which loads in a browser (a plain fetch returns a JavaScript
-  shell). The description''s capabilities are confirmed there. Sources: https://www.protocols.io/advanced-ai'
+  shell). The description''s capabilities are confirmed there. Sources: https://www.protocols.io/advanced-ai
+
+
+  [update 2026-12-18] Description: ''summarizes reviewer feedback'' -> ''summarizes
+  discussion threads''; the product page''s Discussion Summarizer condenses ''threaded
+  comments''. Sources: https://www.protocols.io/advanced-ai'

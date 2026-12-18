@@ -1,16 +1,17 @@
-name: Nano Banana Pro (Gemini)
+name: Nano Banana 3 (Gemini)
 category: scientific-image-generation
 provider: Google DeepMind
-url: https://deepmind.google/models/gemini-image/pro/
-description: Generate and edit images with legible text in many languages at 1K, 2K
-  or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics.
-  SynthID watermarked; in the Gemini app it requires a paid Google AI plan.
-access: paid
+url: https://deepmind.google/models/nano-banana/nano-banana-3/
+description: Generate and edit images with legible, translatable text, object-level
+  edits and layers, using Gemini's real-world knowledge for readable diagrams and
+  labels. Native 1K/2K output with upscaling to 4K or 8K; SynthID watermarked; Gemini
+  app limits depend on plan.
+access: freemium
 domain: general
 status: active
 tier: extended
 added: 2026-02
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 notes: '[sweep 2026-09-11] Page alive, claims supported. access paid -> freemium:
   reachable via the free Gemini app with a limited daily quota (third-party guides;
   DeepMind page lists Gemini-app availability without pricing). Note Nano Banana 2
@@ -22,4 +23,13 @@ notes: '[sweep 2026-09-11] Page alive, claims supported. access paid -> freemium
   page: free tier uses Nano Banana 2; Nano Banana Pro is reached via "Redo with Pro"
   on Google AI Plus/Pro/Ultra. Keep access: paid. Nano Banana 2.1 is now Google''s
   top image model in the app. Sources: https://deepmind.google/models/gemini-image/pro/;
-  https://gemini.google/overview/image-generation/?hl=en'
+  https://gemini.google/overview/image-generation/?hl=en
+
+
+  [update 2026-12-18] Updated in place to the successor model (file slug unchanged):
+  the Nano Banana Pro page now redirects to Nano Banana 3 (launched 8 December 2026),
+  and none of the Google pages opened mention Pro. Access paid -> freemium: ''All
+  Gemini users 18 and older have access to Nano Banana 3'', with limits by plan. Google''s
+  pages differ on output sizes; the description follows the launch post. Sources:
+  https://deepmind.google/models/nano-banana/nano-banana-3/; https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/;
+  https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/'

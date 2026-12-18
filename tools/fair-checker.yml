@@ -7,7 +7,7 @@ description: Assesses FAIRness of a web resource or dataset by extracting its me
   community profiles, to help providers improve resource quality.
 access: free
 domain: general
-status: active
+status: needs-review
 tier: extended
 added: 2026-08
 last_verified: '2026-12-02'
@@ -27,4 +27,11 @@ notes: '[grok-gap-hunt 2026-08-18, independently verified] Report discrepancy: M
   [sweep 2026-12-02] Status needs-review -> active: the service is back online. A banner on
   the homepage reports a cyber attack on the Elixir-FR web server on 30 November 2026 that
   shut the service down. Only the homepage was loaded; no assessment was run. Second outage
-  in two months (timeouts in October). Sources: https://fair-checker.france-bioinformatique.fr/'
+  in two months (timeouts in October). Sources: https://fair-checker.france-bioinformatique.fr/
+
+
+  [update 2026-12-18] Status active -> needs-review: the service returns HTTP 503 today. The
+  team announced a planned offline period for the web interface and API, ''offline from 17
+  December 2026 to 4 January 2027'', as a holiday security precaution after the 30 November
+  attack. Repository active. Return to active once the service is back after 4 January 2027.
+  Sources: https://fair-checker.france-bioinformatique.fr/; https://github.com/IFB-ElixirFr/FAIR-checker/discussions/287'

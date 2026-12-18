@@ -4,14 +4,13 @@ provider: Prophy
 url: https://www.prophy.ai/
 description: Find potential manuscript or grant reviewers, identify conflicts, and assemble
   expert panels from scholarly profiles. Serves publishers, funders, and research offices;
-  Referee Finder is demo-led with no listed price, though personal accounts can be registered
-  (scope not tested).
+  access is by demo request, with no listed price.
 access: unknown
 domain: general
 status: needs-review
 tier: core
 added: 2026-05
-last_verified: '2026-12-02'
+last_verified: '2026-12-18'
 notes: '[sweep 2026-08-18] prophy.science 301s to prophy.ai, which bot-blocks fetchers (403).
   blog.prophy.ai and search confirm Referee Finder for publishers/funders, ~96M profiles,
   Editorial Manager integration. Pricing/access not visible anywhere fetched.
@@ -32,4 +31,11 @@ notes: '[sweep 2026-08-18] prophy.science 301s to prophy.ai, which bot-blocks fe
   [sweep 2026-12-02] Description: the site has an open registration form for a personal Prophy
   account next to the demo-led Referee Finder; what a personal account can do was not tested
   (no account created). Kept needs-review: gate 2 stays unresolved until someone registers
-  and confirms that Referee Finder is usable from a personal account. Sources: https://www.prophy.ai/accounts/register/'
+  and confirms that Referee Finder is usable from a personal account. Sources: https://www.prophy.ai/accounts/register/
+
+
+  [update 2026-12-18] Description: the personal-account clause is dropped because the registration
+  page cited on 2 Dec (/accounts/register/) now returns 404 and the login page has no sign-up
+  link; Referee Finder remains ''Request a demo'' only. Gate: the check recommends candidate
+  (criterion 2); Prophy holds a core slot, so status and slot are the maintainer''s call.
+  Sources: https://www.prophy.ai/accounts/register/; https://www.prophy.ai/referee-finder/'

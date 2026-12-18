@@ -1,6 +1,6 @@
 # Task-coverage map — AI Tools for Scientific Research
 
-Generated from the catalog data: 178 tools, 35 task categories; newest verification 2026-12-02.
+Generated from the catalog data: 178 tools, 35 task categories; newest verification 2026-12-18.
 Purpose: input for external gap-hunting — which academic/research tasks
 augmentable by AI are NOT yet represented below?
 
@@ -156,14 +156,16 @@ Pending or unconfirmed — excluded from available coverage:
 - [PowerGPT](https://power-gpt.net/) (candidate) — Conversational power-analysis assistant wired to statistical engines: guides test selection and computes a priori sample size for t-tests, ANOVA, proportions, chi-square, Cox, logrank. Free, pick your institution or 'Other Institutions'; no login.
 - [Protocol Builder](https://protocolbuilderpro.com/) (candidate) — Drafts clinical research protocols and informed-consent forms section-by-section from institutional templates; the built-in AI assistant completes sections, generates consent drafts from protocol text, and rewrites consent language at an 8th-grade reading level.
 
-### Data Management & FAIR (4 active tools)
+### Data Management & FAIR (3 active tools)
 Task: funder-compliant, machine-actionable data management plans and FAIR checks on what you deposit.
 
 Available examples:
-- [ARGOS (OpenAIRE)](https://argos.openaire.eu/portal/) (core) — Creates data and software management plans from funder and institutional templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo. OpenAIRE service integrated with EOSC; free for individual researchers.
+- [ARGOS (OpenAIRE)](https://portal.argos.openaire.eu/) (core) — Creates data and software management plans from funder and institutional templates, produces machine-actionable DMPs, and publishes finished plans to Zenodo. OpenAIRE service integrated with EOSC; free for individual researchers.
 - [Data Stewardship Wizard](https://ds-wizard.org/) (core) — Builds collaborative, machine-actionable data management plans via guided knowledge-model questionnaires, with FAIR guidance, versioning, and funder-compliant exports including Horizon Europe. Open-source ELIXIR Recommended Interoperability Resource.
 - [F-UJI](https://www.f-uji.net/) (core) — Scores a published dataset's FAIRness from its identifier, programmatically evaluating the actual harvested metadata against the FAIRsFAIR data object assessment metrics, via web interface and web service.
-- [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) (extended) — Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality.
+
+Pending or unconfirmed — excluded from available coverage:
+- [FAIR-Checker](https://fair-checker.france-bioinformatique.fr/) (needs-review) — Assesses FAIRness of a web resource or dataset by extracting its metadata and validating it against DataCite, OpenAIRE, Wikidata, Linked Open Vocabularies, and Bioschemas community profiles, to help providers improve resource quality.
 
 ### Data Analysis (4 active tools)
 Task: analyze data conversationally — upload, ask, get code and plots back.
@@ -231,7 +233,7 @@ Task: draft, troubleshoot and execute protocols at the bench — hands-free, rob
 Available examples:
 - [BenchSci / EMET](https://www.benchsci.com/) (core) — Find evidence about antibodies, reagents, and experimental models in BenchSci’s EMET workspace to inform laboratory resource selection. Limited access is free for academic, nonprofit, and government researchers.
 - [OpentronsAI](https://opentrons.com/ai) (core) — Generates executable, inspectable Python protocols for Opentrons liquid-handling robots from a natural-language description of the experiment, with in-chat simulation, verification, and deck-map visualization. Sign-up works even without owning a robot.
-- [protocols.io AI](https://www.protocols.io/advanced-ai) (core) — Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes reviewer feedback — inside the standard platform for publishing versioned, citable methods.
+- [protocols.io AI](https://www.protocols.io/advanced-ai) (core) — Drafts structured protocols from prompts or Word/PDF uploads, suggests error-reduction and troubleshooting fixes, translates private protocols across 36 languages, and summarizes discussion threads — inside the standard platform for publishing versioned, citable methods.
 - [SciNote AI](https://www.scinote.net/product/ai-and-automations/) (extended) — Electronic lab notebook whose AI converts PDF-based SOPs and protocols into structured, reusable ELN templates and auto-updates task/project progress from user activity; includes inventory management and compliance tools. Core ELN is open source; free plan for individuals.
 
 Pending or unconfirmed — excluded from available coverage:
@@ -300,20 +302,21 @@ Task: generate scientific illustrations and publication figures.
 Available examples:
 - [BioRender](https://www.biorender.com/) (core) — Create scientific illustrations, graphs, and slides with BioRender’s icon and template libraries. Leo by BioRender adds AI-assisted figure creation with editable elements; free access and paid publication-oriented plans serve different needs.
 - [ChatGPT Images (Images 2.6)](https://openai.com/index/introducing-images-2-6/) (extended) — ChatGPT's image generation (Images 2.6, released 2026-11-04): generates images, edits them over several rounds, and creates animated GIFs. Available in ChatGPT and Codex on all subscription tiers, and through the API.
-- [Nano Banana Pro (Gemini)](https://deepmind.google/models/gemini-image/pro/) (extended) — Generate and edit images with legible text in many languages at 1K, 2K or 4K resolution, using Gemini's real-world knowledge for diagrams and infographics. SynthID watermarked; in the Gemini app it requires a paid Google AI plan.
+- [Nano Banana 3 (Gemini)](https://deepmind.google/models/nano-banana/nano-banana-3/) (extended) — Generate and edit images with legible, translatable text, object-level edits and layers, using Gemini's real-world knowledge for readable diagrams and labels. Native 1K/2K output with upscaling to 4K or 8K; SynthID watermarked; Gemini app limits depend on plan.
 
 Pending or unconfirmed — excluded from available coverage:
 - [Sciloom](https://sciloom.si/) (candidate) — Drafts a graphical abstract from a pasted abstract as editable vector shapes in 7 layouts, with export to SVG, PDF, PNG or PowerPoint. A separate generator builds PRISMA flow diagrams.
 
-### LaTeX & Academic Language (5 active tools)
+### LaTeX & Academic Language (4 active tools)
 Task: AI inside the scholarly writing toolchain — LaTeX editing, published-language feedback.
 
 Available examples:
-- [OpenAI Prism](https://prism.openai.com/) (core) — Write and collaborate on scientific documents in a browser-based LaTeX workspace with integrated AI. Supports document-level editing, equations, references, and shared projects; available free with a personal ChatGPT account.
 - [Overleaf AI](https://www.overleaf.com/about/ai-features) (core) — AI built into the standard collaborative LaTeX editor: explains and fixes LaTeX compile errors, generates tables and equations from images or prompts (TeXGPT), and gives Writefull-powered language feedback trained on published papers. Free daily allowances on all plans.
 - [Papers AI](https://papers.ai/) (extended) — Offline-first AI research workspace: write in LaTeX, Typst, Markdown or Word alongside Jupyter notebooks and CSVs, with a context-aware assistant that reads drafts, data and references together. Compiles locally in-browser; can run entirely on local models via Ollama/LM Studio/vLLM.
 - [Trinka](https://www.trinka.ai/features/latex-grammar-checker) (extended) — Upload a .tex file and get it proofread with LaTeX commands untouched: returns a corrected LaTeX file plus a Word file with tracked changes, a language-quality score, and revision breakdown. Style-guide aware (APA, AMA, IEEE).
 - [Writefull](https://www.writefull.com/) (core) — Language feedback for scientific text from models trained on millions of published journal articles, delivered inside Overleaf (edits in LaTeX source), Word, or a standalone Revise uploader. Adds paraphrasing, abstract/title generation, and TeXGPT table/equation code generation.
+
+Retired — excluded from coverage: OpenAI Prism.
 
 ### AI Manuscript Review & Disclosure (9 active tools)
 Task: stress-test a manuscript before submission — reviews, integrity checks, AI disclosure.
@@ -330,10 +333,10 @@ Available examples:
 - [Stanford Agentic Reviewer](https://paperreview.ai/) (core) — Submit a research paper to Stanford Agentic Reviewer for AI-generated review feedback. The interface supports venue context and returns suggestions for revision; researchers should evaluate the feedback themselves.
 
 Pending or unconfirmed — excluded from available coverage:
-- [Prophy](https://www.prophy.ai/) (needs-review) — Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; Referee Finder is demo-led with no listed price, though personal accounts can be registered (scope not tested).
+- [Prophy](https://www.prophy.ai/) (needs-review) — Find potential manuscript or grant reviewers, identify conflicts, and assemble expert panels from scholarly profiles. Serves publishers, funders, and research offices; access is by demo request, with no listed price.
 - [RefereeBio](https://refereebio.com/) (candidate) — Simulates pre-submission peer review of life-science manuscripts: three reviewer critiques, statistical-methods audit, journal-fit ranking across 150+ journals. Revision-check compares a revised manuscript against reviewer comments and drafts point-by-point rebuttals.
 
-### Integrity Screening & Forensics (5 active tools)
+### Integrity Screening & Forensics (4 active tools)
 Task: screen the literature — and your own reference list — for fabrication, manipulation and AI-generated text.
 
 Available examples:
@@ -341,10 +344,10 @@ Available examples:
 - [Imagetwin](https://imagetwin.ai/pricing) (extended) — Scans figures (western blots, microscopy, photos) for duplications, manipulations, and AI-generated images; matches against a 150M+ published-figure database to catch cross-paper reuse. Pay-per-scan from EUR 29 makes lab-level pre-submission screening feasible.
 - [Pangram](https://www.pangram.com/) (core) — Classifies text as human- or AI-written with per-document and per-segment results via web dashboard and API; 20 free checks daily. Reports a 1-in-10,000 false-positive rate, with an independent University of Chicago evaluation.
 - [Problematic Paper Screener](https://www.irit.fr/~Guillaume.Cabanac/problematic-paper-screener) (core) — Browsable dashboard screening the literature with detectors for tortured phrases, SCIgen/Mathgen text, citejacking, Seek & Blastn nucleotide errors, problematic cell lines, and retracted or concerning references. Check a DOI before citing it, or trawl your field for flagged papers.
-- [statcheck](https://statcheck.io/) (core) — Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom.
 
 Pending or unconfirmed — excluded from available coverage:
 - [AI Reference Checker (RefCheckAI)](https://sydney-informatics-hub.github.io/RefCheckAI/) (candidate) — Checks whether each citation statement is actually supported by the cited source, classifying claims as supported, partially supported, not supported, or uncertain, with evidence snippets. Fine-tuned open Llama 3.1 model; free for non-commercial use.
+- [statcheck](https://statcheck.io/) (needs-review) — Upload a PDF, DOCX, or HTML manuscript; it recomputes every APA-style statistical result (t, F, r, chi-square, Z, Q) and flags p-values inconsistent with the reported test statistic and degrees of freedom.
 
 ### Journal Selection & Publishing (1 active tool)
 Task: pick the right venue — open-access options, fit, and legitimacy.
@@ -352,18 +355,16 @@ Task: pick the right venue — open-access options, fit, and legitimacy.
 Available examples:
 - [B!SON](https://service.tib.eu/bison/) (core) — Paste a manuscript's title, abstract, and references; machine-learning similarity against DOAJ article and citation data ranks quality-assured open-access journals publishing similar work, with transparent per-journal reasoning and an open API.
 
-### Conference Prep — Posters & Talk Practice (5 active tools)
+### Conference Prep — Posters & Talk Practice (6 active tools)
 Task: get from accepted paper to poster, slides rehearsed, and delivery polished.
 
 Available examples:
+- [ChatSlide](https://chatslide.ai/research) (extended) — Builds slides and poster content from a manuscript or abstract, with built-in PubMed, Semantic Scholar and ClinicalTrials.gov citation search; exports editable PowerPoint or PDF. Print-size poster export is not yet offered.
 - [Paper2Poster](https://github.com/Paper2Poster/Paper2Poster) (core) — Multi-agent pipeline that converts a paper PDF into an editable PowerPoint conference poster: parses the paper into assets, plans a panel layout, renders and self-corrects with VLM feedback. Runs locally or via API models; Docker supported.
 - [Paper2Video](https://github.com/showlab/Paper2Video) (core) — Convert LaTeX paper sources into a conference-talk video with slides, narration, subtitles, and synchronized cursor movements. Open-source local software; setup and model compute are required, with a 48GB GPU recommended and an optional talking-head presenter.
 - [PowerPoint Speaker Coach](https://support.microsoft.com/en-us/powerpoint/rehearse-your-slide-show-with-speaker-coach) (extended) — Rehearse a talk against your actual slide deck inside PowerPoint (web, Windows, Mac, mobile); flags pacing, pitch, filler words, monotone delivery, and reading text off slides, then produces a rehearsal report with statistics.
 - [VirtualSpeech](https://virtualspeech.com/platform/public-speaking) (extended) — Practice presentations in simulated settings using your slides, then receive feedback on content and delivery and answer AI-generated audience questions. Browser and VR options support individual or organizational training.
 - [Yoodli](https://yoodli.ai/use-cases/public-speaking) (core) — Rehearse a talk in private and get scored feedback on pacing, filler words, clarity, conciseness, and structure, with progress tracked across sessions; opt-in AI follow-up questions prepare you for Q&A. The free Starter plan is limited to 5 lifetime sessions.
-
-Pending or unconfirmed — excluded from available coverage:
-- [ChatSlide](https://www.chatslide.ai/guides/research-poster-presentation-ai-guide) (needs-review) — Upload a paper or paste an abstract; generates a single-page academic poster (A0 or 36x48 in) with sectioned layout, charts rendered from your data, and PubMed/Scholar citation lookup. Exports print-locked PDF or editable pptx.
 
 ### Research Communication & Accessibility (6 active tools)
 Task: consume research by ear and communicate it beyond the paper — audio, podcast, plain language.

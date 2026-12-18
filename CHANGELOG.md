@@ -258,3 +258,50 @@ deleted, and no tier changed.
 
 Catalog is 178 records / 35 categories: 156 active, 4 needs-review,
 14 candidates and 4 retired.
+
+## Unreleased — delta update 2026-12-18
+
+A change-only check two weeks after the 2 December sweep: a scripted link check
+of all 178 entries, then the tools' own pages for every core entry, every entry
+with an older verification date, every candidate and needs-review entry and the
+entries with a pending event (Prism, Grok Build, Jenni, Kosmos, Potato, Yoodli,
+Synthetic Users, Sciloom); the remaining extended entries got the link check and
+a search for shutdown, rename or acquisition news. 129 entries were
+confirmed (87 in the full check, 42 in the lighter one), 46 partly, and 3 could
+not be confirmed (FAIR-Checker, Instrumentl, QuillBot). 88 entries carry the
+new verification date: those confirmed in the full check except one retired
+entry, plus ChatSlide and Nano Banana 3, whose corrected texts were confirmed
+in full. Entries that only got the lighter check keep their earlier date. No
+tools or categories were added or
+deleted. One tier changed: Prism, retired, moved to extended.
+
+- Status changes: statcheck moves from active to needs-review because
+  statcheck.io returns "404 page not found" (the authors' own Shiny instance and
+  the R package are alive; no new address has been announced). FAIR-Checker
+  moves from active to needs-review: its team announced the public service is
+  offline from 17 December 2026 to 4 January 2027. ChatSlide returns from
+  needs-review to active, with the print-size poster claim dropped and the URL
+  moved to its research page, which says print-ready poster sizes are not yet
+  offered.
+- Renamed in place (file slug unchanged): Nano Banana Pro (Gemini) → Nano Banana
+  3 (Gemini). Google's Nano Banana Pro page now redirects to Nano Banana 3,
+  launched 8 December 2026; access paid → freemium because all adult Gemini
+  users get it, with limits by plan.
+- Other corrections: Genemod access paid → freemium (a Free plan is now listed);
+  Prophy loses the personal-account clause (the registration page is gone);
+  Cassyni's provider is now Cassyni Limited, without the founder list; protocols.io summarizes discussion threads, not reviewer feedback;
+  Argos moves to its new portal address; FormatMyPaper's historical entry now
+  records that the domain redirects to an unrelated site.
+- Prism retired (deprecated, moved to extended): prism.openai.com already
+  redirects to OpenAI's migration guide, which says "Prism is offline" and asks
+  users to request their projects by 1 January 2027, the announced shutdown
+  date. LaTeX & Academic Language keeps Overleaf AI and Writefull as core.
+- Sciloom vetted for the first time: stays a candidate (no identifiable
+  operator behind "Zebra Nine Studio Inc.").
+- README and issues: the two README lines that invited tool suggestions now
+  ask for corrections and missing research tasks, and say that requests from
+  providers to add their own product are closed without a reply. A new issue
+  form ("Correction or missing task") replaces the free-text issue.
+
+Catalog is 178 records / 35 categories: 154 active, 5 needs-review,
+14 candidates and 5 retired.
